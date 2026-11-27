@@ -1,0 +1,300 @@
+{"raw": "10 rue victor hugo appartement 1", "normalized": "10 Rue Victor Hugo App. 1", "source": "builtin"}
+{"raw": "102 Oak avnue", "normalized": "102 Oak Ave", "source": "builtin"}
+{"raw": "102 Oak blvd rd", "normalized": "102 Oak Blvd", "source": "builtin"}
+{"raw": "102 Oak crso", "normalized": "102 Oak C.so", "source": "builtin"}
+{"raw": "102 Oak pza", "normalized": "102 Oak P.za", "source": "builtin"}
+{"raw": "102 Oak strt", "normalized": "102 Oak St", "source": "builtin"}
+{"raw": "102 Oak vle", "normalized": "102 Oak V.le", "source": "builtin"}
+{"raw": "105 Oak avnue", "normalized": "105 Oak Ave", "source": "builtin"}
+{"raw": "105 Oak blvd rd", "normalized": "105 Oak Blvd", "source": "builtin"}
+{"raw": "105 Oak crso", "normalized": "105 Oak C.so", "source": "builtin"}
+{"raw": "105 Oak pza", "normalized": "105 Oak P.za", "source": "builtin"}
+{"raw": "105 Oak strt", "normalized": "105 Oak St", "source": "builtin"}
+{"raw": "105 Oak vle", "normalized": "105 Oak V.le", "source": "builtin"}
+{"raw": "108 Oak avnue", "normalized": "108 Oak Ave", "source": "builtin"}
+{"raw": "108 Oak blvd rd", "normalized": "108 Oak Blvd", "source": "builtin"}
+{"raw": "108 Oak crso", "normalized": "108 Oak C.so", "source": "builtin"}
+{"raw": "108 Oak pza", "normalized": "108 Oak P.za", "source": "builtin"}
+{"raw": "108 Oak strt", "normalized": "108 Oak St", "source": "builtin"}
+{"raw": "108 Oak vle", "normalized": "108 Oak V.le", "source": "builtin"}
+{"raw": "11 avenue pasteur", "normalized": "11 Av. Pasteur", "source": "builtin"}
+{"raw": "111 Oak avnue", "normalized": "111 Oak Ave", "source": "builtin"}
+{"raw": "111 Oak blvd rd", "normalized": "111 Oak Blvd", "source": "builtin"}
+{"raw": "111 Oak crso", "normalized": "111 Oak C.so", "source": "builtin"}
+{"raw": "111 Oak pza", "normalized": "111 Oak P.za", "source": "builtin"}
+{"raw": "111 Oak strt", "normalized": "111 Oak St", "source": "builtin"}
+{"raw": "111 Oak vle", "normalized": "111 Oak V.le", "source": "builtin"}
+{"raw": "114 Oak avnue", "normalized": "114 Oak Ave", "source": "builtin"}
+{"raw": "114 Oak blvd rd", "normalized": "114 Oak Blvd", "source": "builtin"}
+{"raw": "114 Oak crso", "normalized": "114 Oak C.so", "source": "builtin"}
+{"raw": "114 Oak pza", "normalized": "114 Oak P.za", "source": "builtin"}
+{"raw": "114 Oak strt", "normalized": "114 Oak St", "source": "builtin"}
+{"raw": "114 Oak vle", "normalized": "114 Oak V.le", "source": "builtin"}
+{"raw": "117 Oak avnue", "normalized": "117 Oak Ave", "source": "builtin"}
+{"raw": "117 Oak blvd rd", "normalized": "117 Oak Blvd", "source": "builtin"}
+{"raw": "117 Oak crso", "normalized": "117 Oak C.so", "source": "builtin"}
+{"raw": "117 Oak pza", "normalized": "117 Oak P.za", "source": "builtin"}
+{"raw": "117 Oak strt", "normalized": "117 Oak St", "source": "builtin"}
+{"raw": "117 Oak vle", "normalized": "117 Oak V.le", "source": "builtin"}
+{"raw": "12 Oak avnue", "normalized": "12 Oak Ave", "source": "builtin"}
+{"raw": "12 Oak blvd rd", "normalized": "12 Oak Blvd", "source": "builtin"}
+{"raw": "12 Oak crso", "normalized": "12 Oak C.so", "source": "builtin"}
+{"raw": "12 Oak pza", "normalized": "12 Oak P.za", "source": "builtin"}
+{"raw": "12 Oak strt", "normalized": "12 Oak St", "source": "builtin"}
+{"raw": "12 Oak vle", "normalized": "12 Oak V.le", "source": "builtin"}
+{"raw": "12 boulevard voltaire appartement 3", "normalized": "12 Bd Voltaire App. 3", "source": "builtin"}
+{"raw": "120 Oak avnue", "normalized": "120 Oak Ave", "source": "builtin"}
+{"raw": "120 Oak blvd rd", "normalized": "120 Oak Blvd", "source": "builtin"}
+{"raw": "120 Oak crso", "normalized": "120 Oak C.so", "source": "builtin"}
+{"raw": "120 Oak pza", "normalized": "120 Oak P.za", "source": "builtin"}
+{"raw": "120 Oak strt", "normalized": "120 Oak St", "source": "builtin"}
+{"raw": "120 Oak vle", "normalized": "120 Oak V.le", "source": "builtin"}
+{"raw": "13 place rivoli", "normalized": "13 Pl. Rivoli", "source": "builtin"}
+{"raw": "14 impasse molière appartement 5", "normalized": "14 Imp. Molière App. 5", "source": "builtin"}
+{"raw": "15 Oak avnue", "normalized": "15 Oak Ave", "source": "builtin"}
+{"raw": "15 Oak blvd rd", "normalized": "15 Oak Blvd", "source": "builtin"}
+{"raw": "15 Oak crso", "normalized": "15 Oak C.so", "source": "builtin"}
+{"raw": "15 Oak pza", "normalized": "15 Oak P.za", "source": "builtin"}
+{"raw": "15 Oak strt", "normalized": "15 Oak St", "source": "builtin"}
+{"raw": "15 Oak vle", "normalized": "15 Oak V.le", "source": "builtin"}
+{"raw": "15 rue victor hugo", "normalized": "15 Rue Victor Hugo", "source": "builtin"}
+{"raw": "16 avenue pasteur appartement 7", "normalized": "16 Av. Pasteur App. 7", "source": "builtin"}
+{"raw": "17 boulevard voltaire", "normalized": "17 Bd Voltaire", "source": "builtin"}
+{"raw": "18 Oak avnue", "normalized": "18 Oak Ave", "source": "builtin"}
+{"raw": "18 Oak blvd rd", "normalized": "18 Oak Blvd", "source": "builtin"}
+{"raw": "18 Oak crso", "normalized": "18 Oak C.so", "source": "builtin"}
+{"raw": "18 Oak pza", "normalized": "18 Oak P.za", "source": "builtin"}
+{"raw": "18 Oak strt", "normalized": "18 Oak St", "source": "builtin"}
+{"raw": "18 Oak vle", "normalized": "18 Oak V.le", "source": "builtin"}
+{"raw": "18 place rivoli appartement 9", "normalized": "18 Pl. Rivoli App. 9", "source": "builtin"}
+{"raw": "19 impasse molière", "normalized": "19 Imp. Molière", "source": "builtin"}
+{"raw": "20 rue victor hugo appartement 11", "normalized": "20 Rue Victor Hugo App. 11", "source": "builtin"}
+{"raw": "21 Oak avnue", "normalized": "21 Oak Ave", "source": "builtin"}
+{"raw": "21 Oak blvd rd", "normalized": "21 Oak Blvd", "source": "builtin"}
+{"raw": "21 Oak crso", "normalized": "21 Oak C.so", "source": "builtin"}
+{"raw": "21 Oak pza", "normalized": "21 Oak P.za", "source": "builtin"}
+{"raw": "21 Oak strt", "normalized": "21 Oak St", "source": "builtin"}
+{"raw": "21 Oak vle", "normalized": "21 Oak V.le", "source": "builtin"}
+{"raw": "21 avenue pasteur", "normalized": "21 Av. Pasteur", "source": "builtin"}
+{"raw": "22 boulevard voltaire appartement 13", "normalized": "22 Bd Voltaire App. 13", "source": "builtin"}
+{"raw": "23 place rivoli", "normalized": "23 Pl. Rivoli", "source": "builtin"}
+{"raw": "24 Oak avnue", "normalized": "24 Oak Ave", "source": "builtin"}
+{"raw": "24 Oak blvd rd", "normalized": "24 Oak Blvd", "source": "builtin"}
+{"raw": "24 Oak crso", "normalized": "24 Oak C.so", "source": "builtin"}
+{"raw": "24 Oak pza", "normalized": "24 Oak P.za", "source": "builtin"}
+{"raw": "24 Oak strt", "normalized": "24 Oak St", "source": "builtin"}
+{"raw": "24 Oak vle", "normalized": "24 Oak V.le", "source": "builtin"}
+{"raw": "24 impasse molière appartement 15", "normalized": "24 Imp. Molière App. 15", "source": "builtin"}
+{"raw": "25 rue victor hugo", "normalized": "25 Rue Victor Hugo", "source": "builtin"}
+{"raw": "26 avenue pasteur appartement 17", "normalized": "26 Av. Pasteur App. 17", "source": "builtin"}
+{"raw": "27 Oak avnue", "normalized": "27 Oak Ave", "source": "builtin"}
+{"raw": "27 Oak blvd rd", "normalized": "27 Oak Blvd", "source": "builtin"}
+{"raw": "27 Oak crso", "normalized": "27 Oak C.so", "source": "builtin"}
+{"raw": "27 Oak pza", "normalized": "27 Oak P.za", "source": "builtin"}
+{"raw": "27 Oak strt", "normalized": "27 Oak St", "source": "builtin"}
+{"raw": "27 Oak vle", "normalized": "27 Oak V.le", "source": "builtin"}
+{"raw": "27 boulevard voltaire", "normalized": "27 Bd Voltaire", "source": "builtin"}
+{"raw": "28 place rivoli appartement 19", "normalized": "28 Pl. Rivoli App. 19", "source": "builtin"}
+{"raw": "29 impasse molière", "normalized": "29 Imp. Molière", "source": "builtin"}
+{"raw": "3 Oak avnue", "normalized": "3 Oak Ave", "source": "builtin"}
+{"raw": "3 Oak blvd rd", "normalized": "3 Oak Blvd", "source": "builtin"}
+{"raw": "3 Oak crso", "normalized": "3 Oak C.so", "source": "builtin"}
+{"raw": "3 Oak pza", "normalized": "3 Oak P.za", "source": "builtin"}
+{"raw": "3 Oak strt", "normalized": "3 Oak St", "source": "builtin"}
+{"raw": "3 Oak vle", "normalized": "3 Oak V.le", "source": "builtin"}
+{"raw": "30 Oak avnue", "normalized": "30 Oak Ave", "source": "builtin"}
+{"raw": "30 Oak blvd rd", "normalized": "30 Oak Blvd", "source": "builtin"}
+{"raw": "30 Oak crso", "normalized": "30 Oak C.so", "source": "builtin"}
+{"raw": "30 Oak pza", "normalized": "30 Oak P.za", "source": "builtin"}
+{"raw": "30 Oak strt", "normalized": "30 Oak St", "source": "builtin"}
+{"raw": "30 Oak vle", "normalized": "30 Oak V.le", "source": "builtin"}
+{"raw": "30 rue victor hugo appartement 21", "normalized": "30 Rue Victor Hugo App. 21", "source": "builtin"}
+{"raw": "31 avenue pasteur", "normalized": "31 Av. Pasteur", "source": "builtin"}
+{"raw": "32 boulevard voltaire appartement 23", "normalized": "32 Bd Voltaire App. 23", "source": "builtin"}
+{"raw": "33 Oak avnue", "normalized": "33 Oak Ave", "source": "builtin"}
+{"raw": "33 Oak blvd rd", "normalized": "33 Oak Blvd", "source": "builtin"}
+{"raw": "33 Oak crso", "normalized": "33 Oak C.so", "source": "builtin"}
+{"raw": "33 Oak pza", "normalized": "33 Oak P.za", "source": "builtin"}
+{"raw": "33 Oak strt", "normalized": "33 Oak St", "source": "builtin"}
+{"raw": "33 Oak vle", "normalized": "33 Oak V.le", "source": "builtin"}
+{"raw": "33 place rivoli", "normalized": "33 Pl. Rivoli", "source": "builtin"}
+{"raw": "34 impasse molière appartement 25", "normalized": "34 Imp. Molière App. 25", "source": "builtin"}
+{"raw": "35 rue victor hugo", "normalized": "35 Rue Victor Hugo", "source": "builtin"}
+{"raw": "36 Oak avnue", "normalized": "36 Oak Ave", "source": "builtin"}
+{"raw": "36 Oak blvd rd", "normalized": "36 Oak Blvd", "source": "builtin"}
+{"raw": "36 Oak crso", "normalized": "36 Oak C.so", "source": "builtin"}
+{"raw": "36 Oak pza", "normalized": "36 Oak P.za", "source": "builtin"}
+{"raw": "36 Oak strt", "normalized": "36 Oak St", "source": "builtin"}
+{"raw": "36 Oak vle", "normalized": "36 Oak V.le", "source": "builtin"}
+{"raw": "36 avenue pasteur appartement 27", "normalized": "36 Av. Pasteur App. 27", "source": "builtin"}
+{"raw": "37 boulevard voltaire", "normalized": "37 Bd Voltaire", "source": "builtin"}
+{"raw": "38 place rivoli appartement 29", "normalized": "38 Pl. Rivoli App. 29", "source": "builtin"}
+{"raw": "39 Oak avnue", "normalized": "39 Oak Ave", "source": "builtin"}
+{"raw": "39 Oak blvd rd", "normalized": "39 Oak Blvd", "source": "builtin"}
+{"raw": "39 Oak crso", "normalized": "39 Oak C.so", "source": "builtin"}
+{"raw": "39 Oak pza", "normalized": "39 Oak P.za", "source": "builtin"}
+{"raw": "39 Oak strt", "normalized": "39 Oak St", "source": "builtin"}
+{"raw": "39 Oak vle", "normalized": "39 Oak V.le", "source": "builtin"}
+{"raw": "39 impasse molière", "normalized": "39 Imp. Molière", "source": "builtin"}
+{"raw": "40 rue victor hugo appartement 31", "normalized": "40 Rue Victor Hugo App. 31", "source": "builtin"}
+{"raw": "41 avenue pasteur", "normalized": "41 Av. Pasteur", "source": "builtin"}
+{"raw": "42 Oak avnue", "normalized": "42 Oak Ave", "source": "builtin"}
+{"raw": "42 Oak blvd rd", "normalized": "42 Oak Blvd", "source": "builtin"}
+{"raw": "42 Oak crso", "normalized": "42 Oak C.so", "source": "builtin"}
+{"raw": "42 Oak pza", "normalized": "42 Oak P.za", "source": "builtin"}
+{"raw": "42 Oak strt", "normalized": "42 Oak St", "source": "builtin"}
+{"raw": "42 Oak vle", "normalized": "42 Oak V.le", "source": "builtin"}
+{"raw": "42 boulevard voltaire appartement 33", "normalized": "42 Bd Voltaire App. 33", "source": "builtin"}
+{"raw": "43 place rivoli", "normalized": "43 Pl. Rivoli", "source": "builtin"}
+{"raw": "44 impasse molière appartement 35", "normalized": "44 Imp. Molière App. 35", "source": "builtin"}
+{"raw": "45 Oak avnue", "normalized": "45 Oak Ave", "source": "builtin"}
+{"raw": "45 Oak blvd rd", "normalized": "45 Oak Blvd", "source": "builtin"}
+{"raw": "45 Oak crso", "normalized": "45 Oak C.so", "source": "builtin"}
+{"raw": "45 Oak pza", "normalized": "45 Oak P.za", "source": "builtin"}
+{"raw": "45 Oak strt", "normalized": "45 Oak St", "source": "builtin"}
+{"raw": "45 Oak vle", "normalized": "45 Oak V.le", "source": "builtin"}
+{"raw": "45 rue victor hugo", "normalized": "45 Rue Victor Hugo", "source": "builtin"}
+{"raw": "46 avenue pasteur appartement 37", "normalized": "46 Av. Pasteur App. 37", "source": "builtin"}
+{"raw": "47 boulevard voltaire", "normalized": "47 Bd Voltaire", "source": "builtin"}
+{"raw": "48 Oak avnue", "normalized": "48 Oak Ave", "source": "builtin"}
+{"raw": "48 Oak blvd rd", "normalized": "48 Oak Blvd", "source": "builtin"}
+{"raw": "48 Oak crso", "normalized": "48 Oak C.so", "source": "builtin"}
+{"raw": "48 Oak pza", "normalized": "48 Oak P.za", "source": "builtin"}
+{"raw": "48 Oak strt", "normalized": "48 Oak St", "source": "builtin"}
+{"raw": "48 Oak vle", "normalized": "48 Oak V.le", "source": "builtin"}
+{"raw": "48 place rivoli appartement 39", "normalized": "48 Pl. Rivoli App. 39", "source": "builtin"}
+{"raw": "49 impasse molière", "normalized": "49 Imp. Molière", "source": "builtin"}
+{"raw": "50 rue victor hugo appartement 41", "normalized": "50 Rue Victor Hugo App. 41", "source": "builtin"}
+{"raw": "51 Oak avnue", "normalized": "51 Oak Ave", "source": "builtin"}
+{"raw": "51 Oak blvd rd", "normalized": "51 Oak Blvd", "source": "builtin"}
+{"raw": "51 Oak crso", "normalized": "51 Oak C.so", "source": "builtin"}
+{"raw": "51 Oak pza", "normalized": "51 Oak P.za", "source": "builtin"}
+{"raw": "51 Oak strt", "normalized": "51 Oak St", "source": "builtin"}
+{"raw": "51 Oak vle", "normalized": "51 Oak V.le", "source": "builtin"}
+{"raw": "51 avenue pasteur", "normalized": "51 Av. Pasteur", "source": "builtin"}
+{"raw": "52 boulevard voltaire appartement 43", "normalized": "52 Bd Voltaire App. 43", "source": "builtin"}
+{"raw": "53 place rivoli", "normalized": "53 Pl. Rivoli", "source": "builtin"}
+{"raw": "54 Oak avnue", "normalized": "54 Oak Ave", "source": "builtin"}
+{"raw": "54 Oak blvd rd", "normalized": "54 Oak Blvd", "source": "builtin"}
+{"raw": "54 Oak crso", "normalized": "54 Oak C.so", "source": "builtin"}
+{"raw": "54 Oak pza", "normalized": "54 Oak P.za", "source": "builtin"}
+{"raw": "54 Oak strt", "normalized": "54 Oak St", "source": "builtin"}
+{"raw": "54 Oak vle", "normalized": "54 Oak V.le", "source": "builtin"}
+{"raw": "54 impasse molière appartement 45", "normalized": "54 Imp. Molière App. 45", "source": "builtin"}
+{"raw": "55 rue victor hugo", "normalized": "55 Rue Victor Hugo", "source": "builtin"}
+{"raw": "56 avenue pasteur appartement 47", "normalized": "56 Av. Pasteur App. 47", "source": "builtin"}
+{"raw": "57 Oak avnue", "normalized": "57 Oak Ave", "source": "builtin"}
+{"raw": "57 Oak blvd rd", "normalized": "57 Oak Blvd", "source": "builtin"}
+{"raw": "57 Oak crso", "normalized": "57 Oak C.so", "source": "builtin"}
+{"raw": "57 Oak pza", "normalized": "57 Oak P.za", "source": "builtin"}
+{"raw": "57 Oak strt", "normalized": "57 Oak St", "source": "builtin"}
+{"raw": "57 Oak vle", "normalized": "57 Oak V.le", "source": "builtin"}
+{"raw": "57 boulevard voltaire", "normalized": "57 Bd Voltaire", "source": "builtin"}
+{"raw": "58 place rivoli appartement 49", "normalized": "58 Pl. Rivoli App. 49", "source": "builtin"}
+{"raw": "59 impasse molière", "normalized": "59 Imp. Molière", "source": "builtin"}
+{"raw": "6 Oak avnue", "normalized": "6 Oak Ave", "source": "builtin"}
+{"raw": "6 Oak blvd rd", "normalized": "6 Oak Blvd", "source": "builtin"}
+{"raw": "6 Oak crso", "normalized": "6 Oak C.so", "source": "builtin"}
+{"raw": "6 Oak pza", "normalized": "6 Oak P.za", "source": "builtin"}
+{"raw": "6 Oak strt", "normalized": "6 Oak St", "source": "builtin"}
+{"raw": "6 Oak vle", "normalized": "6 Oak V.le", "source": "builtin"}
+{"raw": "60 Oak avnue", "normalized": "60 Oak Ave", "source": "builtin"}
+{"raw": "60 Oak blvd rd", "normalized": "60 Oak Blvd", "source": "builtin"}
+{"raw": "60 Oak crso", "normalized": "60 Oak C.so", "source": "builtin"}
+{"raw": "60 Oak pza", "normalized": "60 Oak P.za", "source": "builtin"}
+{"raw": "60 Oak strt", "normalized": "60 Oak St", "source": "builtin"}
+{"raw": "60 Oak vle", "normalized": "60 Oak V.le", "source": "builtin"}
+{"raw": "60 rue victor hugo appartement 51", "normalized": "60 Rue Victor Hugo App. 51", "source": "builtin"}
+{"raw": "61 avenue pasteur", "normalized": "61 Av. Pasteur", "source": "builtin"}
+{"raw": "62 boulevard voltaire appartement 53", "normalized": "62 Bd Voltaire App. 53", "source": "builtin"}
+{"raw": "63 Oak avnue", "normalized": "63 Oak Ave", "source": "builtin"}
+{"raw": "63 Oak blvd rd", "normalized": "63 Oak Blvd", "source": "builtin"}
+{"raw": "63 Oak crso", "normalized": "63 Oak C.so", "source": "builtin"}
+{"raw": "63 Oak pza", "normalized": "63 Oak P.za", "source": "builtin"}
+{"raw": "63 Oak strt", "normalized": "63 Oak St", "source": "builtin"}
+{"raw": "63 Oak vle", "normalized": "63 Oak V.le", "source": "builtin"}
+{"raw": "63 place rivoli", "normalized": "63 Pl. Rivoli", "source": "builtin"}
+{"raw": "64 impasse molière appartement 55", "normalized": "64 Imp. Molière App. 55", "source": "builtin"}
+{"raw": "66 Oak avnue", "normalized": "66 Oak Ave", "source": "builtin"}
+{"raw": "66 Oak blvd rd", "normalized": "66 Oak Blvd", "source": "builtin"}
+{"raw": "66 Oak crso", "normalized": "66 Oak C.so", "source": "builtin"}
+{"raw": "66 Oak pza", "normalized": "66 Oak P.za", "source": "builtin"}
+{"raw": "66 Oak strt", "normalized": "66 Oak St", "source": "builtin"}
+{"raw": "66 Oak vle", "normalized": "66 Oak V.le", "source": "builtin"}
+{"raw": "69 Oak avnue", "normalized": "69 Oak Ave", "source": "builtin"}
+{"raw": "69 Oak blvd rd", "normalized": "69 Oak Blvd", "source": "builtin"}
+{"raw": "69 Oak crso", "normalized": "69 Oak C.so", "source": "builtin"}
+{"raw": "69 Oak pza", "normalized": "69 Oak P.za", "source": "builtin"}
+{"raw": "69 Oak strt", "normalized": "69 Oak St", "source": "builtin"}
+{"raw": "69 Oak vle", "normalized": "69 Oak V.le", "source": "builtin"}
+{"raw": "72 Oak avnue", "normalized": "72 Oak Ave", "source": "builtin"}
+{"raw": "72 Oak blvd rd", "normalized": "72 Oak Blvd", "source": "builtin"}
+{"raw": "72 Oak crso", "normalized": "72 Oak C.so", "source": "builtin"}
+{"raw": "72 Oak pza", "normalized": "72 Oak P.za", "source": "builtin"}
+{"raw": "72 Oak strt", "normalized": "72 Oak St", "source": "builtin"}
+{"raw": "72 Oak vle", "normalized": "72 Oak V.le", "source": "builtin"}
+{"raw": "75 Oak avnue", "normalized": "75 Oak Ave", "source": "builtin"}
+{"raw": "75 Oak blvd rd", "normalized": "75 Oak Blvd", "source": "builtin"}
+{"raw": "75 Oak crso", "normalized": "75 Oak C.so", "source": "builtin"}
+{"raw": "75 Oak pza", "normalized": "75 Oak P.za", "source": "builtin"}
+{"raw": "75 Oak strt", "normalized": "75 Oak St", "source": "builtin"}
+{"raw": "75 Oak vle", "normalized": "75 Oak V.le", "source": "builtin"}
+{"raw": "78 Oak avnue", "normalized": "78 Oak Ave", "source": "builtin"}
+{"raw": "78 Oak blvd rd", "normalized": "78 Oak Blvd", "source": "builtin"}
+{"raw": "78 Oak crso", "normalized": "78 Oak C.so", "source": "builtin"}
+{"raw": "78 Oak pza", "normalized": "78 Oak P.za", "source": "builtin"}
+{"raw": "78 Oak strt", "normalized": "78 Oak St", "source": "builtin"}
+{"raw": "78 Oak vle", "normalized": "78 Oak V.le", "source": "builtin"}
+{"raw": "81 Oak avnue", "normalized": "81 Oak Ave", "source": "builtin"}
+{"raw": "81 Oak blvd rd", "normalized": "81 Oak Blvd", "source": "builtin"}
+{"raw": "81 Oak crso", "normalized": "81 Oak C.so", "source": "builtin"}
+{"raw": "81 Oak pza", "normalized": "81 Oak P.za", "source": "builtin"}
+{"raw": "81 Oak strt", "normalized": "81 Oak St", "source": "builtin"}
+{"raw": "81 Oak vle", "normalized": "81 Oak V.le", "source": "builtin"}
+{"raw": "84 Oak avnue", "normalized": "84 Oak Ave", "source": "builtin"}
+{"raw": "84 Oak blvd rd", "normalized": "84 Oak Blvd", "source": "builtin"}
+{"raw": "84 Oak crso", "normalized": "84 Oak C.so", "source": "builtin"}
+{"raw": "84 Oak pza", "normalized": "84 Oak P.za", "source": "builtin"}
+{"raw": "84 Oak strt", "normalized": "84 Oak St", "source": "builtin"}
+{"raw": "84 Oak vle", "normalized": "84 Oak V.le", "source": "builtin"}
+{"raw": "87 Oak avnue", "normalized": "87 Oak Ave", "source": "builtin"}
+{"raw": "87 Oak blvd rd", "normalized": "87 Oak Blvd", "source": "builtin"}
+{"raw": "87 Oak crso", "normalized": "87 Oak C.so", "source": "builtin"}
+{"raw": "87 Oak pza", "normalized": "87 Oak P.za", "source": "builtin"}
+{"raw": "87 Oak strt", "normalized": "87 Oak St", "source": "builtin"}
+{"raw": "87 Oak vle", "normalized": "87 Oak V.le", "source": "builtin"}
+{"raw": "9 Oak avnue", "normalized": "9 Oak Ave", "source": "builtin"}
+{"raw": "9 Oak blvd rd", "normalized": "9 Oak Blvd", "source": "builtin"}
+{"raw": "9 Oak crso", "normalized": "9 Oak C.so", "source": "builtin"}
+{"raw": "9 Oak pza", "normalized": "9 Oak P.za", "source": "builtin"}
+{"raw": "9 Oak strt", "normalized": "9 Oak St", "source": "builtin"}
+{"raw": "9 Oak vle", "normalized": "9 Oak V.le", "source": "builtin"}
+{"raw": "90 Oak avnue", "normalized": "90 Oak Ave", "source": "builtin"}
+{"raw": "90 Oak blvd rd", "normalized": "90 Oak Blvd", "source": "builtin"}
+{"raw": "90 Oak crso", "normalized": "90 Oak C.so", "source": "builtin"}
+{"raw": "90 Oak pza", "normalized": "90 Oak P.za", "source": "builtin"}
+{"raw": "90 Oak strt", "normalized": "90 Oak St", "source": "builtin"}
+{"raw": "90 Oak vle", "normalized": "90 Oak V.le", "source": "builtin"}
+{"raw": "93 Oak avnue", "normalized": "93 Oak Ave", "source": "builtin"}
+{"raw": "93 Oak blvd rd", "normalized": "93 Oak Blvd", "source": "builtin"}
+{"raw": "93 Oak crso", "normalized": "93 Oak C.so", "source": "builtin"}
+{"raw": "93 Oak pza", "normalized": "93 Oak P.za", "source": "builtin"}
+{"raw": "93 Oak strt", "normalized": "93 Oak St", "source": "builtin"}
+{"raw": "93 Oak vle", "normalized": "93 Oak V.le", "source": "builtin"}
+{"raw": "96 Oak avnue", "normalized": "96 Oak Ave", "source": "builtin"}
+{"raw": "96 Oak blvd rd", "normalized": "96 Oak Blvd", "source": "builtin"}
+{"raw": "96 Oak crso", "normalized": "96 Oak C.so", "source": "builtin"}
+{"raw": "96 Oak pza", "normalized": "96 Oak P.za", "source": "builtin"}
+{"raw": "96 Oak strt", "normalized": "96 Oak St", "source": "builtin"}
+{"raw": "96 Oak vle", "normalized": "96 Oak V.le", "source": "builtin"}
+{"raw": "99 Oak avnue", "normalized": "99 Oak Ave", "source": "builtin"}
+{"raw": "99 Oak blvd rd", "normalized": "99 Oak Blvd", "source": "builtin"}
+{"raw": "99 Oak crso", "normalized": "99 Oak C.so", "source": "builtin"}
+{"raw": "99 Oak pza", "normalized": "99 Oak P.za", "source": "builtin"}
+{"raw": "99 Oak strt", "normalized": "99 Oak St", "source": "builtin"}
+{"raw": "99 Oak vle", "normalized": "99 Oak V.le", "source": "builtin"}
+{"raw": "appartement 12", "normalized": "App. 12", "source": "builtin"}
+{"raw": "appartement 3b", "normalized": "App. 3B", "source": "builtin"}
+{"raw": "bâtiment 2", "normalized": "Bât. 2", "source": "builtin"}
+{"raw": "escalier 1", "normalized": "Esc. 1", "source": "builtin"}
+{"raw": "étage 4", "normalized": "Ét. 4", "source": "builtin"}

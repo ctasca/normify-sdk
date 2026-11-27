@@ -1,0 +1,4 @@
+{"raw_template":"tel ext {num_0} dash {num_1}","normalized_template":"{num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"fone {num_0} {num_1}","normalized_template":"{num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"tel ext {slot_0} dash {slot_1}","normalized_template":"{slot_0}-{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"fone {slot_0} {slot_1}","normalized_template":"{slot_0}-{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}

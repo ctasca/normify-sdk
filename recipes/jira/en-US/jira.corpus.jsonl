@@ -1,0 +1,3 @@
+{"raw": "blocker bug", "normalized": "P0", "source": "user"}
+{"raw": "in code review", "normalized": "status:review", "source": "user"}
+{"raw": "ready for qa", "normalized": "status:qa", "source": "user"}

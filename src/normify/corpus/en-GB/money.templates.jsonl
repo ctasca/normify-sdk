@@ -1,0 +1,17 @@
+{"raw_template":"{num_0} pence","normalized_template":"£0.{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} quid","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pounds sterling","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pounds {num_1} pence","normalized_template":"£{num_0}.{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} pounds and {num_1} pence","normalized_template":"£{num_0}.{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} pounds","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nicker","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} nicker","normalized_template":"about £{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} bob","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} bob","normalized_template":"about £{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} notes","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} notes","normalized_template":"about £{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sterling","normalized_template":"£{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} sterling","normalized_template":"about £{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} nicker","normalized_template":"£{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} bob","normalized_template":"£{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} notes","normalized_template":"£{slot_0}","slots":["slot_0"],"source":"induced"}

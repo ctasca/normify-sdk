@@ -1,0 +1,70 @@
+{"raw_template":"{num_0} north main street apartment 1b","normalized_template":"{num_0} N Main St Apt 1B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak ave","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm boulevard apartment 3b","normalized_template":"{num_0} E Elm Blvd Apt 3B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple road","normalized_template":"{num_0} Maple Rd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset drive apartment 5b","normalized_template":"{num_0} NE Sunset Dr Apt 5B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} main lan","normalized_template":"{num_0} Main Ln","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} south oak court apartment 7b","normalized_template":"{num_0} S Oak Ct Apt 7B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} elm pl","normalized_template":"{num_0} Elm Pl","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} west maple way apartment 9b","normalized_template":"{num_0} W Maple Way Apt 9B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sunset parkway","normalized_template":"{num_0} Sunset Pkwy","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} north main circle apartment 11b","normalized_template":"{num_0} N Main Cir Apt 11B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak st","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm avenue apartment 13b","normalized_template":"{num_0} E Elm Ave Apt 13B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple boulevard","normalized_template":"{num_0} Maple Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset road apartment 15b","normalized_template":"{num_0} NE Sunset Rd Apt 15B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} main dr","normalized_template":"{num_0} Main Dr","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} south oak lane apartment 17b","normalized_template":"{num_0} S Oak Ln Apt 17B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} elm court","normalized_template":"{num_0} Elm Ct","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} west maple place apartment 19b","normalized_template":"{num_0} W Maple Pl Apt 19B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sunset way","normalized_template":"{num_0} Sunset Way","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} north main parkway apartment 21b","normalized_template":"{num_0} N Main Pkwy Apt 21B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak cir","normalized_template":"{num_0} Oak Cir","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm street apartment 23b","normalized_template":"{num_0} E Elm St Apt 23B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple ave","normalized_template":"{num_0} Maple Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset boulevard apartment 25b","normalized_template":"{num_0} NE Sunset Blvd Apt 25B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} main road","normalized_template":"{num_0} Main Rd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} south oak drive apartment 27b","normalized_template":"{num_0} S Oak Dr Apt 27B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} elm lan","normalized_template":"{num_0} Elm Ln","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} west maple court apartment 29b","normalized_template":"{num_0} W Maple Ct Apt 29B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sunset pl","normalized_template":"{num_0} Sunset Pl","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} north main way apartment 31b","normalized_template":"{num_0} N Main Way Apt 31B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak parkway","normalized_template":"{num_0} Oak Pkwy","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm circle apartment 33b","normalized_template":"{num_0} E Elm Cir Apt 33B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple st","normalized_template":"{num_0} Maple St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset avenue apartment 35b","normalized_template":"{num_0} NE Sunset Ave Apt 35B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} main boulevard","normalized_template":"{num_0} Main Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} south oak road apartment 37b","normalized_template":"{num_0} S Oak Rd Apt 37B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} elm dr","normalized_template":"{num_0} Elm Dr","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} west maple lane apartment 39b","normalized_template":"{num_0} W Maple Ln Apt 39B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sunset court","normalized_template":"{num_0} Sunset Ct","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} north main place apartment 41b","normalized_template":"{num_0} N Main Pl Apt 41B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak way","normalized_template":"{num_0} Oak Way","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm parkway apartment 43b","normalized_template":"{num_0} E Elm Pkwy Apt 43B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple cir","normalized_template":"{num_0} Maple Cir","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset street apartment 45b","normalized_template":"{num_0} NE Sunset St Apt 45B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} main ave","normalized_template":"{num_0} Main Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} south oak boulevard apartment 47b","normalized_template":"{num_0} S Oak Blvd Apt 47B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} elm road","normalized_template":"{num_0} Elm Rd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} west maple drive apartment 49b","normalized_template":"{num_0} W Maple Dr Apt 49B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sunset lan","normalized_template":"{num_0} Sunset Ln","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} north main court apartment 51b","normalized_template":"{num_0} N Main Ct Apt 51B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} oak pl","normalized_template":"{num_0} Oak Pl","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} east elm way apartment 53b","normalized_template":"{num_0} E Elm Way Apt 53B","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} maple parkway","normalized_template":"{num_0} Maple Pkwy","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} northeast sunset circle apartment 55b","normalized_template":"{num_0} NE Sunset Cir Apt 55B","slots":["num_0"],"source":"induced"}
+{"raw_template":"building {num_0}","normalized_template":"Bldg {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"floor {num_0}","normalized_template":"Fl {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"suite {num_0}","normalized_template":"Ste {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

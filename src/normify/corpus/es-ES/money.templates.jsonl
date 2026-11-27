@@ -1,0 +1,11 @@
+{"raw_template":"{num_0} lucas","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mangos","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pavos","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} lucas circa","normalized_template":"${num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mangos circa","normalized_template":"${num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pavos circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} verdes","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} verdes circa","normalized_template":"${num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} lucas","normalized_template":"${slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mangos","normalized_template":"${slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} pavos","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}

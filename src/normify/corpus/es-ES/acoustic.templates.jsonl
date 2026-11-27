@@ -1,0 +1,52 @@
+{"raw_template":"tipo tipo {num_0} item 10","normalized_template":"diez item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say digamos cien cien now {slot_0}","normalized_template":"say cien now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos cincuenta cincuenta now {slot_0}","normalized_template":"say cincuenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos cuarenta cuarenta now {slot_0}","normalized_template":"say cuarenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos diez diez now {slot_0}","normalized_template":"say diez now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos noventa noventa now {slot_0}","normalized_template":"say noventa now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos ochenta ochenta now {slot_0}","normalized_template":"say ochenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos sesenta sesenta now {slot_0}","normalized_template":"say sesenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos setenta setenta now {slot_0}","normalized_template":"say setenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos treinta treinta now {slot_0}","normalized_template":"say treinta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say digamos veinte veinte now {slot_0}","normalized_template":"say veinte now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh cien cien now {slot_0}","normalized_template":"say cien now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh cincuenta cincuenta now {slot_0}","normalized_template":"say cincuenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh cuarenta cuarenta now {slot_0}","normalized_template":"say cuarenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh diez diez now {slot_0}","normalized_template":"say diez now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh noventa noventa now {slot_0}","normalized_template":"say noventa now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh ochenta ochenta now {slot_0}","normalized_template":"say ochenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh sesenta sesenta now {slot_0}","normalized_template":"say sesenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh setenta setenta now {slot_0}","normalized_template":"say setenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh treinta treinta now {slot_0}","normalized_template":"say treinta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say eh veinte veinte now {slot_0}","normalized_template":"say veinte now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo cien cien now {slot_0}","normalized_template":"say cien now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo cincuenta cincuenta now {slot_0}","normalized_template":"say cincuenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo cuarenta cuarenta now {slot_0}","normalized_template":"say cuarenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo diez diez now {slot_0}","normalized_template":"say diez now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo noventa noventa now {slot_0}","normalized_template":"say noventa now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo ochenta ochenta now {slot_0}","normalized_template":"say ochenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo sesenta sesenta now {slot_0}","normalized_template":"say sesenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo setenta setenta now {slot_0}","normalized_template":"say setenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo treinta treinta now {slot_0}","normalized_template":"say treinta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tipo veinte veinte now {slot_0}","normalized_template":"say veinte now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea cien cien now {slot_0}","normalized_template":"say cien now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea cincuenta cincuenta now {slot_0}","normalized_template":"say cincuenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea cuarenta cuarenta now {slot_0}","normalized_template":"say cuarenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea diez diez now {slot_0}","normalized_template":"say diez now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea noventa noventa now {slot_0}","normalized_template":"say noventa now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea ochenta ochenta now {slot_0}","normalized_template":"say ochenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea sesenta sesenta now {slot_0}","normalized_template":"say sesenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea setenta setenta now {slot_0}","normalized_template":"say setenta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea treinta treinta now {slot_0}","normalized_template":"say treinta now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say o sea veinte veinte now {slot_0}","normalized_template":"say veinte now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo cien item {slot_0}","normalized_template":"cien item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo {slot_0} item {slot_1}","normalized_template":"{slot_0} item {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"tipo tipo cincuenta item {slot_0}","normalized_template":"cincuenta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo cuarenta item {slot_0}","normalized_template":"cuarenta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo diez item {slot_0}","normalized_template":"diez item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo noventa item {slot_0}","normalized_template":"noventa item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo ochenta item {slot_0}","normalized_template":"ochenta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo sesenta item {slot_0}","normalized_template":"sesenta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo setenta item {slot_0}","normalized_template":"setenta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo treinta item {slot_0}","normalized_template":"treinta item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tipo tipo veinte item {slot_0}","normalized_template":"veinte item {slot_0}","slots":["slot_0"],"source":"induced"}

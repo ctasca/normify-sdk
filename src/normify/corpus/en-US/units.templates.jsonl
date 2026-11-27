@@ -1,0 +1,51 @@
+{"raw_template":"{num_0} amperes","normalized_template":"{num_0} A","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pa","normalized_template":"{num_0} Pa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilometers per h","normalized_template":"{num_0} km/h","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilopa","normalized_template":"{num_0} kPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} watts","normalized_template":"{num_0} W","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millim","normalized_template":"{num_0} mm","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} met","normalized_template":"{num_0} t","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} gigabytes","normalized_template":"{num_0} GB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} liters","normalized_template":"{num_0} L","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} terabytes","normalized_template":"{num_0} TB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} gigahertz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} square meters","normalized_template":"{num_0} m²","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilog","normalized_template":"{num_0} kg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millig","normalized_template":"{num_0} mg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilocal","normalized_template":"{num_0} kcal","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} volts","normalized_template":"{num_0} V","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} centim","normalized_template":"{num_0} cm","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilom","normalized_template":"{num_0} km","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pounds per square i","normalized_template":"{num_0} psi","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} degrees celsius","normalized_template":"{num_0}°C","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} hertz","normalized_template":"{num_0} Hz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilojoules","normalized_template":"{num_0} kJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilowatt h","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milliliters","normalized_template":"{num_0} mL","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} megabytes","normalized_template":"{num_0} MB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} feet","normalized_template":"{num_0} ft","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} miles per h","normalized_template":"{num_0} mph","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} beats per m","normalized_template":"{num_0} bpm","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} ounces","normalized_template":"{num_0} oz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} degrees fahrenheit","normalized_template":"{num_0}°F","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo meters","normalized_template":"{num_0} km","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milli liters","normalized_template":"{num_0} mL","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo grams","normalized_template":"{num_0} kg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} giga bytes","normalized_template":"{num_0} GB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega bytes","normalized_template":"{num_0} MB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} deg C","normalized_template":"{num_0} °C","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} deg F","normalized_template":"{num_0} °F","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilog","normalized_template":"{slot_0} kg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} millig","normalized_template":"{slot_0} mg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilom","normalized_template":"{slot_0} km","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} square meters","normalized_template":"{slot_0} m²","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo meters","normalized_template":"{slot_0} km","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milli liters","normalized_template":"{slot_0} mL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo grams","normalized_template":"{slot_0} kg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} giga bytes","normalized_template":"{slot_0} GB","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega bytes","normalized_template":"{slot_0} MB","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg C","normalized_template":"{slot_0} °C","slots":["slot_0"],"source":"induced"}
+{"raw_template":"2 deg {slot_0}","normalized_template":"2 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg {slot_1}","normalized_template":"{slot_0} °{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"4 deg {slot_0}","normalized_template":"4 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg F","normalized_template":"{slot_0} °F","slots":["slot_0"],"source":"induced"}

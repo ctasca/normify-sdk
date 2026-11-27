@@ -1,0 +1,53 @@
+{"raw_template":"{num_0}% confidence interval","normalized_template":"{num_0}% CI","slots":["num_0"],"source":"induced"}
+{"raw_template":"auc {num_0}","normalized_template":"AUC = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"batch size {num_0}","normalized_template":"batch_size={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"dropout {num_0}","normalized_template":"dropout={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"epochs {num_0}","normalized_template":"epochs={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"f1 score equals {num_0}","normalized_template":"F1 = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"f1-score {num_0}","normalized_template":"F1 = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"learning rate {num_0}","normalized_template":"lr={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"learning rate 1e-{num_0}","normalized_template":"lr=1e-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"mae {num_0}","normalized_template":"MAE = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"mape {num_0}%","normalized_template":"MAPE = {num_0}%","slots":["num_0"],"source":"induced"}
+{"raw_template":"p value equals {num_0}","normalized_template":"p = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"p value greater than {num_0}","normalized_template":"p > {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"p-value less than {num_0}","normalized_template":"p < {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"r squared equals {num_0}","normalized_template":"R² = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"r-squared {num_0}","normalized_template":"R² = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"rmse {num_0}","normalized_template":"RMSE = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"roc auc {num_0}","normalized_template":"ROC-AUC = {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"top k {num_0}","normalized_template":"top-k={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"top p {num_0}","normalized_template":"top-p={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"weight decay {num_0}","normalized_template":"weight_decay={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"pval below {num_0}","normalized_template":"p < {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"r2score {num_0}","normalized_template":"R² ={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"f1score {num_0}","normalized_template":"F1 ={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"aucscore {num_0}","normalized_template":"AUC ={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"rmsescore {num_0}","normalized_template":"RMSE ={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"maescore {num_0}","normalized_template":"MAE ={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"lrstep {num_0}","normalized_template":"lr={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"bsz {num_0}","normalized_template":"batch_size={num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} confidence interval","normalized_template":"{slot_0} CI","slots":["slot_0"],"source":"induced"}
+{"raw_template":"batch size {slot_0}","normalized_template":"batch_size={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"learning rate {slot_0}","normalized_template":"lr={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"roc auc {slot_0}","normalized_template":"ROC-AUC = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"weight decay {slot_0}","normalized_template":"weight_decay={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"pval below {slot_0}","normalized_template":"p < {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"auc {slot_0}","normalized_template":"AUC = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"dropout {slot_0}","normalized_template":"dropout={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"f1-score {slot_0}","normalized_template":"F1 = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"mae {slot_0}","normalized_template":"MAE = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"r-squared {slot_0}","normalized_template":"R² = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"rmse {slot_0}","normalized_template":"RMSE = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"r2score {slot_0}","normalized_template":"R² ={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"f1score {slot_0}","normalized_template":"F1 ={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"aucscore {slot_0}","normalized_template":"AUC ={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"rmsescore {slot_0}","normalized_template":"RMSE ={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"maescore {slot_0}","normalized_template":"MAE ={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"lrstep {slot_0}","normalized_template":"lr={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bsz {slot_0}","normalized_template":"batch_size={slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"f1 score equals {slot_0}","normalized_template":"F1 = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"p value equals {slot_0}","normalized_template":"p = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"p-value less than {slot_0}","normalized_template":"p < {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"r squared equals {slot_0}","normalized_template":"R² = {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"p value greater than {slot_0}","normalized_template":"p > {slot_0}","slots":["slot_0"],"source":"induced"}

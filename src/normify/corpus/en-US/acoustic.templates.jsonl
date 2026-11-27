@@ -1,0 +1,50 @@
+{"raw_template":"like like twenny item {num_0}","normalized_template":"twenny item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say like twenny twenny now {num_0}","normalized_template":"say twenny now {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"like like hunnid item {num_0}","normalized_template":"hunnid item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say like hunnid hunnid now {num_0}","normalized_template":"say hunnid now {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"like like {num_0} item 10","normalized_template":"ten item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say uhm thirty thirty now {slot_0}","normalized_template":"say thirty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm forty forty now {slot_0}","normalized_template":"say forty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm fifty fifty now {slot_0}","normalized_template":"say fifty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm sixty sixty now {slot_0}","normalized_template":"say sixty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm seventy seventy now {slot_0}","normalized_template":"say seventy now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm eighty eighty now {slot_0}","normalized_template":"say eighty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm ninety ninety now {slot_0}","normalized_template":"say ninety now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say uhm ten ten now {slot_0}","normalized_template":"say ten now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like twenny twenny now {slot_0}","normalized_template":"say twenny now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like thirty thirty now {slot_0}","normalized_template":"say thirty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like forty forty now {slot_0}","normalized_template":"say forty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like fifty fifty now {slot_0}","normalized_template":"say fifty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like sixty sixty now {slot_0}","normalized_template":"say sixty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like seventy seventy now {slot_0}","normalized_template":"say seventy now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like eighty eighty now {slot_0}","normalized_template":"say eighty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like ninety ninety now {slot_0}","normalized_template":"say ninety now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like hunnid hunnid now {slot_0}","normalized_template":"say hunnid now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say like ten ten now {slot_0}","normalized_template":"say ten now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically thirty thirty now {slot_0}","normalized_template":"say thirty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically forty forty now {slot_0}","normalized_template":"say forty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically fifty fifty now {slot_0}","normalized_template":"say fifty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically sixty sixty now {slot_0}","normalized_template":"say sixty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically seventy seventy now {slot_0}","normalized_template":"say seventy now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically eighty eighty now {slot_0}","normalized_template":"say eighty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically ninety ninety now {slot_0}","normalized_template":"say ninety now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say basically ten ten now {slot_0}","normalized_template":"say ten now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like {slot_0} item {slot_1}","normalized_template":"{slot_0} item {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"like like twenny item {slot_0}","normalized_template":"twenny item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like thirty item {slot_0}","normalized_template":"thirty item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like forty item {slot_0}","normalized_template":"forty item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like fifty item {slot_0}","normalized_template":"fifty item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like sixty item {slot_0}","normalized_template":"sixty item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like seventy item {slot_0}","normalized_template":"seventy item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like eighty item {slot_0}","normalized_template":"eighty item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like ninety item {slot_0}","normalized_template":"ninety item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like hunnid item {slot_0}","normalized_template":"hunnid item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"like like ten item {slot_0}","normalized_template":"ten item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know thirty thirty now {slot_0}","normalized_template":"say thirty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know forty forty now {slot_0}","normalized_template":"say forty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know fifty fifty now {slot_0}","normalized_template":"say fifty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know sixty sixty now {slot_0}","normalized_template":"say sixty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know seventy seventy now {slot_0}","normalized_template":"say seventy now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know eighty eighty now {slot_0}","normalized_template":"say eighty now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know ninety ninety now {slot_0}","normalized_template":"say ninety now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say you know ten ten now {slot_0}","normalized_template":"say ten now {slot_0}","slots":["slot_0"],"source":"induced"}

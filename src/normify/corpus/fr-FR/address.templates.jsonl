@@ -1,0 +1,36 @@
+{"raw_template":"{num_0} rue victor hugo appartement {num_1}","normalized_template":"{num_0} Rue Victor Hugo App. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} avenue pasteur","normalized_template":"{num_0} Av. Pasteur","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} boulevard voltaire appartement {num_1}","normalized_template":"{num_0} Bd Voltaire App. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} place rivoli","normalized_template":"{num_0} Pl. Rivoli","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} impasse molière appartement {num_1}","normalized_template":"{num_0} Imp. Molière App. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} rue victor hugo","normalized_template":"{num_0} Rue Victor Hugo","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} avenue pasteur appartement {num_1}","normalized_template":"{num_0} Av. Pasteur App. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} boulevard voltaire","normalized_template":"{num_0} Bd Voltaire","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} place rivoli appartement {num_1}","normalized_template":"{num_0} Pl. Rivoli App. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} impasse molière","normalized_template":"{num_0} Imp. Molière","slots":["num_0"],"source":"induced"}
+{"raw_template":"appartement {num_0}","normalized_template":"App. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"bâtiment {num_0}","normalized_template":"Bât. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"escalier {num_0}","normalized_template":"Esc. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"étage {num_0}","normalized_template":"Ét. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} rue victor hugo appartement {slot_1}","normalized_template":"{slot_0} Rue Victor Hugo App. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} avenue pasteur","normalized_template":"{slot_0} Av. Pasteur","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} place rivoli","normalized_template":"{slot_0} Pl. Rivoli","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} boulevard voltaire","normalized_template":"{slot_0} Bd Voltaire","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} impasse molière","normalized_template":"{slot_0} Imp. Molière","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} boulevard voltaire appartement {slot_1}","normalized_template":"{slot_0} Bd Voltaire App. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} impasse molière appartement {slot_1}","normalized_template":"{slot_0} Imp. Molière App. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} avenue pasteur appartement {slot_1}","normalized_template":"{slot_0} Av. Pasteur App. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} place rivoli appartement {slot_1}","normalized_template":"{slot_0} Pl. Rivoli App. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} rue victor hugo","normalized_template":"{slot_0} Rue Victor Hugo","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

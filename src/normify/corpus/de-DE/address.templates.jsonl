@@ -1,0 +1,45 @@
+{"raw_template":"aufgang {num_0}","normalized_template":"Aufg. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"etage {num_0}","normalized_template":"Et. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"friedrichallee {num_0}","normalized_template":"Friedrich Allee {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"friedricher straße {num_0}","normalized_template":"Friedricher Str. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"friedrichstraße {num_0} wohnung {num_1}","normalized_template":"Friedrichstr. {num_0} Whg. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"goetheallee {num_0}","normalized_template":"Goethe Allee {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"goetheer straße {num_0}","normalized_template":"Goetheer Str. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"goethestraße {num_0} wohnung {num_1}","normalized_template":"Goethestr. {num_0} Whg. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"hauptallee {num_0}","normalized_template":"Haupt Allee {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"haupter straße {num_0}","normalized_template":"Haupter Str. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"hauptstraße {num_0} wohnung {num_1}","normalized_template":"Hauptstr. {num_0} Whg. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"lindenallee {num_0}","normalized_template":"Linden Allee {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"lindener straße {num_0}","normalized_template":"Lindener Str. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"lindenstraße {num_0} wohnung {num_1}","normalized_template":"Lindenstr. {num_0} Whg. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"schillerallee {num_0}","normalized_template":"Schiller Allee {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"schillerer straße {num_0}","normalized_template":"Schillerer Str. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"schillerstraße {num_0} wohnung {num_1}","normalized_template":"Schillerstr. {num_0} Whg. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"wohnung {num_0}","normalized_template":"Whg. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"friedrichallee {slot_0}","normalized_template":"Friedrich Allee {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"goetheallee {slot_0}","normalized_template":"Goethe Allee {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"hauptallee {slot_0}","normalized_template":"Haupt Allee {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"lindenallee {slot_0}","normalized_template":"Linden Allee {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"schillerallee {slot_0}","normalized_template":"Schiller Allee {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"friedricher straße {slot_0}","normalized_template":"Friedricher Str. {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"goetheer straße {slot_0}","normalized_template":"Goetheer Str. {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"haupter straße {slot_0}","normalized_template":"Haupter Str. {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"lindener straße {slot_0}","normalized_template":"Lindener Str. {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"schillerer straße {slot_0}","normalized_template":"Schillerer Str. {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"friedrichstraße {slot_0} wohnung {slot_1}","normalized_template":"Friedrichstr. {slot_0} Whg. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"goethestraße {slot_0} wohnung {slot_1}","normalized_template":"Goethestr. {slot_0} Whg. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"hauptstraße {slot_0} wohnung {slot_1}","normalized_template":"Hauptstr. {slot_0} Whg. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"lindenstraße {slot_0} wohnung {slot_1}","normalized_template":"Lindenstr. {slot_0} Whg. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"schillerstraße {slot_0} wohnung {slot_1}","normalized_template":"Schillerstr. {slot_0} Whg. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

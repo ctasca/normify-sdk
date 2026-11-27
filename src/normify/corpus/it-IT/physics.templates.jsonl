@@ -1,0 +1,73 @@
+{"raw_template":"{num_0} megaelettronvolt","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} chilogrammo metri al s","normalized_template":"{num_0} kg·m/s","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} megahertz","normalized_template":"{num_0} MHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nanotesla","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilohertz","normalized_template":"{num_0} kHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milliwatt","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} watt per metro kelvin","normalized_template":"{num_0} W/(m·K)","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millitesla","normalized_template":"{num_0} mT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} megawatt","normalized_template":"{num_0} MW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} ch","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilovolt","normalized_template":"{num_0} kV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} femtos","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millivolt","normalized_template":"{num_0} mV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} megaohm","normalized_template":"{num_0} MΩ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} picos","normalized_template":"{num_0} ps","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kiloohm","normalized_template":"{num_0} kΩ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilojoule","normalized_template":"{num_0} kJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} gigahertz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millijoule","normalized_template":"{num_0} mJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} chiloelettronvolt","normalized_template":"{num_0} keV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilopa","normalized_template":"{num_0} kPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega","normalized_template":"{num_0} MPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} ohm","normalized_template":"{num_0} Ω","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} hertz","normalized_template":"{num_0} Hz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} tesla","normalized_template":"{num_0} T","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} joule","normalized_template":"{num_0} J","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} microcoulomb","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nanocoulomb","normalized_template":"{num_0} nC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} joule per chilogrammo kelvin","normalized_template":"{num_0} J/(kg·K)","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} newton per metro quadrato","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} metri al secondo quadrato","normalized_template":"{num_0} m/s^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} m/sec^{num_1}","normalized_template":"{num_0} m/s^{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} N/sq m","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega eV","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} micro C","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nano T","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} femto sec","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} giga Hz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milli W","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo Wh","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} megaelettronvolt","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} megahertz","normalized_template":"{slot_0} MHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} nanotesla","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilohertz","normalized_template":"{slot_0} kHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milliwatt","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} millitesla","normalized_template":"{slot_0} mT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} megawatt","normalized_template":"{slot_0} MW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilovolt","normalized_template":"{slot_0} kV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} femtos","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} millivolt","normalized_template":"{slot_0} mV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} megaohm","normalized_template":"{slot_0} MΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} picos","normalized_template":"{slot_0} ps","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kiloohm","normalized_template":"{slot_0} kΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilojoule","normalized_template":"{slot_0} kJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} gigahertz","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} millijoule","normalized_template":"{slot_0} mJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} chiloelettronvolt","normalized_template":"{slot_0} keV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilopa","normalized_template":"{slot_0} kPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega","normalized_template":"{slot_0} MPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} ohm","normalized_template":"{slot_0} Ω","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} hertz","normalized_template":"{slot_0} Hz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} joule","normalized_template":"{slot_0} J","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} microcoulomb","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} nanocoulomb","normalized_template":"{slot_0} nC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} m/sec^2","normalized_template":"{slot_0} m/s^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} N/sq m","normalized_template":"{slot_0} N/m^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega eV","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} micro C","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} nano T","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} femto sec","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} giga Hz","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milli W","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo Wh","normalized_template":"{slot_0} kWh","slots":["slot_0"],"source":"induced"}

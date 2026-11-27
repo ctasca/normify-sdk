@@ -1,0 +1,11 @@
+{"raw_template":"{num_0} clams","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} greenbacks","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} simoleons","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} bucks","normalized_template":"about ${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} clams","normalized_template":"about ${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} greenbacks","normalized_template":"about ${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"about {num_0} simoleons","normalized_template":"about ${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} bucks","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} clams","normalized_template":"${slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} greenbacks","normalized_template":"${slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} simoleons","normalized_template":"${slot_0}","slots":["slot_0"],"source":"induced"}

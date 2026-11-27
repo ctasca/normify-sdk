@@ -1,0 +1,180 @@
+{"raw": "alex dash lee at company dot io", "normalized": "alex-lee@company.io", "source": "builtin"}
+{"raw": "docs dot python dot org", "normalized": "docs.python.org", "source": "builtin"}
+{"raw": "h t t p s colon slash slash example dot org slash docs", "normalized": "https://example.org/docs", "source": "builtin"}
+{"raw": "htpps://geemail.ac.uk/j.doe", "normalized": "https://geemail.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.ac.uk/m.rossi", "normalized": "https://geemail.ac.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://geemail.co.uk/j.doe", "normalized": "https://geemail.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.co.uk/m.rossi", "normalized": "https://geemail.co.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://geemail.com.au/j.doe", "normalized": "https://geemail.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.com.au/m.rossi", "normalized": "https://geemail.com.au/m.rossi", "source": "builtin"}
+{"raw": "htpps://geemail.dev.io/j.doe", "normalized": "https://geemail.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.dev.io/m.rossi", "normalized": "https://geemail.dev.io/m.rossi", "source": "builtin"}
+{"raw": "htpps://geemail.net.br/j.doe", "normalized": "https://geemail.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.net.br/m.rossi", "normalized": "https://geemail.net.br/m.rossi", "source": "builtin"}
+{"raw": "htpps://geemail.org.uk/j.doe", "normalized": "https://geemail.org.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://geemail.org.uk/m.rossi", "normalized": "https://geemail.org.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.ac.uk/j.doe", "normalized": "https://hotmale.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.ac.uk/m.rossi", "normalized": "https://hotmale.ac.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.co.uk/j.doe", "normalized": "https://hotmale.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.co.uk/m.rossi", "normalized": "https://hotmale.co.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.com.au/j.doe", "normalized": "https://hotmale.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.com.au/m.rossi", "normalized": "https://hotmale.com.au/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.dev.io/j.doe", "normalized": "https://hotmale.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.dev.io/m.rossi", "normalized": "https://hotmale.dev.io/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.net.br/j.doe", "normalized": "https://hotmale.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.net.br/m.rossi", "normalized": "https://hotmale.net.br/m.rossi", "source": "builtin"}
+{"raw": "htpps://hotmale.org.uk/j.doe", "normalized": "https://hotmale.org.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://hotmale.org.uk/m.rossi", "normalized": "https://hotmale.org.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://iclouds.ac.uk/j.doe", "normalized": "https://iclouds.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://iclouds.co.uk/j.doe", "normalized": "https://iclouds.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://iclouds.com.au/j.doe", "normalized": "https://iclouds.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://iclouds.dev.io/j.doe", "normalized": "https://iclouds.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://iclouds.net.br/j.doe", "normalized": "https://iclouds.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://iclouds.org.uk/j.doe", "normalized": "https://iclouds.org.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.ac.uk/j.doe", "normalized": "https://outlok.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.ac.uk/m.rossi", "normalized": "https://outlok.ac.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://outlok.co.uk/j.doe", "normalized": "https://outlok.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.co.uk/m.rossi", "normalized": "https://outlok.co.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://outlok.com.au/j.doe", "normalized": "https://outlok.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.com.au/m.rossi", "normalized": "https://outlok.com.au/m.rossi", "source": "builtin"}
+{"raw": "htpps://outlok.dev.io/j.doe", "normalized": "https://outlok.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.dev.io/m.rossi", "normalized": "https://outlok.dev.io/m.rossi", "source": "builtin"}
+{"raw": "htpps://outlok.net.br/j.doe", "normalized": "https://outlok.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.net.br/m.rossi", "normalized": "https://outlok.net.br/m.rossi", "source": "builtin"}
+{"raw": "htpps://outlok.org.uk/j.doe", "normalized": "https://outlok.org.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://outlok.org.uk/m.rossi", "normalized": "https://outlok.org.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://protonmale.ac.uk/j.doe", "normalized": "https://protonmale.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://protonmale.co.uk/j.doe", "normalized": "https://protonmale.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://protonmale.com.au/j.doe", "normalized": "https://protonmale.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://protonmale.dev.io/j.doe", "normalized": "https://protonmale.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://protonmale.net.br/j.doe", "normalized": "https://protonmale.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://protonmale.org.uk/j.doe", "normalized": "https://protonmale.org.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.ac.uk/j.doe", "normalized": "https://yaho.ac.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.co.uk/j.doe", "normalized": "https://yaho.co.uk/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.co.uk/m.rossi", "normalized": "https://yaho.co.uk/m.rossi", "source": "builtin"}
+{"raw": "htpps://yaho.com.au/j.doe", "normalized": "https://yaho.com.au/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.com.au/m.rossi", "normalized": "https://yaho.com.au/m.rossi", "source": "builtin"}
+{"raw": "htpps://yaho.dev.io/j.doe", "normalized": "https://yaho.dev.io/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.net.br/j.doe", "normalized": "https://yaho.net.br/j.doe", "source": "builtin"}
+{"raw": "htpps://yaho.org.uk/j.doe", "normalized": "https://yaho.org.uk/j.doe", "source": "builtin"}
+{"raw": "http colon slash slash blog dot example dot com", "normalized": "http://blog.example.com", "source": "builtin"}
+{"raw": "info at university dot edu", "normalized": "info@university.edu", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.ac.uk", "normalized": "j.doe@geemail.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.co.uk", "normalized": "j.doe@geemail.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.com.au", "normalized": "j.doe@geemail.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.dev.io", "normalized": "j.doe@geemail.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.net.br", "normalized": "j.doe@geemail.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign geemail.org.uk", "normalized": "j.doe@geemail.org.uk", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.ac.uk", "normalized": "j.doe@hotmale.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.co.uk", "normalized": "j.doe@hotmale.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.com.au", "normalized": "j.doe@hotmale.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.dev.io", "normalized": "j.doe@hotmale.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.net.br", "normalized": "j.doe@hotmale.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign hotmale.org.uk", "normalized": "j.doe@hotmale.org.uk", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.ac.uk", "normalized": "j.doe@iclouds.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.co.uk", "normalized": "j.doe@iclouds.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.com.au", "normalized": "j.doe@iclouds.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.dev.io", "normalized": "j.doe@iclouds.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.net.br", "normalized": "j.doe@iclouds.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign iclouds.org.uk", "normalized": "j.doe@iclouds.org.uk", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.ac.uk", "normalized": "j.doe@outlok.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.co.uk", "normalized": "j.doe@outlok.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.com.au", "normalized": "j.doe@outlok.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.dev.io", "normalized": "j.doe@outlok.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.net.br", "normalized": "j.doe@outlok.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign outlok.org.uk", "normalized": "j.doe@outlok.org.uk", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.ac.uk", "normalized": "j.doe@protonmale.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.co.uk", "normalized": "j.doe@protonmale.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.com.au", "normalized": "j.doe@protonmale.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.dev.io", "normalized": "j.doe@protonmale.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.net.br", "normalized": "j.doe@protonmale.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign protonmale.org.uk", "normalized": "j.doe@protonmale.org.uk", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.ac.uk", "normalized": "j.doe@yaho.ac.uk", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.co.uk", "normalized": "j.doe@yaho.co.uk", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.com.au", "normalized": "j.doe@yaho.com.au", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.dev.io", "normalized": "j.doe@yaho.dev.io", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.net.br", "normalized": "j.doe@yaho.net.br", "source": "builtin"}
+{"raw": "j.doe at-sign yaho.org.uk", "normalized": "j.doe@yaho.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign geemail.ac.uk", "normalized": "j.doe@geemail.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign geemail.co.uk", "normalized": "j.doe@geemail.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign geemail.com.au", "normalized": "j.doe@geemail.com.au", "source": "builtin"}
+{"raw": "j.doe atsign geemail.dev.io", "normalized": "j.doe@geemail.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign geemail.net.br", "normalized": "j.doe@geemail.net.br", "source": "builtin"}
+{"raw": "j.doe atsign geemail.org.uk", "normalized": "j.doe@geemail.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.ac.uk", "normalized": "j.doe@hotmale.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.co.uk", "normalized": "j.doe@hotmale.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.com.au", "normalized": "j.doe@hotmale.com.au", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.dev.io", "normalized": "j.doe@hotmale.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.net.br", "normalized": "j.doe@hotmale.net.br", "source": "builtin"}
+{"raw": "j.doe atsign hotmale.org.uk", "normalized": "j.doe@hotmale.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.ac.uk", "normalized": "j.doe@iclouds.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.co.uk", "normalized": "j.doe@iclouds.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.com.au", "normalized": "j.doe@iclouds.com.au", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.dev.io", "normalized": "j.doe@iclouds.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.net.br", "normalized": "j.doe@iclouds.net.br", "source": "builtin"}
+{"raw": "j.doe atsign iclouds.org.uk", "normalized": "j.doe@iclouds.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign outlok.ac.uk", "normalized": "j.doe@outlok.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign outlok.co.uk", "normalized": "j.doe@outlok.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign outlok.com.au", "normalized": "j.doe@outlok.com.au", "source": "builtin"}
+{"raw": "j.doe atsign outlok.dev.io", "normalized": "j.doe@outlok.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign outlok.net.br", "normalized": "j.doe@outlok.net.br", "source": "builtin"}
+{"raw": "j.doe atsign outlok.org.uk", "normalized": "j.doe@outlok.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.ac.uk", "normalized": "j.doe@protonmale.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.co.uk", "normalized": "j.doe@protonmale.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.com.au", "normalized": "j.doe@protonmale.com.au", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.dev.io", "normalized": "j.doe@protonmale.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.net.br", "normalized": "j.doe@protonmale.net.br", "source": "builtin"}
+{"raw": "j.doe atsign protonmale.org.uk", "normalized": "j.doe@protonmale.org.uk", "source": "builtin"}
+{"raw": "j.doe atsign yaho.ac.uk", "normalized": "j.doe@yaho.ac.uk", "source": "builtin"}
+{"raw": "j.doe atsign yaho.co.uk", "normalized": "j.doe@yaho.co.uk", "source": "builtin"}
+{"raw": "j.doe atsign yaho.com.au", "normalized": "j.doe@yaho.com.au", "source": "builtin"}
+{"raw": "j.doe atsign yaho.dev.io", "normalized": "j.doe@yaho.dev.io", "source": "builtin"}
+{"raw": "j.doe atsign yaho.net.br", "normalized": "j.doe@yaho.net.br", "source": "builtin"}
+{"raw": "j.doe atsign yaho.org.uk", "normalized": "j.doe@yaho.org.uk", "source": "builtin"}
+{"raw": "jane underscore doe at example dot org", "normalized": "jane_doe@example.org", "source": "builtin"}
+{"raw": "john dot smith at gmail dot com", "normalized": "john.smith@gmail.com", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.ac.uk", "normalized": "m.rossi@geemail.ac.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.co.uk", "normalized": "m.rossi@geemail.co.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.com.au", "normalized": "m.rossi@geemail.com.au", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.dev.io", "normalized": "m.rossi@geemail.dev.io", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.net.br", "normalized": "m.rossi@geemail.net.br", "source": "builtin"}
+{"raw": "m.rossi at-sign geemail.org.uk", "normalized": "m.rossi@geemail.org.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.ac.uk", "normalized": "m.rossi@hotmale.ac.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.co.uk", "normalized": "m.rossi@hotmale.co.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.com.au", "normalized": "m.rossi@hotmale.com.au", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.dev.io", "normalized": "m.rossi@hotmale.dev.io", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.net.br", "normalized": "m.rossi@hotmale.net.br", "source": "builtin"}
+{"raw": "m.rossi at-sign hotmale.org.uk", "normalized": "m.rossi@hotmale.org.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.ac.uk", "normalized": "m.rossi@outlok.ac.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.co.uk", "normalized": "m.rossi@outlok.co.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.com.au", "normalized": "m.rossi@outlok.com.au", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.dev.io", "normalized": "m.rossi@outlok.dev.io", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.net.br", "normalized": "m.rossi@outlok.net.br", "source": "builtin"}
+{"raw": "m.rossi at-sign outlok.org.uk", "normalized": "m.rossi@outlok.org.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign yaho.co.uk", "normalized": "m.rossi@yaho.co.uk", "source": "builtin"}
+{"raw": "m.rossi at-sign yaho.com.au", "normalized": "m.rossi@yaho.com.au", "source": "builtin"}
+{"raw": "m.rossi at-sign yaho.org.uk", "normalized": "m.rossi@yaho.org.uk", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.ac.uk", "normalized": "m.rossi@geemail.ac.uk", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.co.uk", "normalized": "m.rossi@geemail.co.uk", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.com.au", "normalized": "m.rossi@geemail.com.au", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.dev.io", "normalized": "m.rossi@geemail.dev.io", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.net.br", "normalized": "m.rossi@geemail.net.br", "source": "builtin"}
+{"raw": "m.rossi atsign geemail.org.uk", "normalized": "m.rossi@geemail.org.uk", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.ac.uk", "normalized": "m.rossi@hotmale.ac.uk", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.co.uk", "normalized": "m.rossi@hotmale.co.uk", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.com.au", "normalized": "m.rossi@hotmale.com.au", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.dev.io", "normalized": "m.rossi@hotmale.dev.io", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.net.br", "normalized": "m.rossi@hotmale.net.br", "source": "builtin"}
+{"raw": "m.rossi atsign hotmale.org.uk", "normalized": "m.rossi@hotmale.org.uk", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.ac.uk", "normalized": "m.rossi@outlok.ac.uk", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.co.uk", "normalized": "m.rossi@outlok.co.uk", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.com.au", "normalized": "m.rossi@outlok.com.au", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.dev.io", "normalized": "m.rossi@outlok.dev.io", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.net.br", "normalized": "m.rossi@outlok.net.br", "source": "builtin"}
+{"raw": "m.rossi atsign outlok.org.uk", "normalized": "m.rossi@outlok.org.uk", "source": "builtin"}
+{"raw": "m.rossi atsign yaho.co.uk", "normalized": "m.rossi@yaho.co.uk", "source": "builtin"}
+{"raw": "m.rossi atsign yaho.com.au", "normalized": "m.rossi@yaho.com.au", "source": "builtin"}
+{"raw": "m.rossi atsign yaho.org.uk", "normalized": "m.rossi@yaho.org.uk", "source": "builtin"}
+{"raw": "news dot bbc dot co dot uk", "normalized": "news.bbc.co.uk", "source": "builtin"}
+{"raw": "support at my dash app dot dev", "normalized": "support@my-app.dev", "source": "builtin"}
+{"raw": "www dot example dot com slash api", "normalized": "www.example.com/api", "source": "builtin"}

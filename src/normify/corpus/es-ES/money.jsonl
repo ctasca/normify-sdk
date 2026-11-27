@@ -1,0 +1,180 @@
+{"raw": "10 lucas", "normalized": "$10", "source": "builtin"}
+{"raw": "10 mangos", "normalized": "$10", "source": "builtin"}
+{"raw": "10 pavos", "normalized": "€10", "source": "builtin"}
+{"raw": "100 lucas", "normalized": "$100", "source": "builtin"}
+{"raw": "100 mangos", "normalized": "$100", "source": "builtin"}
+{"raw": "100 pavos", "normalized": "€100", "source": "builtin"}
+{"raw": "105 lucas", "normalized": "$105", "source": "builtin"}
+{"raw": "105 mangos", "normalized": "$105", "source": "builtin"}
+{"raw": "105 pavos", "normalized": "€105", "source": "builtin"}
+{"raw": "110 lucas", "normalized": "$110", "source": "builtin"}
+{"raw": "110 mangos", "normalized": "$110", "source": "builtin"}
+{"raw": "110 pavos", "normalized": "€110", "source": "builtin"}
+{"raw": "115 lucas", "normalized": "$115", "source": "builtin"}
+{"raw": "115 mangos", "normalized": "$115", "source": "builtin"}
+{"raw": "115 pavos", "normalized": "€115", "source": "builtin"}
+{"raw": "120 lucas", "normalized": "$120", "source": "builtin"}
+{"raw": "120 mangos", "normalized": "$120", "source": "builtin"}
+{"raw": "120 pavos", "normalized": "€120", "source": "builtin"}
+{"raw": "125 lucas", "normalized": "$125", "source": "builtin"}
+{"raw": "125 mangos", "normalized": "$125", "source": "builtin"}
+{"raw": "125 pavos", "normalized": "€125", "source": "builtin"}
+{"raw": "130 lucas", "normalized": "$130", "source": "builtin"}
+{"raw": "130 mangos", "normalized": "$130", "source": "builtin"}
+{"raw": "130 pavos", "normalized": "€130", "source": "builtin"}
+{"raw": "135 lucas", "normalized": "$135", "source": "builtin"}
+{"raw": "135 mangos", "normalized": "$135", "source": "builtin"}
+{"raw": "135 pavos", "normalized": "€135", "source": "builtin"}
+{"raw": "140 lucas", "normalized": "$140", "source": "builtin"}
+{"raw": "140 mangos", "normalized": "$140", "source": "builtin"}
+{"raw": "140 pavos", "normalized": "€140", "source": "builtin"}
+{"raw": "145 lucas", "normalized": "$145", "source": "builtin"}
+{"raw": "145 mangos", "normalized": "$145", "source": "builtin"}
+{"raw": "145 pavos", "normalized": "€145", "source": "builtin"}
+{"raw": "15 lucas", "normalized": "$15", "source": "builtin"}
+{"raw": "15 mangos", "normalized": "$15", "source": "builtin"}
+{"raw": "15 pavos", "normalized": "€15", "source": "builtin"}
+{"raw": "150 lucas", "normalized": "$150", "source": "builtin"}
+{"raw": "150 mangos", "normalized": "$150", "source": "builtin"}
+{"raw": "150 pavos", "normalized": "€150", "source": "builtin"}
+{"raw": "155 lucas", "normalized": "$155", "source": "builtin"}
+{"raw": "155 mangos", "normalized": "$155", "source": "builtin"}
+{"raw": "155 pavos", "normalized": "€155", "source": "builtin"}
+{"raw": "160 lucas", "normalized": "$160", "source": "builtin"}
+{"raw": "160 mangos", "normalized": "$160", "source": "builtin"}
+{"raw": "160 pavos", "normalized": "€160", "source": "builtin"}
+{"raw": "165 lucas", "normalized": "$165", "source": "builtin"}
+{"raw": "165 mangos", "normalized": "$165", "source": "builtin"}
+{"raw": "165 pavos", "normalized": "€165", "source": "builtin"}
+{"raw": "170 lucas", "normalized": "$170", "source": "builtin"}
+{"raw": "170 mangos", "normalized": "$170", "source": "builtin"}
+{"raw": "170 pavos", "normalized": "€170", "source": "builtin"}
+{"raw": "20 lucas", "normalized": "$20", "source": "builtin"}
+{"raw": "20 mangos", "normalized": "$20", "source": "builtin"}
+{"raw": "20 pavos", "normalized": "€20", "source": "builtin"}
+{"raw": "25 lucas", "normalized": "$25", "source": "builtin"}
+{"raw": "25 mangos", "normalized": "$25", "source": "builtin"}
+{"raw": "25 pavos", "normalized": "€25", "source": "builtin"}
+{"raw": "30 lucas", "normalized": "$30", "source": "builtin"}
+{"raw": "30 mangos", "normalized": "$30", "source": "builtin"}
+{"raw": "30 pavos", "normalized": "€30", "source": "builtin"}
+{"raw": "35 lucas", "normalized": "$35", "source": "builtin"}
+{"raw": "35 mangos", "normalized": "$35", "source": "builtin"}
+{"raw": "35 pavos", "normalized": "€35", "source": "builtin"}
+{"raw": "40 lucas", "normalized": "$40", "source": "builtin"}
+{"raw": "40 mangos", "normalized": "$40", "source": "builtin"}
+{"raw": "40 pavos", "normalized": "€40", "source": "builtin"}
+{"raw": "45 lucas", "normalized": "$45", "source": "builtin"}
+{"raw": "45 mangos", "normalized": "$45", "source": "builtin"}
+{"raw": "45 pavos", "normalized": "€45", "source": "builtin"}
+{"raw": "5 lucas", "normalized": "$5", "source": "builtin"}
+{"raw": "5 mangos", "normalized": "$5", "source": "builtin"}
+{"raw": "5 pavos", "normalized": "€5", "source": "builtin"}
+{"raw": "50 lucas", "normalized": "$50", "source": "builtin"}
+{"raw": "50 mangos", "normalized": "$50", "source": "builtin"}
+{"raw": "50 pavos", "normalized": "€50", "source": "builtin"}
+{"raw": "55 lucas", "normalized": "$55", "source": "builtin"}
+{"raw": "55 mangos", "normalized": "$55", "source": "builtin"}
+{"raw": "55 pavos", "normalized": "€55", "source": "builtin"}
+{"raw": "60 lucas", "normalized": "$60", "source": "builtin"}
+{"raw": "60 mangos", "normalized": "$60", "source": "builtin"}
+{"raw": "60 pavos", "normalized": "€60", "source": "builtin"}
+{"raw": "65 lucas", "normalized": "$65", "source": "builtin"}
+{"raw": "65 mangos", "normalized": "$65", "source": "builtin"}
+{"raw": "65 pavos", "normalized": "€65", "source": "builtin"}
+{"raw": "70 lucas", "normalized": "$70", "source": "builtin"}
+{"raw": "70 mangos", "normalized": "$70", "source": "builtin"}
+{"raw": "70 pavos", "normalized": "€70", "source": "builtin"}
+{"raw": "75 lucas", "normalized": "$75", "source": "builtin"}
+{"raw": "75 mangos", "normalized": "$75", "source": "builtin"}
+{"raw": "75 pavos", "normalized": "€75", "source": "builtin"}
+{"raw": "80 lucas", "normalized": "$80", "source": "builtin"}
+{"raw": "80 mangos", "normalized": "$80", "source": "builtin"}
+{"raw": "80 pavos", "normalized": "€80", "source": "builtin"}
+{"raw": "85 lucas", "normalized": "$85", "source": "builtin"}
+{"raw": "85 mangos", "normalized": "$85", "source": "builtin"}
+{"raw": "85 pavos", "normalized": "€85", "source": "builtin"}
+{"raw": "90 lucas", "normalized": "$90", "source": "builtin"}
+{"raw": "90 mangos", "normalized": "$90", "source": "builtin"}
+{"raw": "90 pavos", "normalized": "€90", "source": "builtin"}
+{"raw": "95 lucas", "normalized": "$95", "source": "builtin"}
+{"raw": "95 mangos", "normalized": "$95", "source": "builtin"}
+{"raw": "95 pavos", "normalized": "€95", "source": "builtin"}
+{"raw": "cien lucas", "normalized": "$100", "source": "builtin"}
+{"raw": "cien lucas circa", "normalized": "$100 circa", "source": "builtin"}
+{"raw": "cien mangos", "normalized": "$100", "source": "builtin"}
+{"raw": "cien mangos circa", "normalized": "$100 circa", "source": "builtin"}
+{"raw": "cien pavos", "normalized": "€100", "source": "builtin"}
+{"raw": "cien pavos circa", "normalized": "€100 circa", "source": "builtin"}
+{"raw": "cincuenta lucas", "normalized": "$50", "source": "builtin"}
+{"raw": "cincuenta lucas circa", "normalized": "$50 circa", "source": "builtin"}
+{"raw": "cincuenta mangos", "normalized": "$50", "source": "builtin"}
+{"raw": "cincuenta mangos circa", "normalized": "$50 circa", "source": "builtin"}
+{"raw": "cincuenta pavos", "normalized": "€50", "source": "builtin"}
+{"raw": "cincuenta pavos circa", "normalized": "€50 circa", "source": "builtin"}
+{"raw": "cincuenta verdes", "normalized": "$50", "source": "builtin"}
+{"raw": "cincuenta verdes circa", "normalized": "$50 circa", "source": "builtin"}
+{"raw": "cuarenta lucas", "normalized": "$40", "source": "builtin"}
+{"raw": "cuarenta lucas circa", "normalized": "$40 circa", "source": "builtin"}
+{"raw": "cuarenta mangos", "normalized": "$40", "source": "builtin"}
+{"raw": "cuarenta mangos circa", "normalized": "$40 circa", "source": "builtin"}
+{"raw": "cuarenta pavos", "normalized": "€40", "source": "builtin"}
+{"raw": "cuarenta pavos circa", "normalized": "€40 circa", "source": "builtin"}
+{"raw": "cuarenta verdes", "normalized": "$40", "source": "builtin"}
+{"raw": "cuarenta verdes circa", "normalized": "$40 circa", "source": "builtin"}
+{"raw": "diez lucas", "normalized": "$10", "source": "builtin"}
+{"raw": "diez lucas circa", "normalized": "$10 circa", "source": "builtin"}
+{"raw": "diez mangos", "normalized": "$10", "source": "builtin"}
+{"raw": "diez mangos circa", "normalized": "$10 circa", "source": "builtin"}
+{"raw": "diez pavos", "normalized": "€10", "source": "builtin"}
+{"raw": "diez pavos circa", "normalized": "€10 circa", "source": "builtin"}
+{"raw": "diez verdes", "normalized": "$10", "source": "builtin"}
+{"raw": "diez verdes circa", "normalized": "$10 circa", "source": "builtin"}
+{"raw": "noventa lucas", "normalized": "$90", "source": "builtin"}
+{"raw": "noventa lucas circa", "normalized": "$90 circa", "source": "builtin"}
+{"raw": "noventa mangos", "normalized": "$90", "source": "builtin"}
+{"raw": "noventa mangos circa", "normalized": "$90 circa", "source": "builtin"}
+{"raw": "noventa pavos", "normalized": "€90", "source": "builtin"}
+{"raw": "noventa pavos circa", "normalized": "€90 circa", "source": "builtin"}
+{"raw": "noventa verdes", "normalized": "$90", "source": "builtin"}
+{"raw": "noventa verdes circa", "normalized": "$90 circa", "source": "builtin"}
+{"raw": "ochenta lucas", "normalized": "$80", "source": "builtin"}
+{"raw": "ochenta lucas circa", "normalized": "$80 circa", "source": "builtin"}
+{"raw": "ochenta mangos", "normalized": "$80", "source": "builtin"}
+{"raw": "ochenta mangos circa", "normalized": "$80 circa", "source": "builtin"}
+{"raw": "ochenta pavos", "normalized": "€80", "source": "builtin"}
+{"raw": "ochenta pavos circa", "normalized": "€80 circa", "source": "builtin"}
+{"raw": "ochenta verdes", "normalized": "$80", "source": "builtin"}
+{"raw": "ochenta verdes circa", "normalized": "$80 circa", "source": "builtin"}
+{"raw": "sesenta lucas", "normalized": "$60", "source": "builtin"}
+{"raw": "sesenta lucas circa", "normalized": "$60 circa", "source": "builtin"}
+{"raw": "sesenta mangos", "normalized": "$60", "source": "builtin"}
+{"raw": "sesenta mangos circa", "normalized": "$60 circa", "source": "builtin"}
+{"raw": "sesenta pavos", "normalized": "€60", "source": "builtin"}
+{"raw": "sesenta pavos circa", "normalized": "€60 circa", "source": "builtin"}
+{"raw": "sesenta verdes", "normalized": "$60", "source": "builtin"}
+{"raw": "sesenta verdes circa", "normalized": "$60 circa", "source": "builtin"}
+{"raw": "setenta lucas", "normalized": "$70", "source": "builtin"}
+{"raw": "setenta lucas circa", "normalized": "$70 circa", "source": "builtin"}
+{"raw": "setenta mangos", "normalized": "$70", "source": "builtin"}
+{"raw": "setenta mangos circa", "normalized": "$70 circa", "source": "builtin"}
+{"raw": "setenta pavos", "normalized": "€70", "source": "builtin"}
+{"raw": "setenta pavos circa", "normalized": "€70 circa", "source": "builtin"}
+{"raw": "setenta verdes", "normalized": "$70", "source": "builtin"}
+{"raw": "setenta verdes circa", "normalized": "$70 circa", "source": "builtin"}
+{"raw": "treinta lucas", "normalized": "$30", "source": "builtin"}
+{"raw": "treinta lucas circa", "normalized": "$30 circa", "source": "builtin"}
+{"raw": "treinta mangos", "normalized": "$30", "source": "builtin"}
+{"raw": "treinta mangos circa", "normalized": "$30 circa", "source": "builtin"}
+{"raw": "treinta pavos", "normalized": "€30", "source": "builtin"}
+{"raw": "treinta pavos circa", "normalized": "€30 circa", "source": "builtin"}
+{"raw": "treinta verdes", "normalized": "$30", "source": "builtin"}
+{"raw": "treinta verdes circa", "normalized": "$30 circa", "source": "builtin"}
+{"raw": "veinte lucas", "normalized": "$20", "source": "builtin"}
+{"raw": "veinte lucas circa", "normalized": "$20 circa", "source": "builtin"}
+{"raw": "veinte mangos", "normalized": "$20", "source": "builtin"}
+{"raw": "veinte mangos circa", "normalized": "$20 circa", "source": "builtin"}
+{"raw": "veinte pavos", "normalized": "€20", "source": "builtin"}
+{"raw": "veinte pavos circa", "normalized": "€20 circa", "source": "builtin"}
+{"raw": "veinte verdes", "normalized": "$20", "source": "builtin"}
+{"raw": "veinte verdes circa", "normalized": "$20 circa", "source": "builtin"}

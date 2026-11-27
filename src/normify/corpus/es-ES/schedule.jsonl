@@ -1,0 +1,180 @@
+{"raw": "al acostarse", "normalized": "QHS", "source": "builtin"}
+{"raw": "al día por vía oral cada 8 h", "normalized": "q8h", "source": "builtin"}
+{"raw": "amoxicillin 1x/day intramusc", "normalized": "amoxicillin QD IM", "source": "builtin"}
+{"raw": "amoxicillin 1x/day intravenous", "normalized": "amoxicillin QD IV", "source": "builtin"}
+{"raw": "amoxicillin 1x/day oral", "normalized": "amoxicillin QD PO", "source": "builtin"}
+{"raw": "amoxicillin 1x/day subcut", "normalized": "amoxicillin QD SC", "source": "builtin"}
+{"raw": "amoxicillin 1x/day sublingual", "normalized": "amoxicillin QD SL", "source": "builtin"}
+{"raw": "amoxicillin 2x/day intramusc", "normalized": "amoxicillin BID IM", "source": "builtin"}
+{"raw": "amoxicillin 2x/day intravenous", "normalized": "amoxicillin BID IV", "source": "builtin"}
+{"raw": "amoxicillin 2x/day oral", "normalized": "amoxicillin BID PO", "source": "builtin"}
+{"raw": "amoxicillin 2x/day subcut", "normalized": "amoxicillin BID SC", "source": "builtin"}
+{"raw": "amoxicillin 2x/day sublingual", "normalized": "amoxicillin BID SL", "source": "builtin"}
+{"raw": "amoxicillin 3x/day intramusc", "normalized": "amoxicillin TID IM", "source": "builtin"}
+{"raw": "amoxicillin 3x/day intravenous", "normalized": "amoxicillin TID IV", "source": "builtin"}
+{"raw": "amoxicillin 3x/day oral", "normalized": "amoxicillin TID PO", "source": "builtin"}
+{"raw": "amoxicillin 3x/day subcut", "normalized": "amoxicillin TID SC", "source": "builtin"}
+{"raw": "amoxicillin 3x/day sublingual", "normalized": "amoxicillin TID SL", "source": "builtin"}
+{"raw": "amoxicillin 4x/day intramusc", "normalized": "amoxicillin QID IM", "source": "builtin"}
+{"raw": "amoxicillin 4x/day intravenous", "normalized": "amoxicillin QID IV", "source": "builtin"}
+{"raw": "amoxicillin 4x/day oral", "normalized": "amoxicillin QID PO", "source": "builtin"}
+{"raw": "amoxicillin 4x/day subcut", "normalized": "amoxicillin QID SC", "source": "builtin"}
+{"raw": "amoxicillin 4x/day sublingual", "normalized": "amoxicillin QID SL", "source": "builtin"}
+{"raw": "amoxicillin every night intramusc", "normalized": "amoxicillin QHS IM", "source": "builtin"}
+{"raw": "amoxicillin every night intravenous", "normalized": "amoxicillin QHS IV", "source": "builtin"}
+{"raw": "amoxicillin every night oral", "normalized": "amoxicillin QHS PO", "source": "builtin"}
+{"raw": "amoxicillin every night subcut", "normalized": "amoxicillin QHS SC", "source": "builtin"}
+{"raw": "amoxicillin every night sublingual", "normalized": "amoxicillin QHS SL", "source": "builtin"}
+{"raw": "amoxicillin when needed intramusc", "normalized": "amoxicillin PRN IM", "source": "builtin"}
+{"raw": "amoxicillin when needed intravenous", "normalized": "amoxicillin PRN IV", "source": "builtin"}
+{"raw": "amoxicillin when needed oral", "normalized": "amoxicillin PRN PO", "source": "builtin"}
+{"raw": "amoxicillin when needed subcut", "normalized": "amoxicillin PRN SC", "source": "builtin"}
+{"raw": "amoxicillin when needed sublingual", "normalized": "amoxicillin PRN SL", "source": "builtin"}
+{"raw": "atorvastatin 1x/day intramusc", "normalized": "atorvastatin QD IM", "source": "builtin"}
+{"raw": "atorvastatin 1x/day intravenous", "normalized": "atorvastatin QD IV", "source": "builtin"}
+{"raw": "atorvastatin 1x/day oral", "normalized": "atorvastatin QD PO", "source": "builtin"}
+{"raw": "atorvastatin 1x/day subcut", "normalized": "atorvastatin QD SC", "source": "builtin"}
+{"raw": "atorvastatin 1x/day sublingual", "normalized": "atorvastatin QD SL", "source": "builtin"}
+{"raw": "atorvastatin 2x/day intramusc", "normalized": "atorvastatin BID IM", "source": "builtin"}
+{"raw": "atorvastatin 2x/day intravenous", "normalized": "atorvastatin BID IV", "source": "builtin"}
+{"raw": "atorvastatin 2x/day oral", "normalized": "atorvastatin BID PO", "source": "builtin"}
+{"raw": "atorvastatin 2x/day subcut", "normalized": "atorvastatin BID SC", "source": "builtin"}
+{"raw": "atorvastatin 2x/day sublingual", "normalized": "atorvastatin BID SL", "source": "builtin"}
+{"raw": "atorvastatin 3x/day intramusc", "normalized": "atorvastatin TID IM", "source": "builtin"}
+{"raw": "atorvastatin 3x/day intravenous", "normalized": "atorvastatin TID IV", "source": "builtin"}
+{"raw": "atorvastatin 3x/day oral", "normalized": "atorvastatin TID PO", "source": "builtin"}
+{"raw": "atorvastatin 3x/day subcut", "normalized": "atorvastatin TID SC", "source": "builtin"}
+{"raw": "atorvastatin 3x/day sublingual", "normalized": "atorvastatin TID SL", "source": "builtin"}
+{"raw": "atorvastatin 4x/day intramusc", "normalized": "atorvastatin QID IM", "source": "builtin"}
+{"raw": "atorvastatin 4x/day intravenous", "normalized": "atorvastatin QID IV", "source": "builtin"}
+{"raw": "atorvastatin 4x/day oral", "normalized": "atorvastatin QID PO", "source": "builtin"}
+{"raw": "atorvastatin 4x/day subcut", "normalized": "atorvastatin QID SC", "source": "builtin"}
+{"raw": "atorvastatin 4x/day sublingual", "normalized": "atorvastatin QID SL", "source": "builtin"}
+{"raw": "atorvastatin every night intramusc", "normalized": "atorvastatin QHS IM", "source": "builtin"}
+{"raw": "atorvastatin every night intravenous", "normalized": "atorvastatin QHS IV", "source": "builtin"}
+{"raw": "atorvastatin every night oral", "normalized": "atorvastatin QHS PO", "source": "builtin"}
+{"raw": "atorvastatin every night subcut", "normalized": "atorvastatin QHS SC", "source": "builtin"}
+{"raw": "atorvastatin every night sublingual", "normalized": "atorvastatin QHS SL", "source": "builtin"}
+{"raw": "atorvastatin when needed intramusc", "normalized": "atorvastatin PRN IM", "source": "builtin"}
+{"raw": "atorvastatin when needed intravenous", "normalized": "atorvastatin PRN IV", "source": "builtin"}
+{"raw": "atorvastatin when needed oral", "normalized": "atorvastatin PRN PO", "source": "builtin"}
+{"raw": "atorvastatin when needed subcut", "normalized": "atorvastatin PRN SC", "source": "builtin"}
+{"raw": "atorvastatin when needed sublingual", "normalized": "atorvastatin PRN SL", "source": "builtin"}
+{"raw": "cada 12 h", "normalized": "q12h", "source": "builtin"}
+{"raw": "cada 8 h", "normalized": "q8h", "source": "builtin"}
+{"raw": "dos días vía oral", "normalized": "PO", "source": "builtin"}
+{"raw": "dos veces al día", "normalized": "BID", "source": "builtin"}
+{"raw": "ibuprofen 1x/day intramusc", "normalized": "ibuprofen QD IM", "source": "builtin"}
+{"raw": "ibuprofen 1x/day intravenous", "normalized": "ibuprofen QD IV", "source": "builtin"}
+{"raw": "ibuprofen 1x/day oral", "normalized": "ibuprofen QD PO", "source": "builtin"}
+{"raw": "ibuprofen 1x/day subcut", "normalized": "ibuprofen QD SC", "source": "builtin"}
+{"raw": "ibuprofen 1x/day sublingual", "normalized": "ibuprofen QD SL", "source": "builtin"}
+{"raw": "ibuprofen 2x/day intramusc", "normalized": "ibuprofen BID IM", "source": "builtin"}
+{"raw": "ibuprofen 2x/day intravenous", "normalized": "ibuprofen BID IV", "source": "builtin"}
+{"raw": "ibuprofen 2x/day oral", "normalized": "ibuprofen BID PO", "source": "builtin"}
+{"raw": "ibuprofen 2x/day subcut", "normalized": "ibuprofen BID SC", "source": "builtin"}
+{"raw": "ibuprofen 2x/day sublingual", "normalized": "ibuprofen BID SL", "source": "builtin"}
+{"raw": "ibuprofen 3x/day intramusc", "normalized": "ibuprofen TID IM", "source": "builtin"}
+{"raw": "ibuprofen 3x/day intravenous", "normalized": "ibuprofen TID IV", "source": "builtin"}
+{"raw": "ibuprofen 3x/day oral", "normalized": "ibuprofen TID PO", "source": "builtin"}
+{"raw": "ibuprofen 3x/day subcut", "normalized": "ibuprofen TID SC", "source": "builtin"}
+{"raw": "ibuprofen 3x/day sublingual", "normalized": "ibuprofen TID SL", "source": "builtin"}
+{"raw": "ibuprofen 4x/day intramusc", "normalized": "ibuprofen QID IM", "source": "builtin"}
+{"raw": "ibuprofen 4x/day intravenous", "normalized": "ibuprofen QID IV", "source": "builtin"}
+{"raw": "ibuprofen 4x/day oral", "normalized": "ibuprofen QID PO", "source": "builtin"}
+{"raw": "ibuprofen 4x/day subcut", "normalized": "ibuprofen QID SC", "source": "builtin"}
+{"raw": "ibuprofen 4x/day sublingual", "normalized": "ibuprofen QID SL", "source": "builtin"}
+{"raw": "ibuprofen every night intramusc", "normalized": "ibuprofen QHS IM", "source": "builtin"}
+{"raw": "ibuprofen every night intravenous", "normalized": "ibuprofen QHS IV", "source": "builtin"}
+{"raw": "ibuprofen every night oral", "normalized": "ibuprofen QHS PO", "source": "builtin"}
+{"raw": "ibuprofen every night subcut", "normalized": "ibuprofen QHS SC", "source": "builtin"}
+{"raw": "ibuprofen every night sublingual", "normalized": "ibuprofen QHS SL", "source": "builtin"}
+{"raw": "ibuprofen when needed intramusc", "normalized": "ibuprofen PRN IM", "source": "builtin"}
+{"raw": "ibuprofen when needed intravenous", "normalized": "ibuprofen PRN IV", "source": "builtin"}
+{"raw": "ibuprofen when needed oral", "normalized": "ibuprofen PRN PO", "source": "builtin"}
+{"raw": "ibuprofen when needed subcut", "normalized": "ibuprofen PRN SC", "source": "builtin"}
+{"raw": "ibuprofen when needed sublingual", "normalized": "ibuprofen PRN SL", "source": "builtin"}
+{"raw": "lisinopril 1x/day intramusc", "normalized": "lisinopril QD IM", "source": "builtin"}
+{"raw": "lisinopril 1x/day intravenous", "normalized": "lisinopril QD IV", "source": "builtin"}
+{"raw": "lisinopril 1x/day oral", "normalized": "lisinopril QD PO", "source": "builtin"}
+{"raw": "lisinopril 1x/day subcut", "normalized": "lisinopril QD SC", "source": "builtin"}
+{"raw": "lisinopril 1x/day sublingual", "normalized": "lisinopril QD SL", "source": "builtin"}
+{"raw": "lisinopril 2x/day intramusc", "normalized": "lisinopril BID IM", "source": "builtin"}
+{"raw": "lisinopril 2x/day intravenous", "normalized": "lisinopril BID IV", "source": "builtin"}
+{"raw": "lisinopril 2x/day oral", "normalized": "lisinopril BID PO", "source": "builtin"}
+{"raw": "lisinopril 2x/day subcut", "normalized": "lisinopril BID SC", "source": "builtin"}
+{"raw": "lisinopril 2x/day sublingual", "normalized": "lisinopril BID SL", "source": "builtin"}
+{"raw": "lisinopril 3x/day intramusc", "normalized": "lisinopril TID IM", "source": "builtin"}
+{"raw": "lisinopril 3x/day intravenous", "normalized": "lisinopril TID IV", "source": "builtin"}
+{"raw": "lisinopril 3x/day oral", "normalized": "lisinopril TID PO", "source": "builtin"}
+{"raw": "lisinopril 3x/day subcut", "normalized": "lisinopril TID SC", "source": "builtin"}
+{"raw": "lisinopril 3x/day sublingual", "normalized": "lisinopril TID SL", "source": "builtin"}
+{"raw": "lisinopril 4x/day intramusc", "normalized": "lisinopril QID IM", "source": "builtin"}
+{"raw": "lisinopril 4x/day intravenous", "normalized": "lisinopril QID IV", "source": "builtin"}
+{"raw": "lisinopril 4x/day oral", "normalized": "lisinopril QID PO", "source": "builtin"}
+{"raw": "lisinopril 4x/day subcut", "normalized": "lisinopril QID SC", "source": "builtin"}
+{"raw": "lisinopril 4x/day sublingual", "normalized": "lisinopril QID SL", "source": "builtin"}
+{"raw": "lisinopril every night intramusc", "normalized": "lisinopril QHS IM", "source": "builtin"}
+{"raw": "lisinopril every night intravenous", "normalized": "lisinopril QHS IV", "source": "builtin"}
+{"raw": "lisinopril every night oral", "normalized": "lisinopril QHS PO", "source": "builtin"}
+{"raw": "lisinopril every night subcut", "normalized": "lisinopril QHS SC", "source": "builtin"}
+{"raw": "lisinopril every night sublingual", "normalized": "lisinopril QHS SL", "source": "builtin"}
+{"raw": "lisinopril when needed intramusc", "normalized": "lisinopril PRN IM", "source": "builtin"}
+{"raw": "lisinopril when needed intravenous", "normalized": "lisinopril PRN IV", "source": "builtin"}
+{"raw": "lisinopril when needed oral", "normalized": "lisinopril PRN PO", "source": "builtin"}
+{"raw": "lisinopril when needed subcut", "normalized": "lisinopril PRN SC", "source": "builtin"}
+{"raw": "lisinopril when needed sublingual", "normalized": "lisinopril PRN SL", "source": "builtin"}
+{"raw": "metformin 1x/day intramusc", "normalized": "metformin QD IM", "source": "builtin"}
+{"raw": "metformin 1x/day intravenous", "normalized": "metformin QD IV", "source": "builtin"}
+{"raw": "metformin 1x/day oral", "normalized": "metformin QD PO", "source": "builtin"}
+{"raw": "metformin 1x/day subcut", "normalized": "metformin QD SC", "source": "builtin"}
+{"raw": "metformin 1x/day sublingual", "normalized": "metformin QD SL", "source": "builtin"}
+{"raw": "metformin 2x/day intramusc", "normalized": "metformin BID IM", "source": "builtin"}
+{"raw": "metformin 2x/day intravenous", "normalized": "metformin BID IV", "source": "builtin"}
+{"raw": "metformin 2x/day oral", "normalized": "metformin BID PO", "source": "builtin"}
+{"raw": "metformin 2x/day subcut", "normalized": "metformin BID SC", "source": "builtin"}
+{"raw": "metformin 2x/day sublingual", "normalized": "metformin BID SL", "source": "builtin"}
+{"raw": "metformin 3x/day intramusc", "normalized": "metformin TID IM", "source": "builtin"}
+{"raw": "metformin 3x/day intravenous", "normalized": "metformin TID IV", "source": "builtin"}
+{"raw": "metformin 3x/day oral", "normalized": "metformin TID PO", "source": "builtin"}
+{"raw": "metformin 3x/day subcut", "normalized": "metformin TID SC", "source": "builtin"}
+{"raw": "metformin 3x/day sublingual", "normalized": "metformin TID SL", "source": "builtin"}
+{"raw": "metformin 4x/day intramusc", "normalized": "metformin QID IM", "source": "builtin"}
+{"raw": "metformin 4x/day intravenous", "normalized": "metformin QID IV", "source": "builtin"}
+{"raw": "metformin 4x/day oral", "normalized": "metformin QID PO", "source": "builtin"}
+{"raw": "metformin 4x/day subcut", "normalized": "metformin QID SC", "source": "builtin"}
+{"raw": "metformin 4x/day sublingual", "normalized": "metformin QID SL", "source": "builtin"}
+{"raw": "metformin every night intramusc", "normalized": "metformin QHS IM", "source": "builtin"}
+{"raw": "metformin every night intravenous", "normalized": "metformin QHS IV", "source": "builtin"}
+{"raw": "metformin every night oral", "normalized": "metformin QHS PO", "source": "builtin"}
+{"raw": "metformin every night subcut", "normalized": "metformin QHS SC", "source": "builtin"}
+{"raw": "metformin every night sublingual", "normalized": "metformin QHS SL", "source": "builtin"}
+{"raw": "metformin when needed intramusc", "normalized": "metformin PRN IM", "source": "builtin"}
+{"raw": "metformin when needed intravenous", "normalized": "metformin PRN IV", "source": "builtin"}
+{"raw": "metformin when needed oral", "normalized": "metformin PRN PO", "source": "builtin"}
+{"raw": "metformin when needed subcut", "normalized": "metformin PRN SC", "source": "builtin"}
+{"raw": "metformin when needed sublingual", "normalized": "metformin PRN SL", "source": "builtin"}
+{"raw": "omeprazole 1x/day intramusc", "normalized": "omeprazole QD IM", "source": "builtin"}
+{"raw": "omeprazole 1x/day intravenous", "normalized": "omeprazole QD IV", "source": "builtin"}
+{"raw": "omeprazole 1x/day oral", "normalized": "omeprazole QD PO", "source": "builtin"}
+{"raw": "omeprazole 1x/day subcut", "normalized": "omeprazole QD SC", "source": "builtin"}
+{"raw": "omeprazole 1x/day sublingual", "normalized": "omeprazole QD SL", "source": "builtin"}
+{"raw": "omeprazole 2x/day intramusc", "normalized": "omeprazole BID IM", "source": "builtin"}
+{"raw": "omeprazole 2x/day intravenous", "normalized": "omeprazole BID IV", "source": "builtin"}
+{"raw": "omeprazole 2x/day oral", "normalized": "omeprazole BID PO", "source": "builtin"}
+{"raw": "omeprazole 2x/day subcut", "normalized": "omeprazole BID SC", "source": "builtin"}
+{"raw": "omeprazole 2x/day sublingual", "normalized": "omeprazole BID SL", "source": "builtin"}
+{"raw": "omeprazole 3x/day intramusc", "normalized": "omeprazole TID IM", "source": "builtin"}
+{"raw": "omeprazole 3x/day intravenous", "normalized": "omeprazole TID IV", "source": "builtin"}
+{"raw": "omeprazole 3x/day oral", "normalized": "omeprazole TID PO", "source": "builtin"}
+{"raw": "omeprazole 3x/day subcut", "normalized": "omeprazole TID SC", "source": "builtin"}
+{"raw": "omeprazole 3x/day sublingual", "normalized": "omeprazole TID SL", "source": "builtin"}
+{"raw": "omeprazole 4x/day intravenous", "normalized": "omeprazole QID IV", "source": "builtin"}
+{"raw": "omeprazole 4x/day oral", "normalized": "omeprazole QID PO", "source": "builtin"}
+{"raw": "omeprazole 4x/day subcut", "normalized": "omeprazole QID SC", "source": "builtin"}
+{"raw": "omeprazole 4x/day sublingual", "normalized": "omeprazole QID SL", "source": "builtin"}
+{"raw": "según necesidad", "normalized": "PRN", "source": "builtin"}
+{"raw": "una vez al día", "normalized": "QD", "source": "builtin"}
+{"raw": "veces al día intramuscular", "normalized": "IM", "source": "builtin"}
+{"raw": "veces al día intravenosa", "normalized": "IV", "source": "builtin"}
+{"raw": "veces al día por vía oral", "normalized": "PO", "source": "builtin"}

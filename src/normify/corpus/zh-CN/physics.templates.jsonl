@@ -1,0 +1,65 @@
+{"raw_template":"{num_0} 兆电子伏特","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 兆赫兹","normalized_template":"{num_0} MHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 纳特斯拉","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 毫瓦特","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 瓦每米开尔文","normalized_template":"{num_0} W/(m·K)","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 毫特斯拉","normalized_template":"{num_0} mT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 兆瓦特","normalized_template":"{num_0} MW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 飞秒","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 毫伏特","normalized_template":"{num_0} mV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 兆欧姆","normalized_template":"{num_0} MΩ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 皮秒","normalized_template":"{num_0} ps","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 吉赫兹","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 毫焦耳","normalized_template":"{num_0} mJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 兆帕斯卡","normalized_template":"{num_0} MPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 欧姆","normalized_template":"{num_0} Ω","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 赫兹","normalized_template":"{num_0} Hz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 特斯拉","normalized_template":"{num_0} T","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 焦耳","normalized_template":"{num_0} J","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 微库仑","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 纳库仑","normalized_template":"{num_0} nC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 牛每平方米","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} 米每平方秒","normalized_template":"{num_0} m/s^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} m/sec^{num_1}","normalized_template":"{num_0} m/s^{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} N/sq m","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega eV","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} micro C","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nano T","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} femto sec","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} giga Hz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milli W","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo Wh","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} 兆电子伏特","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 兆赫兹","normalized_template":"{slot_0} MHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 纳特斯拉","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千赫兹","normalized_template":"{slot_0} kHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 毫瓦特","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 毫特斯拉","normalized_template":"{slot_0} mT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 兆瓦特","normalized_template":"{slot_0} MW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千伏特","normalized_template":"{slot_0} kV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 飞秒","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 毫伏特","normalized_template":"{slot_0} mV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 兆欧姆","normalized_template":"{slot_0} MΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 皮秒","normalized_template":"{slot_0} ps","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千欧姆","normalized_template":"{slot_0} kΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千焦耳","normalized_template":"{slot_0} kJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 吉赫兹","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 毫焦耳","normalized_template":"{slot_0} mJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千电子伏特","normalized_template":"{slot_0} keV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 千帕斯卡","normalized_template":"{slot_0} kPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 兆帕斯卡","normalized_template":"{slot_0} MPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 欧姆","normalized_template":"{slot_0} Ω","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 赫兹","normalized_template":"{slot_0} Hz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 特斯拉","normalized_template":"{slot_0} T","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 焦耳","normalized_template":"{slot_0} J","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 微库仑","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 纳库仑","normalized_template":"{slot_0} nC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} m/sec^2","normalized_template":"{slot_0} m/s^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} N/sq m","normalized_template":"{slot_0} N/m^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega eV","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} micro C","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} nano T","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} femto sec","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} giga Hz","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milli W","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo Wh","normalized_template":"{slot_0} kWh","slots":["slot_0"],"source":"induced"}

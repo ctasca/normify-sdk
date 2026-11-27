@@ -1,0 +1,11 @@
+{"raw_template":"{num_0} balles","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} boules","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} patates","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} balles circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} boules circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} patates circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} piastres","normalized_template":"${num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} piastres circa","normalized_template":"${num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} balles","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} boules","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} patates","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}

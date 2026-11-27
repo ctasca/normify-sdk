@@ -1,0 +1,89 @@
+[project]
+name = "normify"
+version = "0.69.0"
+description = "Deterministic normalization engine for text, speech transcripts, and streams"
+readme = "README.md"
+license = "LicenseRef-Normify-Evaluation"
+license-files = ["LICENSE.md"]
+authors = [
+    { name = "Carlo Tasca", email = "dev@normify.dev" }
+]
+keywords = [
+    "normalization",
+    "text-normalization",
+    "itn",
+    "asr",
+    "speech-to-text",
+    "nlp",
+    "streaming",
+    "fastapi",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic-settings>=2.16.3",
+]
+
+[project.urls]
+Homepage = "https://normify.dev"
+Documentation = "https://normify.dev/guide"
+Repository = "https://github.com/ctasca/normify-sdk"
+Issues = "https://github.com/ctasca/normify-sdk/issues"
+Releases = "https://releases.normify.dev/simple/"
+
+[project.scripts]
+normify = "normify.cli:main"
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.163.2",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.2",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "SIM", # flake8-simplify
+]
+ignore = [
+    "E501",   # line length violations handled by formatter
+    "UP042",  # StrEnum vs (str, Enum)
+    "SIM102", # nested if statements in validation guards
+    "SIM105", # try-except-pass vs contextlib.suppress
+]
+
+[[tool.mypy.overrides]]
+module = ["fastapi", "fastapi.*", "uvicorn", "uvicorn.*"]
+ignore_missing_imports = true

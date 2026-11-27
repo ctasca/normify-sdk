@@ -1,0 +1,480 @@
+{"raw": "1.5 x 10^-2", "normalized": "1.5e-2", "source": "builtin"}
+{"raw": "10.5 x 10^-2", "normalized": "10.5e-2", "source": "builtin"}
+{"raw": "11.5 x 10^-3", "normalized": "11.5e-3", "source": "builtin"}
+{"raw": "12.5 x 10^-4", "normalized": "12.5e-4", "source": "builtin"}
+{"raw": "13.5 x 10^-5", "normalized": "13.5e-5", "source": "builtin"}
+{"raw": "14.5 x 10^-6", "normalized": "14.5e-6", "source": "builtin"}
+{"raw": "15.5 x 10^-7", "normalized": "15.5e-7", "source": "builtin"}
+{"raw": "16.5 x 10^-8", "normalized": "16.5e-8", "source": "builtin"}
+{"raw": "17.5 x 10^-9", "normalized": "17.5e-9", "source": "builtin"}
+{"raw": "18.5 x 10^-1", "normalized": "18.5e-1", "source": "builtin"}
+{"raw": "19.5 x 10^-2", "normalized": "19.5e-2", "source": "builtin"}
+{"raw": "2.5 x 10^-3", "normalized": "2.5e-3", "source": "builtin"}
+{"raw": "20.5 x 10^-3", "normalized": "20.5e-3", "source": "builtin"}
+{"raw": "21.5 x 10^-4", "normalized": "21.5e-4", "source": "builtin"}
+{"raw": "22.5 x 10^-5", "normalized": "22.5e-5", "source": "builtin"}
+{"raw": "23.5 x 10^-6", "normalized": "23.5e-6", "source": "builtin"}
+{"raw": "24.5 x 10^-7", "normalized": "24.5e-7", "source": "builtin"}
+{"raw": "25.5 x 10^-8", "normalized": "25.5e-8", "source": "builtin"}
+{"raw": "26.5 x 10^-9", "normalized": "26.5e-9", "source": "builtin"}
+{"raw": "27.5 x 10^-1", "normalized": "27.5e-1", "source": "builtin"}
+{"raw": "28.5 x 10^-2", "normalized": "28.5e-2", "source": "builtin"}
+{"raw": "29.5 x 10^-3", "normalized": "29.5e-3", "source": "builtin"}
+{"raw": "3.5 x 10^-4", "normalized": "3.5e-4", "source": "builtin"}
+{"raw": "30.5 x 10^-4", "normalized": "30.5e-4", "source": "builtin"}
+{"raw": "31.5 x 10^-5", "normalized": "31.5e-5", "source": "builtin"}
+{"raw": "32.5 x 10^-6", "normalized": "32.5e-6", "source": "builtin"}
+{"raw": "33.5 x 10^-7", "normalized": "33.5e-7", "source": "builtin"}
+{"raw": "34.5 x 10^-8", "normalized": "34.5e-8", "source": "builtin"}
+{"raw": "35.5 x 10^-9", "normalized": "35.5e-9", "source": "builtin"}
+{"raw": "36.5 x 10^-1", "normalized": "36.5e-1", "source": "builtin"}
+{"raw": "37.5 x 10^-2", "normalized": "37.5e-2", "source": "builtin"}
+{"raw": "38.5 x 10^-3", "normalized": "38.5e-3", "source": "builtin"}
+{"raw": "39.5 x 10^-4", "normalized": "39.5e-4", "source": "builtin"}
+{"raw": "4.5 x 10^-5", "normalized": "4.5e-5", "source": "builtin"}
+{"raw": "40.5 x 10^-5", "normalized": "40.5e-5", "source": "builtin"}
+{"raw": "41.5 x 10^-6", "normalized": "41.5e-6", "source": "builtin"}
+{"raw": "42.5 x 10^-7", "normalized": "42.5e-7", "source": "builtin"}
+{"raw": "43.5 x 10^-8", "normalized": "43.5e-8", "source": "builtin"}
+{"raw": "44.5 x 10^-9", "normalized": "44.5e-9", "source": "builtin"}
+{"raw": "45.5 x 10^-1", "normalized": "45.5e-1", "source": "builtin"}
+{"raw": "46.5 x 10^-2", "normalized": "46.5e-2", "source": "builtin"}
+{"raw": "47.5 x 10^-3", "normalized": "47.5e-3", "source": "builtin"}
+{"raw": "48.5 x 10^-4", "normalized": "48.5e-4", "source": "builtin"}
+{"raw": "49.5 x 10^-5", "normalized": "49.5e-5", "source": "builtin"}
+{"raw": "5.5 x 10^-6", "normalized": "5.5e-6", "source": "builtin"}
+{"raw": "50.5 x 10^-6", "normalized": "50.5e-6", "source": "builtin"}
+{"raw": "51.5 x 10^-7", "normalized": "51.5e-7", "source": "builtin"}
+{"raw": "52.5 x 10^-8", "normalized": "52.5e-8", "source": "builtin"}
+{"raw": "53.5 x 10^-9", "normalized": "53.5e-9", "source": "builtin"}
+{"raw": "54.5 x 10^-1", "normalized": "54.5e-1", "source": "builtin"}
+{"raw": "55.5 x 10^-2", "normalized": "55.5e-2", "source": "builtin"}
+{"raw": "56.5 x 10^-3", "normalized": "56.5e-3", "source": "builtin"}
+{"raw": "57.5 x 10^-4", "normalized": "57.5e-4", "source": "builtin"}
+{"raw": "58.5 x 10^-5", "normalized": "58.5e-5", "source": "builtin"}
+{"raw": "59.5 x 10^-6", "normalized": "59.5e-6", "source": "builtin"}
+{"raw": "6.5 x 10^-7", "normalized": "6.5e-7", "source": "builtin"}
+{"raw": "60.5 x 10^-7", "normalized": "60.5e-7", "source": "builtin"}
+{"raw": "61.5 x 10^-8", "normalized": "61.5e-8", "source": "builtin"}
+{"raw": "62.5 x 10^-9", "normalized": "62.5e-9", "source": "builtin"}
+{"raw": "63.5 x 10^-1", "normalized": "63.5e-1", "source": "builtin"}
+{"raw": "64.5 x 10^-2", "normalized": "64.5e-2", "source": "builtin"}
+{"raw": "65.5 x 10^-3", "normalized": "65.5e-3", "source": "builtin"}
+{"raw": "66.5 x 10^-4", "normalized": "66.5e-4", "source": "builtin"}
+{"raw": "67.5 x 10^-5", "normalized": "67.5e-5", "source": "builtin"}
+{"raw": "68.5 x 10^-6", "normalized": "68.5e-6", "source": "builtin"}
+{"raw": "69.5 x 10^-7", "normalized": "69.5e-7", "source": "builtin"}
+{"raw": "7.5 x 10^-8", "normalized": "7.5e-8", "source": "builtin"}
+{"raw": "70.5 x 10^-8", "normalized": "70.5e-8", "source": "builtin"}
+{"raw": "71.5 x 10^-9", "normalized": "71.5e-9", "source": "builtin"}
+{"raw": "72.5 x 10^-1", "normalized": "72.5e-1", "source": "builtin"}
+{"raw": "73.5 x 10^-2", "normalized": "73.5e-2", "source": "builtin"}
+{"raw": "74.5 x 10^-3", "normalized": "74.5e-3", "source": "builtin"}
+{"raw": "75.5 x 10^-4", "normalized": "75.5e-4", "source": "builtin"}
+{"raw": "76.5 x 10^-5", "normalized": "76.5e-5", "source": "builtin"}
+{"raw": "77.5 x 10^-6", "normalized": "77.5e-6", "source": "builtin"}
+{"raw": "8.5 x 10^-9", "normalized": "8.5e-9", "source": "builtin"}
+{"raw": "9.5 x 10^-1", "normalized": "9.5e-1", "source": "builtin"}
+{"raw": "Integral von -1 bis 1", "normalized": "∫_-1^1", "source": "builtin"}
+{"raw": "Integral von 0 bis unendlich", "normalized": "∫_0^∞", "source": "builtin"}
+{"raw": "Integral von null bis Pi", "normalized": "∫_0^π", "source": "builtin"}
+{"raw": "Kosinus von Beta", "normalized": "cos(β)", "source": "builtin"}
+{"raw": "Kosinus von Phi", "normalized": "cos(φ)", "source": "builtin"}
+{"raw": "Sinus von Alpha", "normalized": "sin(α)", "source": "builtin"}
+{"raw": "Sinus von Pi", "normalized": "sin(π)", "source": "builtin"}
+{"raw": "Sinus von Theta", "normalized": "sin(θ)", "source": "builtin"}
+{"raw": "Summe von", "normalized": "∑_1^n", "source": "builtin"}
+{"raw": "Summe von k=1 bis 10", "normalized": "∑_k=1^10", "source": "builtin"}
+{"raw": "Tangens von Alpha", "normalized": "tan(α)", "source": "builtin"}
+{"raw": "cos fn(1)", "normalized": "cos(1)", "source": "builtin"}
+{"raw": "cos fn(10)", "normalized": "cos(10)", "source": "builtin"}
+{"raw": "cos fn(11)", "normalized": "cos(11)", "source": "builtin"}
+{"raw": "cos fn(12)", "normalized": "cos(12)", "source": "builtin"}
+{"raw": "cos fn(13)", "normalized": "cos(13)", "source": "builtin"}
+{"raw": "cos fn(14)", "normalized": "cos(14)", "source": "builtin"}
+{"raw": "cos fn(15)", "normalized": "cos(15)", "source": "builtin"}
+{"raw": "cos fn(16)", "normalized": "cos(16)", "source": "builtin"}
+{"raw": "cos fn(17)", "normalized": "cos(17)", "source": "builtin"}
+{"raw": "cos fn(18)", "normalized": "cos(18)", "source": "builtin"}
+{"raw": "cos fn(19)", "normalized": "cos(19)", "source": "builtin"}
+{"raw": "cos fn(2)", "normalized": "cos(2)", "source": "builtin"}
+{"raw": "cos fn(20)", "normalized": "cos(20)", "source": "builtin"}
+{"raw": "cos fn(21)", "normalized": "cos(21)", "source": "builtin"}
+{"raw": "cos fn(22)", "normalized": "cos(22)", "source": "builtin"}
+{"raw": "cos fn(23)", "normalized": "cos(23)", "source": "builtin"}
+{"raw": "cos fn(24)", "normalized": "cos(24)", "source": "builtin"}
+{"raw": "cos fn(25)", "normalized": "cos(25)", "source": "builtin"}
+{"raw": "cos fn(26)", "normalized": "cos(26)", "source": "builtin"}
+{"raw": "cos fn(27)", "normalized": "cos(27)", "source": "builtin"}
+{"raw": "cos fn(28)", "normalized": "cos(28)", "source": "builtin"}
+{"raw": "cos fn(29)", "normalized": "cos(29)", "source": "builtin"}
+{"raw": "cos fn(3)", "normalized": "cos(3)", "source": "builtin"}
+{"raw": "cos fn(30)", "normalized": "cos(30)", "source": "builtin"}
+{"raw": "cos fn(31)", "normalized": "cos(31)", "source": "builtin"}
+{"raw": "cos fn(32)", "normalized": "cos(32)", "source": "builtin"}
+{"raw": "cos fn(33)", "normalized": "cos(33)", "source": "builtin"}
+{"raw": "cos fn(34)", "normalized": "cos(34)", "source": "builtin"}
+{"raw": "cos fn(35)", "normalized": "cos(35)", "source": "builtin"}
+{"raw": "cos fn(36)", "normalized": "cos(36)", "source": "builtin"}
+{"raw": "cos fn(37)", "normalized": "cos(37)", "source": "builtin"}
+{"raw": "cos fn(38)", "normalized": "cos(38)", "source": "builtin"}
+{"raw": "cos fn(39)", "normalized": "cos(39)", "source": "builtin"}
+{"raw": "cos fn(4)", "normalized": "cos(4)", "source": "builtin"}
+{"raw": "cos fn(40)", "normalized": "cos(40)", "source": "builtin"}
+{"raw": "cos fn(41)", "normalized": "cos(41)", "source": "builtin"}
+{"raw": "cos fn(42)", "normalized": "cos(42)", "source": "builtin"}
+{"raw": "cos fn(43)", "normalized": "cos(43)", "source": "builtin"}
+{"raw": "cos fn(44)", "normalized": "cos(44)", "source": "builtin"}
+{"raw": "cos fn(45)", "normalized": "cos(45)", "source": "builtin"}
+{"raw": "cos fn(46)", "normalized": "cos(46)", "source": "builtin"}
+{"raw": "cos fn(47)", "normalized": "cos(47)", "source": "builtin"}
+{"raw": "cos fn(48)", "normalized": "cos(48)", "source": "builtin"}
+{"raw": "cos fn(49)", "normalized": "cos(49)", "source": "builtin"}
+{"raw": "cos fn(5)", "normalized": "cos(5)", "source": "builtin"}
+{"raw": "cos fn(50)", "normalized": "cos(50)", "source": "builtin"}
+{"raw": "cos fn(51)", "normalized": "cos(51)", "source": "builtin"}
+{"raw": "cos fn(52)", "normalized": "cos(52)", "source": "builtin"}
+{"raw": "cos fn(53)", "normalized": "cos(53)", "source": "builtin"}
+{"raw": "cos fn(54)", "normalized": "cos(54)", "source": "builtin"}
+{"raw": "cos fn(55)", "normalized": "cos(55)", "source": "builtin"}
+{"raw": "cos fn(56)", "normalized": "cos(56)", "source": "builtin"}
+{"raw": "cos fn(57)", "normalized": "cos(57)", "source": "builtin"}
+{"raw": "cos fn(58)", "normalized": "cos(58)", "source": "builtin"}
+{"raw": "cos fn(59)", "normalized": "cos(59)", "source": "builtin"}
+{"raw": "cos fn(6)", "normalized": "cos(6)", "source": "builtin"}
+{"raw": "cos fn(60)", "normalized": "cos(60)", "source": "builtin"}
+{"raw": "cos fn(61)", "normalized": "cos(61)", "source": "builtin"}
+{"raw": "cos fn(62)", "normalized": "cos(62)", "source": "builtin"}
+{"raw": "cos fn(63)", "normalized": "cos(63)", "source": "builtin"}
+{"raw": "cos fn(64)", "normalized": "cos(64)", "source": "builtin"}
+{"raw": "cos fn(65)", "normalized": "cos(65)", "source": "builtin"}
+{"raw": "cos fn(66)", "normalized": "cos(66)", "source": "builtin"}
+{"raw": "cos fn(67)", "normalized": "cos(67)", "source": "builtin"}
+{"raw": "cos fn(68)", "normalized": "cos(68)", "source": "builtin"}
+{"raw": "cos fn(69)", "normalized": "cos(69)", "source": "builtin"}
+{"raw": "cos fn(7)", "normalized": "cos(7)", "source": "builtin"}
+{"raw": "cos fn(70)", "normalized": "cos(70)", "source": "builtin"}
+{"raw": "cos fn(71)", "normalized": "cos(71)", "source": "builtin"}
+{"raw": "cos fn(72)", "normalized": "cos(72)", "source": "builtin"}
+{"raw": "cos fn(73)", "normalized": "cos(73)", "source": "builtin"}
+{"raw": "cos fn(74)", "normalized": "cos(74)", "source": "builtin"}
+{"raw": "cos fn(75)", "normalized": "cos(75)", "source": "builtin"}
+{"raw": "cos fn(76)", "normalized": "cos(76)", "source": "builtin"}
+{"raw": "cos fn(77)", "normalized": "cos(77)", "source": "builtin"}
+{"raw": "cos fn(8)", "normalized": "cos(8)", "source": "builtin"}
+{"raw": "cos fn(9)", "normalized": "cos(9)", "source": "builtin"}
+{"raw": "drei komma zwei mal zehn hoch minus sechs", "normalized": "3.2e-6", "source": "builtin"}
+{"raw": "nat log(1)", "normalized": "ln(1)", "source": "builtin"}
+{"raw": "nat log(10)", "normalized": "ln(10)", "source": "builtin"}
+{"raw": "nat log(11)", "normalized": "ln(11)", "source": "builtin"}
+{"raw": "nat log(12)", "normalized": "ln(12)", "source": "builtin"}
+{"raw": "nat log(13)", "normalized": "ln(13)", "source": "builtin"}
+{"raw": "nat log(14)", "normalized": "ln(14)", "source": "builtin"}
+{"raw": "nat log(15)", "normalized": "ln(15)", "source": "builtin"}
+{"raw": "nat log(16)", "normalized": "ln(16)", "source": "builtin"}
+{"raw": "nat log(17)", "normalized": "ln(17)", "source": "builtin"}
+{"raw": "nat log(18)", "normalized": "ln(18)", "source": "builtin"}
+{"raw": "nat log(19)", "normalized": "ln(19)", "source": "builtin"}
+{"raw": "nat log(2)", "normalized": "ln(2)", "source": "builtin"}
+{"raw": "nat log(20)", "normalized": "ln(20)", "source": "builtin"}
+{"raw": "nat log(21)", "normalized": "ln(21)", "source": "builtin"}
+{"raw": "nat log(22)", "normalized": "ln(22)", "source": "builtin"}
+{"raw": "nat log(23)", "normalized": "ln(23)", "source": "builtin"}
+{"raw": "nat log(24)", "normalized": "ln(24)", "source": "builtin"}
+{"raw": "nat log(25)", "normalized": "ln(25)", "source": "builtin"}
+{"raw": "nat log(26)", "normalized": "ln(26)", "source": "builtin"}
+{"raw": "nat log(27)", "normalized": "ln(27)", "source": "builtin"}
+{"raw": "nat log(28)", "normalized": "ln(28)", "source": "builtin"}
+{"raw": "nat log(29)", "normalized": "ln(29)", "source": "builtin"}
+{"raw": "nat log(3)", "normalized": "ln(3)", "source": "builtin"}
+{"raw": "nat log(30)", "normalized": "ln(30)", "source": "builtin"}
+{"raw": "nat log(31)", "normalized": "ln(31)", "source": "builtin"}
+{"raw": "nat log(32)", "normalized": "ln(32)", "source": "builtin"}
+{"raw": "nat log(33)", "normalized": "ln(33)", "source": "builtin"}
+{"raw": "nat log(34)", "normalized": "ln(34)", "source": "builtin"}
+{"raw": "nat log(35)", "normalized": "ln(35)", "source": "builtin"}
+{"raw": "nat log(36)", "normalized": "ln(36)", "source": "builtin"}
+{"raw": "nat log(37)", "normalized": "ln(37)", "source": "builtin"}
+{"raw": "nat log(38)", "normalized": "ln(38)", "source": "builtin"}
+{"raw": "nat log(39)", "normalized": "ln(39)", "source": "builtin"}
+{"raw": "nat log(4)", "normalized": "ln(4)", "source": "builtin"}
+{"raw": "nat log(40)", "normalized": "ln(40)", "source": "builtin"}
+{"raw": "nat log(41)", "normalized": "ln(41)", "source": "builtin"}
+{"raw": "nat log(42)", "normalized": "ln(42)", "source": "builtin"}
+{"raw": "nat log(43)", "normalized": "ln(43)", "source": "builtin"}
+{"raw": "nat log(44)", "normalized": "ln(44)", "source": "builtin"}
+{"raw": "nat log(45)", "normalized": "ln(45)", "source": "builtin"}
+{"raw": "nat log(46)", "normalized": "ln(46)", "source": "builtin"}
+{"raw": "nat log(47)", "normalized": "ln(47)", "source": "builtin"}
+{"raw": "nat log(48)", "normalized": "ln(48)", "source": "builtin"}
+{"raw": "nat log(49)", "normalized": "ln(49)", "source": "builtin"}
+{"raw": "nat log(5)", "normalized": "ln(5)", "source": "builtin"}
+{"raw": "nat log(50)", "normalized": "ln(50)", "source": "builtin"}
+{"raw": "nat log(51)", "normalized": "ln(51)", "source": "builtin"}
+{"raw": "nat log(52)", "normalized": "ln(52)", "source": "builtin"}
+{"raw": "nat log(53)", "normalized": "ln(53)", "source": "builtin"}
+{"raw": "nat log(54)", "normalized": "ln(54)", "source": "builtin"}
+{"raw": "nat log(55)", "normalized": "ln(55)", "source": "builtin"}
+{"raw": "nat log(56)", "normalized": "ln(56)", "source": "builtin"}
+{"raw": "nat log(57)", "normalized": "ln(57)", "source": "builtin"}
+{"raw": "nat log(58)", "normalized": "ln(58)", "source": "builtin"}
+{"raw": "nat log(59)", "normalized": "ln(59)", "source": "builtin"}
+{"raw": "nat log(6)", "normalized": "ln(6)", "source": "builtin"}
+{"raw": "nat log(60)", "normalized": "ln(60)", "source": "builtin"}
+{"raw": "nat log(61)", "normalized": "ln(61)", "source": "builtin"}
+{"raw": "nat log(62)", "normalized": "ln(62)", "source": "builtin"}
+{"raw": "nat log(63)", "normalized": "ln(63)", "source": "builtin"}
+{"raw": "nat log(64)", "normalized": "ln(64)", "source": "builtin"}
+{"raw": "nat log(65)", "normalized": "ln(65)", "source": "builtin"}
+{"raw": "nat log(66)", "normalized": "ln(66)", "source": "builtin"}
+{"raw": "nat log(67)", "normalized": "ln(67)", "source": "builtin"}
+{"raw": "nat log(68)", "normalized": "ln(68)", "source": "builtin"}
+{"raw": "nat log(69)", "normalized": "ln(69)", "source": "builtin"}
+{"raw": "nat log(7)", "normalized": "ln(7)", "source": "builtin"}
+{"raw": "nat log(70)", "normalized": "ln(70)", "source": "builtin"}
+{"raw": "nat log(71)", "normalized": "ln(71)", "source": "builtin"}
+{"raw": "nat log(72)", "normalized": "ln(72)", "source": "builtin"}
+{"raw": "nat log(73)", "normalized": "ln(73)", "source": "builtin"}
+{"raw": "nat log(74)", "normalized": "ln(74)", "source": "builtin"}
+{"raw": "nat log(75)", "normalized": "ln(75)", "source": "builtin"}
+{"raw": "nat log(76)", "normalized": "ln(76)", "source": "builtin"}
+{"raw": "nat log(77)", "normalized": "ln(77)", "source": "builtin"}
+{"raw": "nat log(78)", "normalized": "ln(78)", "source": "builtin"}
+{"raw": "nat log(8)", "normalized": "ln(8)", "source": "builtin"}
+{"raw": "nat log(9)", "normalized": "ln(9)", "source": "builtin"}
+{"raw": "neun komma acht mal zehn hoch minus zwei", "normalized": "9.8e-2", "source": "builtin"}
+{"raw": "sechs komma null zwei mal zehn hoch dreiundzwanzig", "normalized": "6.02e23", "source": "builtin"}
+{"raw": "sine fn(1)", "normalized": "sin(1)", "source": "builtin"}
+{"raw": "sine fn(10)", "normalized": "sin(10)", "source": "builtin"}
+{"raw": "sine fn(11)", "normalized": "sin(11)", "source": "builtin"}
+{"raw": "sine fn(12)", "normalized": "sin(12)", "source": "builtin"}
+{"raw": "sine fn(13)", "normalized": "sin(13)", "source": "builtin"}
+{"raw": "sine fn(14)", "normalized": "sin(14)", "source": "builtin"}
+{"raw": "sine fn(15)", "normalized": "sin(15)", "source": "builtin"}
+{"raw": "sine fn(16)", "normalized": "sin(16)", "source": "builtin"}
+{"raw": "sine fn(17)", "normalized": "sin(17)", "source": "builtin"}
+{"raw": "sine fn(18)", "normalized": "sin(18)", "source": "builtin"}
+{"raw": "sine fn(19)", "normalized": "sin(19)", "source": "builtin"}
+{"raw": "sine fn(2)", "normalized": "sin(2)", "source": "builtin"}
+{"raw": "sine fn(20)", "normalized": "sin(20)", "source": "builtin"}
+{"raw": "sine fn(21)", "normalized": "sin(21)", "source": "builtin"}
+{"raw": "sine fn(22)", "normalized": "sin(22)", "source": "builtin"}
+{"raw": "sine fn(23)", "normalized": "sin(23)", "source": "builtin"}
+{"raw": "sine fn(24)", "normalized": "sin(24)", "source": "builtin"}
+{"raw": "sine fn(25)", "normalized": "sin(25)", "source": "builtin"}
+{"raw": "sine fn(26)", "normalized": "sin(26)", "source": "builtin"}
+{"raw": "sine fn(27)", "normalized": "sin(27)", "source": "builtin"}
+{"raw": "sine fn(28)", "normalized": "sin(28)", "source": "builtin"}
+{"raw": "sine fn(29)", "normalized": "sin(29)", "source": "builtin"}
+{"raw": "sine fn(3)", "normalized": "sin(3)", "source": "builtin"}
+{"raw": "sine fn(30)", "normalized": "sin(30)", "source": "builtin"}
+{"raw": "sine fn(31)", "normalized": "sin(31)", "source": "builtin"}
+{"raw": "sine fn(32)", "normalized": "sin(32)", "source": "builtin"}
+{"raw": "sine fn(33)", "normalized": "sin(33)", "source": "builtin"}
+{"raw": "sine fn(34)", "normalized": "sin(34)", "source": "builtin"}
+{"raw": "sine fn(35)", "normalized": "sin(35)", "source": "builtin"}
+{"raw": "sine fn(36)", "normalized": "sin(36)", "source": "builtin"}
+{"raw": "sine fn(37)", "normalized": "sin(37)", "source": "builtin"}
+{"raw": "sine fn(38)", "normalized": "sin(38)", "source": "builtin"}
+{"raw": "sine fn(39)", "normalized": "sin(39)", "source": "builtin"}
+{"raw": "sine fn(4)", "normalized": "sin(4)", "source": "builtin"}
+{"raw": "sine fn(40)", "normalized": "sin(40)", "source": "builtin"}
+{"raw": "sine fn(41)", "normalized": "sin(41)", "source": "builtin"}
+{"raw": "sine fn(42)", "normalized": "sin(42)", "source": "builtin"}
+{"raw": "sine fn(43)", "normalized": "sin(43)", "source": "builtin"}
+{"raw": "sine fn(44)", "normalized": "sin(44)", "source": "builtin"}
+{"raw": "sine fn(45)", "normalized": "sin(45)", "source": "builtin"}
+{"raw": "sine fn(46)", "normalized": "sin(46)", "source": "builtin"}
+{"raw": "sine fn(47)", "normalized": "sin(47)", "source": "builtin"}
+{"raw": "sine fn(48)", "normalized": "sin(48)", "source": "builtin"}
+{"raw": "sine fn(49)", "normalized": "sin(49)", "source": "builtin"}
+{"raw": "sine fn(5)", "normalized": "sin(5)", "source": "builtin"}
+{"raw": "sine fn(50)", "normalized": "sin(50)", "source": "builtin"}
+{"raw": "sine fn(51)", "normalized": "sin(51)", "source": "builtin"}
+{"raw": "sine fn(52)", "normalized": "sin(52)", "source": "builtin"}
+{"raw": "sine fn(53)", "normalized": "sin(53)", "source": "builtin"}
+{"raw": "sine fn(54)", "normalized": "sin(54)", "source": "builtin"}
+{"raw": "sine fn(55)", "normalized": "sin(55)", "source": "builtin"}
+{"raw": "sine fn(56)", "normalized": "sin(56)", "source": "builtin"}
+{"raw": "sine fn(57)", "normalized": "sin(57)", "source": "builtin"}
+{"raw": "sine fn(58)", "normalized": "sin(58)", "source": "builtin"}
+{"raw": "sine fn(59)", "normalized": "sin(59)", "source": "builtin"}
+{"raw": "sine fn(6)", "normalized": "sin(6)", "source": "builtin"}
+{"raw": "sine fn(60)", "normalized": "sin(60)", "source": "builtin"}
+{"raw": "sine fn(61)", "normalized": "sin(61)", "source": "builtin"}
+{"raw": "sine fn(62)", "normalized": "sin(62)", "source": "builtin"}
+{"raw": "sine fn(63)", "normalized": "sin(63)", "source": "builtin"}
+{"raw": "sine fn(64)", "normalized": "sin(64)", "source": "builtin"}
+{"raw": "sine fn(65)", "normalized": "sin(65)", "source": "builtin"}
+{"raw": "sine fn(66)", "normalized": "sin(66)", "source": "builtin"}
+{"raw": "sine fn(67)", "normalized": "sin(67)", "source": "builtin"}
+{"raw": "sine fn(68)", "normalized": "sin(68)", "source": "builtin"}
+{"raw": "sine fn(69)", "normalized": "sin(69)", "source": "builtin"}
+{"raw": "sine fn(7)", "normalized": "sin(7)", "source": "builtin"}
+{"raw": "sine fn(70)", "normalized": "sin(70)", "source": "builtin"}
+{"raw": "sine fn(71)", "normalized": "sin(71)", "source": "builtin"}
+{"raw": "sine fn(72)", "normalized": "sin(72)", "source": "builtin"}
+{"raw": "sine fn(73)", "normalized": "sin(73)", "source": "builtin"}
+{"raw": "sine fn(74)", "normalized": "sin(74)", "source": "builtin"}
+{"raw": "sine fn(75)", "normalized": "sin(75)", "source": "builtin"}
+{"raw": "sine fn(76)", "normalized": "sin(76)", "source": "builtin"}
+{"raw": "sine fn(77)", "normalized": "sin(77)", "source": "builtin"}
+{"raw": "sine fn(8)", "normalized": "sin(8)", "source": "builtin"}
+{"raw": "sine fn(9)", "normalized": "sin(9)", "source": "builtin"}
+{"raw": "sqr root(1)", "normalized": "√(1)", "source": "builtin"}
+{"raw": "sqr root(10)", "normalized": "√(10)", "source": "builtin"}
+{"raw": "sqr root(11)", "normalized": "√(11)", "source": "builtin"}
+{"raw": "sqr root(12)", "normalized": "√(12)", "source": "builtin"}
+{"raw": "sqr root(13)", "normalized": "√(13)", "source": "builtin"}
+{"raw": "sqr root(14)", "normalized": "√(14)", "source": "builtin"}
+{"raw": "sqr root(15)", "normalized": "√(15)", "source": "builtin"}
+{"raw": "sqr root(16)", "normalized": "√(16)", "source": "builtin"}
+{"raw": "sqr root(17)", "normalized": "√(17)", "source": "builtin"}
+{"raw": "sqr root(18)", "normalized": "√(18)", "source": "builtin"}
+{"raw": "sqr root(19)", "normalized": "√(19)", "source": "builtin"}
+{"raw": "sqr root(2)", "normalized": "√(2)", "source": "builtin"}
+{"raw": "sqr root(20)", "normalized": "√(20)", "source": "builtin"}
+{"raw": "sqr root(21)", "normalized": "√(21)", "source": "builtin"}
+{"raw": "sqr root(22)", "normalized": "√(22)", "source": "builtin"}
+{"raw": "sqr root(23)", "normalized": "√(23)", "source": "builtin"}
+{"raw": "sqr root(24)", "normalized": "√(24)", "source": "builtin"}
+{"raw": "sqr root(25)", "normalized": "√(25)", "source": "builtin"}
+{"raw": "sqr root(26)", "normalized": "√(26)", "source": "builtin"}
+{"raw": "sqr root(27)", "normalized": "√(27)", "source": "builtin"}
+{"raw": "sqr root(28)", "normalized": "√(28)", "source": "builtin"}
+{"raw": "sqr root(29)", "normalized": "√(29)", "source": "builtin"}
+{"raw": "sqr root(3)", "normalized": "√(3)", "source": "builtin"}
+{"raw": "sqr root(30)", "normalized": "√(30)", "source": "builtin"}
+{"raw": "sqr root(31)", "normalized": "√(31)", "source": "builtin"}
+{"raw": "sqr root(32)", "normalized": "√(32)", "source": "builtin"}
+{"raw": "sqr root(33)", "normalized": "√(33)", "source": "builtin"}
+{"raw": "sqr root(34)", "normalized": "√(34)", "source": "builtin"}
+{"raw": "sqr root(35)", "normalized": "√(35)", "source": "builtin"}
+{"raw": "sqr root(36)", "normalized": "√(36)", "source": "builtin"}
+{"raw": "sqr root(37)", "normalized": "√(37)", "source": "builtin"}
+{"raw": "sqr root(38)", "normalized": "√(38)", "source": "builtin"}
+{"raw": "sqr root(39)", "normalized": "√(39)", "source": "builtin"}
+{"raw": "sqr root(4)", "normalized": "√(4)", "source": "builtin"}
+{"raw": "sqr root(40)", "normalized": "√(40)", "source": "builtin"}
+{"raw": "sqr root(41)", "normalized": "√(41)", "source": "builtin"}
+{"raw": "sqr root(42)", "normalized": "√(42)", "source": "builtin"}
+{"raw": "sqr root(43)", "normalized": "√(43)", "source": "builtin"}
+{"raw": "sqr root(44)", "normalized": "√(44)", "source": "builtin"}
+{"raw": "sqr root(45)", "normalized": "√(45)", "source": "builtin"}
+{"raw": "sqr root(46)", "normalized": "√(46)", "source": "builtin"}
+{"raw": "sqr root(47)", "normalized": "√(47)", "source": "builtin"}
+{"raw": "sqr root(48)", "normalized": "√(48)", "source": "builtin"}
+{"raw": "sqr root(49)", "normalized": "√(49)", "source": "builtin"}
+{"raw": "sqr root(5)", "normalized": "√(5)", "source": "builtin"}
+{"raw": "sqr root(50)", "normalized": "√(50)", "source": "builtin"}
+{"raw": "sqr root(51)", "normalized": "√(51)", "source": "builtin"}
+{"raw": "sqr root(52)", "normalized": "√(52)", "source": "builtin"}
+{"raw": "sqr root(53)", "normalized": "√(53)", "source": "builtin"}
+{"raw": "sqr root(54)", "normalized": "√(54)", "source": "builtin"}
+{"raw": "sqr root(55)", "normalized": "√(55)", "source": "builtin"}
+{"raw": "sqr root(56)", "normalized": "√(56)", "source": "builtin"}
+{"raw": "sqr root(57)", "normalized": "√(57)", "source": "builtin"}
+{"raw": "sqr root(58)", "normalized": "√(58)", "source": "builtin"}
+{"raw": "sqr root(59)", "normalized": "√(59)", "source": "builtin"}
+{"raw": "sqr root(6)", "normalized": "√(6)", "source": "builtin"}
+{"raw": "sqr root(60)", "normalized": "√(60)", "source": "builtin"}
+{"raw": "sqr root(61)", "normalized": "√(61)", "source": "builtin"}
+{"raw": "sqr root(62)", "normalized": "√(62)", "source": "builtin"}
+{"raw": "sqr root(63)", "normalized": "√(63)", "source": "builtin"}
+{"raw": "sqr root(64)", "normalized": "√(64)", "source": "builtin"}
+{"raw": "sqr root(65)", "normalized": "√(65)", "source": "builtin"}
+{"raw": "sqr root(66)", "normalized": "√(66)", "source": "builtin"}
+{"raw": "sqr root(67)", "normalized": "√(67)", "source": "builtin"}
+{"raw": "sqr root(68)", "normalized": "√(68)", "source": "builtin"}
+{"raw": "sqr root(69)", "normalized": "√(69)", "source": "builtin"}
+{"raw": "sqr root(7)", "normalized": "√(7)", "source": "builtin"}
+{"raw": "sqr root(70)", "normalized": "√(70)", "source": "builtin"}
+{"raw": "sqr root(71)", "normalized": "√(71)", "source": "builtin"}
+{"raw": "sqr root(72)", "normalized": "√(72)", "source": "builtin"}
+{"raw": "sqr root(73)", "normalized": "√(73)", "source": "builtin"}
+{"raw": "sqr root(74)", "normalized": "√(74)", "source": "builtin"}
+{"raw": "sqr root(75)", "normalized": "√(75)", "source": "builtin"}
+{"raw": "sqr root(76)", "normalized": "√(76)", "source": "builtin"}
+{"raw": "sqr root(77)", "normalized": "√(77)", "source": "builtin"}
+{"raw": "sqr root(78)", "normalized": "√(78)", "source": "builtin"}
+{"raw": "sqr root(8)", "normalized": "√(8)", "source": "builtin"}
+{"raw": "sqr root(9)", "normalized": "√(9)", "source": "builtin"}
+{"raw": "tan fn(1)", "normalized": "tan(1)", "source": "builtin"}
+{"raw": "tan fn(10)", "normalized": "tan(10)", "source": "builtin"}
+{"raw": "tan fn(11)", "normalized": "tan(11)", "source": "builtin"}
+{"raw": "tan fn(12)", "normalized": "tan(12)", "source": "builtin"}
+{"raw": "tan fn(13)", "normalized": "tan(13)", "source": "builtin"}
+{"raw": "tan fn(14)", "normalized": "tan(14)", "source": "builtin"}
+{"raw": "tan fn(15)", "normalized": "tan(15)", "source": "builtin"}
+{"raw": "tan fn(16)", "normalized": "tan(16)", "source": "builtin"}
+{"raw": "tan fn(17)", "normalized": "tan(17)", "source": "builtin"}
+{"raw": "tan fn(18)", "normalized": "tan(18)", "source": "builtin"}
+{"raw": "tan fn(19)", "normalized": "tan(19)", "source": "builtin"}
+{"raw": "tan fn(2)", "normalized": "tan(2)", "source": "builtin"}
+{"raw": "tan fn(20)", "normalized": "tan(20)", "source": "builtin"}
+{"raw": "tan fn(21)", "normalized": "tan(21)", "source": "builtin"}
+{"raw": "tan fn(22)", "normalized": "tan(22)", "source": "builtin"}
+{"raw": "tan fn(23)", "normalized": "tan(23)", "source": "builtin"}
+{"raw": "tan fn(24)", "normalized": "tan(24)", "source": "builtin"}
+{"raw": "tan fn(25)", "normalized": "tan(25)", "source": "builtin"}
+{"raw": "tan fn(26)", "normalized": "tan(26)", "source": "builtin"}
+{"raw": "tan fn(27)", "normalized": "tan(27)", "source": "builtin"}
+{"raw": "tan fn(28)", "normalized": "tan(28)", "source": "builtin"}
+{"raw": "tan fn(29)", "normalized": "tan(29)", "source": "builtin"}
+{"raw": "tan fn(3)", "normalized": "tan(3)", "source": "builtin"}
+{"raw": "tan fn(30)", "normalized": "tan(30)", "source": "builtin"}
+{"raw": "tan fn(31)", "normalized": "tan(31)", "source": "builtin"}
+{"raw": "tan fn(32)", "normalized": "tan(32)", "source": "builtin"}
+{"raw": "tan fn(33)", "normalized": "tan(33)", "source": "builtin"}
+{"raw": "tan fn(34)", "normalized": "tan(34)", "source": "builtin"}
+{"raw": "tan fn(35)", "normalized": "tan(35)", "source": "builtin"}
+{"raw": "tan fn(36)", "normalized": "tan(36)", "source": "builtin"}
+{"raw": "tan fn(37)", "normalized": "tan(37)", "source": "builtin"}
+{"raw": "tan fn(38)", "normalized": "tan(38)", "source": "builtin"}
+{"raw": "tan fn(39)", "normalized": "tan(39)", "source": "builtin"}
+{"raw": "tan fn(4)", "normalized": "tan(4)", "source": "builtin"}
+{"raw": "tan fn(40)", "normalized": "tan(40)", "source": "builtin"}
+{"raw": "tan fn(41)", "normalized": "tan(41)", "source": "builtin"}
+{"raw": "tan fn(42)", "normalized": "tan(42)", "source": "builtin"}
+{"raw": "tan fn(43)", "normalized": "tan(43)", "source": "builtin"}
+{"raw": "tan fn(44)", "normalized": "tan(44)", "source": "builtin"}
+{"raw": "tan fn(45)", "normalized": "tan(45)", "source": "builtin"}
+{"raw": "tan fn(46)", "normalized": "tan(46)", "source": "builtin"}
+{"raw": "tan fn(47)", "normalized": "tan(47)", "source": "builtin"}
+{"raw": "tan fn(48)", "normalized": "tan(48)", "source": "builtin"}
+{"raw": "tan fn(49)", "normalized": "tan(49)", "source": "builtin"}
+{"raw": "tan fn(5)", "normalized": "tan(5)", "source": "builtin"}
+{"raw": "tan fn(50)", "normalized": "tan(50)", "source": "builtin"}
+{"raw": "tan fn(51)", "normalized": "tan(51)", "source": "builtin"}
+{"raw": "tan fn(52)", "normalized": "tan(52)", "source": "builtin"}
+{"raw": "tan fn(53)", "normalized": "tan(53)", "source": "builtin"}
+{"raw": "tan fn(54)", "normalized": "tan(54)", "source": "builtin"}
+{"raw": "tan fn(55)", "normalized": "tan(55)", "source": "builtin"}
+{"raw": "tan fn(56)", "normalized": "tan(56)", "source": "builtin"}
+{"raw": "tan fn(57)", "normalized": "tan(57)", "source": "builtin"}
+{"raw": "tan fn(58)", "normalized": "tan(58)", "source": "builtin"}
+{"raw": "tan fn(59)", "normalized": "tan(59)", "source": "builtin"}
+{"raw": "tan fn(6)", "normalized": "tan(6)", "source": "builtin"}
+{"raw": "tan fn(60)", "normalized": "tan(60)", "source": "builtin"}
+{"raw": "tan fn(61)", "normalized": "tan(61)", "source": "builtin"}
+{"raw": "tan fn(62)", "normalized": "tan(62)", "source": "builtin"}
+{"raw": "tan fn(63)", "normalized": "tan(63)", "source": "builtin"}
+{"raw": "tan fn(64)", "normalized": "tan(64)", "source": "builtin"}
+{"raw": "tan fn(65)", "normalized": "tan(65)", "source": "builtin"}
+{"raw": "tan fn(66)", "normalized": "tan(66)", "source": "builtin"}
+{"raw": "tan fn(67)", "normalized": "tan(67)", "source": "builtin"}
+{"raw": "tan fn(68)", "normalized": "tan(68)", "source": "builtin"}
+{"raw": "tan fn(69)", "normalized": "tan(69)", "source": "builtin"}
+{"raw": "tan fn(7)", "normalized": "tan(7)", "source": "builtin"}
+{"raw": "tan fn(70)", "normalized": "tan(70)", "source": "builtin"}
+{"raw": "tan fn(71)", "normalized": "tan(71)", "source": "builtin"}
+{"raw": "tan fn(72)", "normalized": "tan(72)", "source": "builtin"}
+{"raw": "tan fn(73)", "normalized": "tan(73)", "source": "builtin"}
+{"raw": "tan fn(74)", "normalized": "tan(74)", "source": "builtin"}
+{"raw": "tan fn(75)", "normalized": "tan(75)", "source": "builtin"}
+{"raw": "tan fn(76)", "normalized": "tan(76)", "source": "builtin"}
+{"raw": "tan fn(77)", "normalized": "tan(77)", "source": "builtin"}
+{"raw": "tan fn(8)", "normalized": "tan(8)", "source": "builtin"}
+{"raw": "tan fn(9)", "normalized": "tan(9)", "source": "builtin"}
+{"raw": "vier komma eins multipliziert mit zehn hoch fünf", "normalized": "4.1e5", "source": "builtin"}
+{"raw": "zwei komma fünf mal zehn hoch vier", "normalized": "2.5e4", "source": "builtin"}

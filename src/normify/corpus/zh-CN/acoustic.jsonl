@@ -1,0 +1,300 @@
+{"raw": "say 嗯 一百 一百 now 19", "normalized": "say 一百 now 19", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 29", "normalized": "say 一百 now 29", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 39", "normalized": "say 一百 now 39", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 49", "normalized": "say 一百 now 49", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 59", "normalized": "say 一百 now 59", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 69", "normalized": "say 一百 now 69", "source": "builtin"}
+{"raw": "say 嗯 一百 一百 now 9", "normalized": "say 一百 now 9", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 16", "normalized": "say 七十 now 16", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 26", "normalized": "say 七十 now 26", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 36", "normalized": "say 七十 now 36", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 46", "normalized": "say 七十 now 46", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 56", "normalized": "say 七十 now 56", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 6", "normalized": "say 七十 now 6", "source": "builtin"}
+{"raw": "say 嗯 七十 七十 now 66", "normalized": "say 七十 now 66", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 12", "normalized": "say 三十 now 12", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 2", "normalized": "say 三十 now 2", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 22", "normalized": "say 三十 now 22", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 32", "normalized": "say 三十 now 32", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 42", "normalized": "say 三十 now 42", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 52", "normalized": "say 三十 now 52", "source": "builtin"}
+{"raw": "say 嗯 三十 三十 now 62", "normalized": "say 三十 now 62", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 18", "normalized": "say 九十 now 18", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 28", "normalized": "say 九十 now 28", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 38", "normalized": "say 九十 now 38", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 48", "normalized": "say 九十 now 48", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 58", "normalized": "say 九十 now 58", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 68", "normalized": "say 九十 now 68", "source": "builtin"}
+{"raw": "say 嗯 九十 九十 now 8", "normalized": "say 九十 now 8", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 1", "normalized": "say 二十 now 1", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 11", "normalized": "say 二十 now 11", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 21", "normalized": "say 二十 now 21", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 31", "normalized": "say 二十 now 31", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 41", "normalized": "say 二十 now 41", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 51", "normalized": "say 二十 now 51", "source": "builtin"}
+{"raw": "say 嗯 二十 二十 now 61", "normalized": "say 二十 now 61", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 14", "normalized": "say 五十 now 14", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 24", "normalized": "say 五十 now 24", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 34", "normalized": "say 五十 now 34", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 4", "normalized": "say 五十 now 4", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 44", "normalized": "say 五十 now 44", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 54", "normalized": "say 五十 now 54", "source": "builtin"}
+{"raw": "say 嗯 五十 五十 now 64", "normalized": "say 五十 now 64", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 17", "normalized": "say 八十 now 17", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 27", "normalized": "say 八十 now 27", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 37", "normalized": "say 八十 now 37", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 47", "normalized": "say 八十 now 47", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 57", "normalized": "say 八十 now 57", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 67", "normalized": "say 八十 now 67", "source": "builtin"}
+{"raw": "say 嗯 八十 八十 now 7", "normalized": "say 八十 now 7", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 15", "normalized": "say 六十 now 15", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 25", "normalized": "say 六十 now 25", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 35", "normalized": "say 六十 now 35", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 45", "normalized": "say 六十 now 45", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 5", "normalized": "say 六十 now 5", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 55", "normalized": "say 六十 now 55", "source": "builtin"}
+{"raw": "say 嗯 六十 六十 now 65", "normalized": "say 六十 now 65", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 10", "normalized": "say 十 now 10", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 20", "normalized": "say 十 now 20", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 30", "normalized": "say 十 now 30", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 40", "normalized": "say 十 now 40", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 50", "normalized": "say 十 now 50", "source": "builtin"}
+{"raw": "say 嗯 十 十 now 60", "normalized": "say 十 now 60", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 13", "normalized": "say 四十 now 13", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 23", "normalized": "say 四十 now 23", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 3", "normalized": "say 四十 now 3", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 33", "normalized": "say 四十 now 33", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 43", "normalized": "say 四十 now 43", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 53", "normalized": "say 四十 now 53", "source": "builtin"}
+{"raw": "say 嗯 四十 四十 now 63", "normalized": "say 四十 now 63", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 19", "normalized": "say 一百 now 19", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 29", "normalized": "say 一百 now 29", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 39", "normalized": "say 一百 now 39", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 49", "normalized": "say 一百 now 49", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 59", "normalized": "say 一百 now 59", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 69", "normalized": "say 一百 now 69", "source": "builtin"}
+{"raw": "say 就是 一百 一百 now 9", "normalized": "say 一百 now 9", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 16", "normalized": "say 七十 now 16", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 26", "normalized": "say 七十 now 26", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 36", "normalized": "say 七十 now 36", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 46", "normalized": "say 七十 now 46", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 56", "normalized": "say 七十 now 56", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 6", "normalized": "say 七十 now 6", "source": "builtin"}
+{"raw": "say 就是 七十 七十 now 66", "normalized": "say 七十 now 66", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 12", "normalized": "say 三十 now 12", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 2", "normalized": "say 三十 now 2", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 22", "normalized": "say 三十 now 22", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 32", "normalized": "say 三十 now 32", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 42", "normalized": "say 三十 now 42", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 52", "normalized": "say 三十 now 52", "source": "builtin"}
+{"raw": "say 就是 三十 三十 now 62", "normalized": "say 三十 now 62", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 18", "normalized": "say 九十 now 18", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 28", "normalized": "say 九十 now 28", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 38", "normalized": "say 九十 now 38", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 48", "normalized": "say 九十 now 48", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 58", "normalized": "say 九十 now 58", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 68", "normalized": "say 九十 now 68", "source": "builtin"}
+{"raw": "say 就是 九十 九十 now 8", "normalized": "say 九十 now 8", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 1", "normalized": "say 二十 now 1", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 11", "normalized": "say 二十 now 11", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 21", "normalized": "say 二十 now 21", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 31", "normalized": "say 二十 now 31", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 41", "normalized": "say 二十 now 41", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 51", "normalized": "say 二十 now 51", "source": "builtin"}
+{"raw": "say 就是 二十 二十 now 61", "normalized": "say 二十 now 61", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 14", "normalized": "say 五十 now 14", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 24", "normalized": "say 五十 now 24", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 34", "normalized": "say 五十 now 34", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 4", "normalized": "say 五十 now 4", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 44", "normalized": "say 五十 now 44", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 54", "normalized": "say 五十 now 54", "source": "builtin"}
+{"raw": "say 就是 五十 五十 now 64", "normalized": "say 五十 now 64", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 17", "normalized": "say 八十 now 17", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 27", "normalized": "say 八十 now 27", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 37", "normalized": "say 八十 now 37", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 47", "normalized": "say 八十 now 47", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 57", "normalized": "say 八十 now 57", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 67", "normalized": "say 八十 now 67", "source": "builtin"}
+{"raw": "say 就是 八十 八十 now 7", "normalized": "say 八十 now 7", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 15", "normalized": "say 六十 now 15", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 25", "normalized": "say 六十 now 25", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 35", "normalized": "say 六十 now 35", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 45", "normalized": "say 六十 now 45", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 5", "normalized": "say 六十 now 5", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 55", "normalized": "say 六十 now 55", "source": "builtin"}
+{"raw": "say 就是 六十 六十 now 65", "normalized": "say 六十 now 65", "source": "builtin"}
+{"raw": "say 就是 十 十 now 10", "normalized": "say 十 now 10", "source": "builtin"}
+{"raw": "say 就是 十 十 now 20", "normalized": "say 十 now 20", "source": "builtin"}
+{"raw": "say 就是 十 十 now 30", "normalized": "say 十 now 30", "source": "builtin"}
+{"raw": "say 就是 十 十 now 40", "normalized": "say 十 now 40", "source": "builtin"}
+{"raw": "say 就是 十 十 now 50", "normalized": "say 十 now 50", "source": "builtin"}
+{"raw": "say 就是 十 十 now 60", "normalized": "say 十 now 60", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 13", "normalized": "say 四十 now 13", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 23", "normalized": "say 四十 now 23", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 3", "normalized": "say 四十 now 3", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 33", "normalized": "say 四十 now 33", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 43", "normalized": "say 四十 now 43", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 53", "normalized": "say 四十 now 53", "source": "builtin"}
+{"raw": "say 就是 四十 四十 now 63", "normalized": "say 四十 now 63", "source": "builtin"}
+{"raw": "say 然后 一百 一百 now 19", "normalized": "say 一百 now 19", "source": "builtin"}
+{"raw": "say 然后 一百 一百 now 29", "normalized": "say 一百 now 29", "source": "builtin"}
+{"raw": "say 然后 一百 一百 now 39", "normalized": "say 一百 now 39", "source": "builtin"}
+{"raw": "say 然后 一百 一百 now 9", "normalized": "say 一百 now 9", "source": "builtin"}
+{"raw": "say 然后 七十 七十 now 16", "normalized": "say 七十 now 16", "source": "builtin"}
+{"raw": "say 然后 七十 七十 now 26", "normalized": "say 七十 now 26", "source": "builtin"}
+{"raw": "say 然后 七十 七十 now 36", "normalized": "say 七十 now 36", "source": "builtin"}
+{"raw": "say 然后 七十 七十 now 46", "normalized": "say 七十 now 46", "source": "builtin"}
+{"raw": "say 然后 七十 七十 now 6", "normalized": "say 七十 now 6", "source": "builtin"}
+{"raw": "say 然后 三十 三十 now 12", "normalized": "say 三十 now 12", "source": "builtin"}
+{"raw": "say 然后 三十 三十 now 2", "normalized": "say 三十 now 2", "source": "builtin"}
+{"raw": "say 然后 三十 三十 now 22", "normalized": "say 三十 now 22", "source": "builtin"}
+{"raw": "say 然后 三十 三十 now 32", "normalized": "say 三十 now 32", "source": "builtin"}
+{"raw": "say 然后 三十 三十 now 42", "normalized": "say 三十 now 42", "source": "builtin"}
+{"raw": "say 然后 九十 九十 now 18", "normalized": "say 九十 now 18", "source": "builtin"}
+{"raw": "say 然后 九十 九十 now 28", "normalized": "say 九十 now 28", "source": "builtin"}
+{"raw": "say 然后 九十 九十 now 38", "normalized": "say 九十 now 38", "source": "builtin"}
+{"raw": "say 然后 九十 九十 now 8", "normalized": "say 九十 now 8", "source": "builtin"}
+{"raw": "say 然后 二十 二十 now 1", "normalized": "say 二十 now 1", "source": "builtin"}
+{"raw": "say 然后 二十 二十 now 11", "normalized": "say 二十 now 11", "source": "builtin"}
+{"raw": "say 然后 二十 二十 now 21", "normalized": "say 二十 now 21", "source": "builtin"}
+{"raw": "say 然后 二十 二十 now 31", "normalized": "say 二十 now 31", "source": "builtin"}
+{"raw": "say 然后 二十 二十 now 41", "normalized": "say 二十 now 41", "source": "builtin"}
+{"raw": "say 然后 五十 五十 now 14", "normalized": "say 五十 now 14", "source": "builtin"}
+{"raw": "say 然后 五十 五十 now 24", "normalized": "say 五十 now 24", "source": "builtin"}
+{"raw": "say 然后 五十 五十 now 34", "normalized": "say 五十 now 34", "source": "builtin"}
+{"raw": "say 然后 五十 五十 now 4", "normalized": "say 五十 now 4", "source": "builtin"}
+{"raw": "say 然后 五十 五十 now 44", "normalized": "say 五十 now 44", "source": "builtin"}
+{"raw": "say 然后 八十 八十 now 17", "normalized": "say 八十 now 17", "source": "builtin"}
+{"raw": "say 然后 八十 八十 now 27", "normalized": "say 八十 now 27", "source": "builtin"}
+{"raw": "say 然后 八十 八十 now 37", "normalized": "say 八十 now 37", "source": "builtin"}
+{"raw": "say 然后 八十 八十 now 7", "normalized": "say 八十 now 7", "source": "builtin"}
+{"raw": "say 然后 六十 六十 now 15", "normalized": "say 六十 now 15", "source": "builtin"}
+{"raw": "say 然后 六十 六十 now 25", "normalized": "say 六十 now 25", "source": "builtin"}
+{"raw": "say 然后 六十 六十 now 35", "normalized": "say 六十 now 35", "source": "builtin"}
+{"raw": "say 然后 六十 六十 now 45", "normalized": "say 六十 now 45", "source": "builtin"}
+{"raw": "say 然后 六十 六十 now 5", "normalized": "say 六十 now 5", "source": "builtin"}
+{"raw": "say 然后 十 十 now 10", "normalized": "say 十 now 10", "source": "builtin"}
+{"raw": "say 然后 十 十 now 20", "normalized": "say 十 now 20", "source": "builtin"}
+{"raw": "say 然后 十 十 now 30", "normalized": "say 十 now 30", "source": "builtin"}
+{"raw": "say 然后 十 十 now 40", "normalized": "say 十 now 40", "source": "builtin"}
+{"raw": "say 然后 四十 四十 now 13", "normalized": "say 四十 now 13", "source": "builtin"}
+{"raw": "say 然后 四十 四十 now 23", "normalized": "say 四十 now 23", "source": "builtin"}
+{"raw": "say 然后 四十 四十 now 3", "normalized": "say 四十 now 3", "source": "builtin"}
+{"raw": "say 然后 四十 四十 now 33", "normalized": "say 四十 now 33", "source": "builtin"}
+{"raw": "say 然后 四十 四十 now 43", "normalized": "say 四十 now 43", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 19", "normalized": "say 一百 now 19", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 29", "normalized": "say 一百 now 29", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 39", "normalized": "say 一百 now 39", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 49", "normalized": "say 一百 now 49", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 59", "normalized": "say 一百 now 59", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 69", "normalized": "say 一百 now 69", "source": "builtin"}
+{"raw": "say 那个 一百 一百 now 9", "normalized": "say 一百 now 9", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 16", "normalized": "say 七十 now 16", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 26", "normalized": "say 七十 now 26", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 36", "normalized": "say 七十 now 36", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 46", "normalized": "say 七十 now 46", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 56", "normalized": "say 七十 now 56", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 6", "normalized": "say 七十 now 6", "source": "builtin"}
+{"raw": "say 那个 七十 七十 now 66", "normalized": "say 七十 now 66", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 12", "normalized": "say 三十 now 12", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 2", "normalized": "say 三十 now 2", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 22", "normalized": "say 三十 now 22", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 32", "normalized": "say 三十 now 32", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 42", "normalized": "say 三十 now 42", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 52", "normalized": "say 三十 now 52", "source": "builtin"}
+{"raw": "say 那个 三十 三十 now 62", "normalized": "say 三十 now 62", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 18", "normalized": "say 九十 now 18", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 28", "normalized": "say 九十 now 28", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 38", "normalized": "say 九十 now 38", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 48", "normalized": "say 九十 now 48", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 58", "normalized": "say 九十 now 58", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 68", "normalized": "say 九十 now 68", "source": "builtin"}
+{"raw": "say 那个 九十 九十 now 8", "normalized": "say 九十 now 8", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 1", "normalized": "say 二十 now 1", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 11", "normalized": "say 二十 now 11", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 21", "normalized": "say 二十 now 21", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 31", "normalized": "say 二十 now 31", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 41", "normalized": "say 二十 now 41", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 51", "normalized": "say 二十 now 51", "source": "builtin"}
+{"raw": "say 那个 二十 二十 now 61", "normalized": "say 二十 now 61", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 14", "normalized": "say 五十 now 14", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 24", "normalized": "say 五十 now 24", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 34", "normalized": "say 五十 now 34", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 4", "normalized": "say 五十 now 4", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 44", "normalized": "say 五十 now 44", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 54", "normalized": "say 五十 now 54", "source": "builtin"}
+{"raw": "say 那个 五十 五十 now 64", "normalized": "say 五十 now 64", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 17", "normalized": "say 八十 now 17", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 27", "normalized": "say 八十 now 27", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 37", "normalized": "say 八十 now 37", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 47", "normalized": "say 八十 now 47", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 57", "normalized": "say 八十 now 57", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 67", "normalized": "say 八十 now 67", "source": "builtin"}
+{"raw": "say 那个 八十 八十 now 7", "normalized": "say 八十 now 7", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 15", "normalized": "say 六十 now 15", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 25", "normalized": "say 六十 now 25", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 35", "normalized": "say 六十 now 35", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 45", "normalized": "say 六十 now 45", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 5", "normalized": "say 六十 now 5", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 55", "normalized": "say 六十 now 55", "source": "builtin"}
+{"raw": "say 那个 六十 六十 now 65", "normalized": "say 六十 now 65", "source": "builtin"}
+{"raw": "say 那个 十 十 now 10", "normalized": "say 十 now 10", "source": "builtin"}
+{"raw": "say 那个 十 十 now 20", "normalized": "say 十 now 20", "source": "builtin"}
+{"raw": "say 那个 十 十 now 30", "normalized": "say 十 now 30", "source": "builtin"}
+{"raw": "say 那个 十 十 now 40", "normalized": "say 十 now 40", "source": "builtin"}
+{"raw": "say 那个 十 十 now 50", "normalized": "say 十 now 50", "source": "builtin"}
+{"raw": "say 那个 十 十 now 60", "normalized": "say 十 now 60", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 13", "normalized": "say 四十 now 13", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 23", "normalized": "say 四十 now 23", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 3", "normalized": "say 四十 now 3", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 33", "normalized": "say 四十 now 33", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 43", "normalized": "say 四十 now 43", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 53", "normalized": "say 四十 now 53", "source": "builtin"}
+{"raw": "say 那个 四十 四十 now 63", "normalized": "say 四十 now 63", "source": "builtin"}
+{"raw": "然后 然后 一百 item 19", "normalized": "一百 item 19", "source": "builtin"}
+{"raw": "然后 然后 一百 item 29", "normalized": "一百 item 29", "source": "builtin"}
+{"raw": "然后 然后 一百 item 39", "normalized": "一百 item 39", "source": "builtin"}
+{"raw": "然后 然后 一百 item 9", "normalized": "一百 item 9", "source": "builtin"}
+{"raw": "然后 然后 七十 item 16", "normalized": "七十 item 16", "source": "builtin"}
+{"raw": "然后 然后 七十 item 26", "normalized": "七十 item 26", "source": "builtin"}
+{"raw": "然后 然后 七十 item 36", "normalized": "七十 item 36", "source": "builtin"}
+{"raw": "然后 然后 七十 item 46", "normalized": "七十 item 46", "source": "builtin"}
+{"raw": "然后 然后 七十 item 6", "normalized": "七十 item 6", "source": "builtin"}
+{"raw": "然后 然后 三十 item 12", "normalized": "三十 item 12", "source": "builtin"}
+{"raw": "然后 然后 三十 item 2", "normalized": "三十 item 2", "source": "builtin"}
+{"raw": "然后 然后 三十 item 22", "normalized": "三十 item 22", "source": "builtin"}
+{"raw": "然后 然后 三十 item 32", "normalized": "三十 item 32", "source": "builtin"}
+{"raw": "然后 然后 三十 item 42", "normalized": "三十 item 42", "source": "builtin"}
+{"raw": "然后 然后 九十 item 18", "normalized": "九十 item 18", "source": "builtin"}
+{"raw": "然后 然后 九十 item 28", "normalized": "九十 item 28", "source": "builtin"}
+{"raw": "然后 然后 九十 item 38", "normalized": "九十 item 38", "source": "builtin"}
+{"raw": "然后 然后 九十 item 8", "normalized": "九十 item 8", "source": "builtin"}
+{"raw": "然后 然后 二十 item 1", "normalized": "二十 item 1", "source": "builtin"}
+{"raw": "然后 然后 二十 item 11", "normalized": "二十 item 11", "source": "builtin"}
+{"raw": "然后 然后 二十 item 21", "normalized": "二十 item 21", "source": "builtin"}
+{"raw": "然后 然后 二十 item 31", "normalized": "二十 item 31", "source": "builtin"}
+{"raw": "然后 然后 二十 item 41", "normalized": "二十 item 41", "source": "builtin"}
+{"raw": "然后 然后 五十 item 14", "normalized": "五十 item 14", "source": "builtin"}
+{"raw": "然后 然后 五十 item 24", "normalized": "五十 item 24", "source": "builtin"}
+{"raw": "然后 然后 五十 item 34", "normalized": "五十 item 34", "source": "builtin"}
+{"raw": "然后 然后 五十 item 4", "normalized": "五十 item 4", "source": "builtin"}
+{"raw": "然后 然后 五十 item 44", "normalized": "五十 item 44", "source": "builtin"}
+{"raw": "然后 然后 八十 item 17", "normalized": "八十 item 17", "source": "builtin"}
+{"raw": "然后 然后 八十 item 27", "normalized": "八十 item 27", "source": "builtin"}
+{"raw": "然后 然后 八十 item 37", "normalized": "八十 item 37", "source": "builtin"}
+{"raw": "然后 然后 八十 item 47", "normalized": "八十 item 47", "source": "builtin"}
+{"raw": "然后 然后 八十 item 7", "normalized": "八十 item 7", "source": "builtin"}
+{"raw": "然后 然后 六十 item 15", "normalized": "六十 item 15", "source": "builtin"}
+{"raw": "然后 然后 六十 item 25", "normalized": "六十 item 25", "source": "builtin"}
+{"raw": "然后 然后 六十 item 35", "normalized": "六十 item 35", "source": "builtin"}
+{"raw": "然后 然后 六十 item 45", "normalized": "六十 item 45", "source": "builtin"}
+{"raw": "然后 然后 六十 item 5", "normalized": "六十 item 5", "source": "builtin"}
+{"raw": "然后 然后 十 item 10", "normalized": "十 item 10", "source": "builtin"}
+{"raw": "然后 然后 十 item 20", "normalized": "十 item 20", "source": "builtin"}
+{"raw": "然后 然后 十 item 30", "normalized": "十 item 30", "source": "builtin"}
+{"raw": "然后 然后 十 item 40", "normalized": "十 item 40", "source": "builtin"}
+{"raw": "然后 然后 四十 item 13", "normalized": "四十 item 13", "source": "builtin"}
+{"raw": "然后 然后 四十 item 23", "normalized": "四十 item 23", "source": "builtin"}
+{"raw": "然后 然后 四十 item 3", "normalized": "四十 item 3", "source": "builtin"}
+{"raw": "然后 然后 四十 item 33", "normalized": "四十 item 33", "source": "builtin"}
+{"raw": "然后 然后 四十 item 43", "normalized": "四十 item 43", "source": "builtin"}

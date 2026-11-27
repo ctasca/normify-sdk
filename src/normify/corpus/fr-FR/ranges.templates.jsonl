@@ -1,0 +1,77 @@
+{"raw_template":"{num_0} jusqu'à {num_1}","normalized_template":"{num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} à {num_1} kg","normalized_template":"{num_0}-{num_1} kg","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} à {num_1}°C","normalized_template":"{num_0}-{num_1}°C","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 15ish","normalized_template":"{num_0}-15","slots":["num_0"],"source":"induced"}
+{"raw_template":"rng {num_0}..{num_1}","normalized_template":"{num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} à 15ish","normalized_template":"{num_0}-15","slots":["num_0"],"source":"induced"}
+{"raw_template":"autour de {num_0} à {num_1}","normalized_template":"autour de {num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"vers {num_0} à {num_1}","normalized_template":"vers {num_0}-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 20ish","normalized_template":"{num_0}-20","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 20ish","normalized_template":"{num_0}-20","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 25ish","normalized_template":"{num_0}-25","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 25ish","normalized_template":"{num_0}-25","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 30ish","normalized_template":"{num_0}-30","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 30ish","normalized_template":"{num_0}-30","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 35ish","normalized_template":"{num_0}-35","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 35ish","normalized_template":"{num_0}-35","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 40ish","normalized_template":"{num_0}-40","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 40ish","normalized_template":"{num_0}-40","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 45ish","normalized_template":"{num_0}-45","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 45ish","normalized_template":"{num_0}-45","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 50ish","normalized_template":"{num_0}-50","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 50ish","normalized_template":"{num_0}-50","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 55ish","normalized_template":"{num_0}-55","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 55ish","normalized_template":"{num_0}-55","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 60ish","normalized_template":"{num_0}-60","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 60ish","normalized_template":"{num_0}-60","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 65ish","normalized_template":"{num_0}-65","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 65ish","normalized_template":"{num_0}-65","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 70ish","normalized_template":"{num_0}-70","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 70ish","normalized_template":"{num_0}-70","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 75ish","normalized_template":"{num_0}-75","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 75ish","normalized_template":"{num_0}-75","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 80ish","normalized_template":"{num_0}-80","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 80ish","normalized_template":"{num_0}-80","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 85ish","normalized_template":"{num_0}-85","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 85ish","normalized_template":"{num_0}-85","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 90ish","normalized_template":"{num_0}-90","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 90ish","normalized_template":"{num_0}-90","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 95ish","normalized_template":"{num_0}-95","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 95ish","normalized_template":"{num_0}-95","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 100ish","normalized_template":"{num_0}-100","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 100ish","normalized_template":"{num_0}-100","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 105ish","normalized_template":"{num_0}-105","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 105ish","normalized_template":"{num_0}-105","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 110ish","normalized_template":"{num_0}-110","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 110ish","normalized_template":"{num_0}-110","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 115ish","normalized_template":"{num_0}-115","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 115ish","normalized_template":"{num_0}-115","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 120ish","normalized_template":"{num_0}-120","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 120ish","normalized_template":"{num_0}-120","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 125ish","normalized_template":"{num_0}-125","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 125ish","normalized_template":"{num_0}-125","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 130ish","normalized_template":"{num_0}-130","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 130ish","normalized_template":"{num_0}-130","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 135ish","normalized_template":"{num_0}-135","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 135ish","normalized_template":"{num_0}-135","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 140ish","normalized_template":"{num_0}-140","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 140ish","normalized_template":"{num_0}-140","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 145ish","normalized_template":"{num_0}-145","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 145ish","normalized_template":"{num_0}-145","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 150ish","normalized_template":"{num_0}-150","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 150ish","normalized_template":"{num_0}-150","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 155ish","normalized_template":"{num_0}-155","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 155ish","normalized_template":"{num_0}-155","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 160ish","normalized_template":"{num_0}-160","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 160ish","normalized_template":"{num_0}-160","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 165ish","normalized_template":"{num_0}-165","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 165ish","normalized_template":"{num_0}-165","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 170ish","normalized_template":"{num_0}-170","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 170ish","normalized_template":"{num_0}-170","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 175ish","normalized_template":"{num_0}-175","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 175ish","normalized_template":"{num_0}-175","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 180ish","normalized_template":"{num_0}-180","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} à 180ish","normalized_template":"{num_0}-180","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} jusqu'à 185ish","normalized_template":"{num_0}-185","slots":["num_0"],"source":"induced"}
+{"raw_template":"vers {slot_0} à {slot_1}","normalized_template":"vers {slot_0}-{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"autour de {slot_0} à {slot_1}","normalized_template":"autour de {slot_0}-{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}

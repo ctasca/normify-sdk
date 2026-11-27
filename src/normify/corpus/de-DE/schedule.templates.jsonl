@@ -1,0 +1,33 @@
+{"raw_template":"alle {num_0} h","normalized_template":"q{num_0}h","slots":["num_0"],"source":"induced"}
+{"raw_template":"alle {num_0} Stunden","normalized_template":"q{num_0}h","slots":["num_0"],"source":"induced"}
+{"raw_template":"oral alle {num_0} h","normalized_template":"q{num_0}h","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} 1x/day oral","normalized_template":"{slot_0} QD PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 1x/day intravenous","normalized_template":"{slot_0} QD IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 1x/day subcut","normalized_template":"{slot_0} QD SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 1x/day sublingual","normalized_template":"{slot_0} QD SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 1x/day intramusc","normalized_template":"{slot_0} QD IM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 2x/day oral","normalized_template":"{slot_0} BID PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 2x/day intravenous","normalized_template":"{slot_0} BID IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 2x/day subcut","normalized_template":"{slot_0} BID SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 2x/day sublingual","normalized_template":"{slot_0} BID SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 2x/day intramusc","normalized_template":"{slot_0} BID IM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 3x/day oral","normalized_template":"{slot_0} TID PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 3x/day intravenous","normalized_template":"{slot_0} TID IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 3x/day subcut","normalized_template":"{slot_0} TID SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 3x/day sublingual","normalized_template":"{slot_0} TID SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 3x/day intramusc","normalized_template":"{slot_0} TID IM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 4x/day oral","normalized_template":"{slot_0} QID PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 4x/day intravenous","normalized_template":"{slot_0} QID IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 4x/day subcut","normalized_template":"{slot_0} QID SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 4x/day sublingual","normalized_template":"{slot_0} QID SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} 4x/day intramusc","normalized_template":"{slot_0} QID IM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} every night oral","normalized_template":"{slot_0} QHS PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} every night intravenous","normalized_template":"{slot_0} QHS IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} every night subcut","normalized_template":"{slot_0} QHS SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} every night sublingual","normalized_template":"{slot_0} QHS SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} every night intramusc","normalized_template":"{slot_0} QHS IM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} when needed oral","normalized_template":"{slot_0} PRN PO","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} when needed intravenous","normalized_template":"{slot_0} PRN IV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} when needed subcut","normalized_template":"{slot_0} PRN SC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} when needed sublingual","normalized_template":"{slot_0} PRN SL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} when needed intramusc","normalized_template":"{slot_0} PRN IM","slots":["slot_0"],"source":"induced"}

@@ -1,0 +1,16 @@
+{"raw_template":"{num_0} heures {num_1}","normalized_template":"{num_0}:{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} heures {num_1} utc","normalized_template":"{num_0}:{num_1} UTC","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} heures et demie","normalized_template":"{num_0}:30","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} décembre {num_1}","normalized_template":"{num_0}/12/{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"premier janvier {num_0}","normalized_template":"01/01/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"janury {num_0}, {num_1}","normalized_template":"{num_1}-01-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"febuary {num_0}, {num_1}","normalized_template":"{num_1}-02-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"marc {num_0}, {num_1}","normalized_template":"{num_1}-03-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"aprl {num_0}, {num_1}","normalized_template":"{num_1}-04-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"juni {num_0}, {num_1}","normalized_template":"{num_1}-06-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"juli {num_0}, {num_1}","normalized_template":"{num_1}-07-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"augst {num_0}, {num_1}","normalized_template":"{num_1}-08-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"septembr {num_0}, {num_1}","normalized_template":"{num_1}-09-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"octobr {num_0}, {num_1}","normalized_template":"{num_1}-10-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"novemvre {num_0}, {num_1}","normalized_template":"{num_1}-11-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"decemvre {num_0}, {num_1}","normalized_template":"{num_1}-12-{num_0}","slots":["num_0","num_1"],"source":"induced"}

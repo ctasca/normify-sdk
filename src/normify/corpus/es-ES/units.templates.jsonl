@@ -1,0 +1,51 @@
+{"raw_template":"{num_0} kilóm","normalized_template":"{num_0} km","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pa","normalized_template":"{num_0} Pa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilómetros por h","normalized_template":"{num_0} km/h","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} vatios","normalized_template":"{num_0} W","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} gigabytes","normalized_template":"{num_0} GB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} litros","normalized_template":"{num_0} L","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} terabytes","normalized_template":"{num_0} TB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} metros cuadrados","normalized_template":"{num_0} m²","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} voltios","normalized_template":"{num_0} V","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} centím","normalized_template":"{num_0} cm","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} grados celsius","normalized_template":"{num_0}°C","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} hercios","normalized_template":"{num_0} Hz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milig","normalized_template":"{num_0} mg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mililitros","normalized_template":"{num_0} mL","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} latidos por m","normalized_template":"{num_0} bpm","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilog","normalized_template":"{num_0} kg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo meters","normalized_template":"{num_0} km","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milli liters","normalized_template":"{num_0} mL","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo grams","normalized_template":"{num_0} kg","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} giga bytes","normalized_template":"{num_0} GB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega bytes","normalized_template":"{num_0} MB","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} deg C","normalized_template":"{num_0} °C","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} deg F","normalized_template":"{num_0} °F","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilóm","normalized_template":"{slot_0} km","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo meters","normalized_template":"{slot_0} km","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milli liters","normalized_template":"{slot_0} mL","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo grams","normalized_template":"{slot_0} kg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} giga bytes","normalized_template":"{slot_0} GB","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega bytes","normalized_template":"{slot_0} MB","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg C","normalized_template":"{slot_0} °C","slots":["slot_0"],"source":"induced"}
+{"raw_template":"2 deg {slot_0}","normalized_template":"2 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg {slot_1}","normalized_template":"{slot_0} °{slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"4 deg {slot_0}","normalized_template":"4 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"6 deg {slot_0}","normalized_template":"6 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"8 deg {slot_0}","normalized_template":"8 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"10 deg {slot_0}","normalized_template":"10 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"12 deg {slot_0}","normalized_template":"12 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"14 deg {slot_0}","normalized_template":"14 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"16 deg {slot_0}","normalized_template":"16 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"18 deg {slot_0}","normalized_template":"18 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"20 deg {slot_0}","normalized_template":"20 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"22 deg {slot_0}","normalized_template":"22 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"24 deg {slot_0}","normalized_template":"24 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"26 deg {slot_0}","normalized_template":"26 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"28 deg {slot_0}","normalized_template":"28 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"30 deg {slot_0}","normalized_template":"30 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"32 deg {slot_0}","normalized_template":"32 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"34 deg {slot_0}","normalized_template":"34 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"36 deg {slot_0}","normalized_template":"36 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"38 deg {slot_0}","normalized_template":"38 °{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} deg F","normalized_template":"{slot_0} °F","slots":["slot_0"],"source":"induced"}

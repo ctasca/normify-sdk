@@ -1,0 +1,300 @@
+{"raw": "10 amperes", "normalized": "10 A", "source": "builtin"}
+{"raw": "10 deg C", "normalized": "10 °C", "source": "builtin"}
+{"raw": "10 giga bytes", "normalized": "10 GB", "source": "builtin"}
+{"raw": "10 kilo grams", "normalized": "10 kg", "source": "builtin"}
+{"raw": "10 kilo meters", "normalized": "10 km", "source": "builtin"}
+{"raw": "10 mega bytes", "normalized": "10 MB", "source": "builtin"}
+{"raw": "10 milli liters", "normalized": "10 mL", "source": "builtin"}
+{"raw": "10 pa", "normalized": "10 Pa", "source": "builtin"}
+{"raw": "100 kilometers per h", "normalized": "100 km/h", "source": "builtin"}
+{"raw": "100 kilopa", "normalized": "100 kPa", "source": "builtin"}
+{"raw": "100 watts", "normalized": "100 W", "source": "builtin"}
+{"raw": "12 deg C", "normalized": "12 °C", "source": "builtin"}
+{"raw": "12 giga bytes", "normalized": "12 GB", "source": "builtin"}
+{"raw": "12 kilo grams", "normalized": "12 kg", "source": "builtin"}
+{"raw": "12 kilo meters", "normalized": "12 km", "source": "builtin"}
+{"raw": "12 mega bytes", "normalized": "12 MB", "source": "builtin"}
+{"raw": "12 milli liters", "normalized": "12 mL", "source": "builtin"}
+{"raw": "12 millim", "normalized": "12 mm", "source": "builtin"}
+{"raw": "14 deg C", "normalized": "14 °C", "source": "builtin"}
+{"raw": "14 giga bytes", "normalized": "14 GB", "source": "builtin"}
+{"raw": "14 kilo grams", "normalized": "14 kg", "source": "builtin"}
+{"raw": "14 kilo meters", "normalized": "14 km", "source": "builtin"}
+{"raw": "14 mega bytes", "normalized": "14 MB", "source": "builtin"}
+{"raw": "14 milli liters", "normalized": "14 mL", "source": "builtin"}
+{"raw": "150 met", "normalized": "150 t", "source": "builtin"}
+{"raw": "16 deg C", "normalized": "16 °C", "source": "builtin"}
+{"raw": "16 giga bytes", "normalized": "16 GB", "source": "builtin"}
+{"raw": "16 gigabytes", "normalized": "16 GB", "source": "builtin"}
+{"raw": "16 kilo grams", "normalized": "16 kg", "source": "builtin"}
+{"raw": "16 kilo meters", "normalized": "16 km", "source": "builtin"}
+{"raw": "16 mega bytes", "normalized": "16 MB", "source": "builtin"}
+{"raw": "16 milli liters", "normalized": "16 mL", "source": "builtin"}
+{"raw": "18 deg C", "normalized": "18 °C", "source": "builtin"}
+{"raw": "18 giga bytes", "normalized": "18 GB", "source": "builtin"}
+{"raw": "18 kilo grams", "normalized": "18 kg", "source": "builtin"}
+{"raw": "18 kilo meters", "normalized": "18 km", "source": "builtin"}
+{"raw": "18 mega bytes", "normalized": "18 MB", "source": "builtin"}
+{"raw": "18 milli liters", "normalized": "18 mL", "source": "builtin"}
+{"raw": "2 deg C", "normalized": "2 °C", "source": "builtin"}
+{"raw": "2 deg F", "normalized": "2 °F", "source": "builtin"}
+{"raw": "2 giga bytes", "normalized": "2 GB", "source": "builtin"}
+{"raw": "2 kilo grams", "normalized": "2 kg", "source": "builtin"}
+{"raw": "2 kilo meters", "normalized": "2 km", "source": "builtin"}
+{"raw": "2 liters", "normalized": "2 L", "source": "builtin"}
+{"raw": "2 mega bytes", "normalized": "2 MB", "source": "builtin"}
+{"raw": "2 milli liters", "normalized": "2 mL", "source": "builtin"}
+{"raw": "2 terabytes", "normalized": "2 TB", "source": "builtin"}
+{"raw": "2.4 gigahertz", "normalized": "2.4 GHz", "source": "builtin"}
+{"raw": "20 deg C", "normalized": "20 °C", "source": "builtin"}
+{"raw": "20 giga bytes", "normalized": "20 GB", "source": "builtin"}
+{"raw": "20 kilo grams", "normalized": "20 kg", "source": "builtin"}
+{"raw": "20 kilo meters", "normalized": "20 km", "source": "builtin"}
+{"raw": "20 mega bytes", "normalized": "20 MB", "source": "builtin"}
+{"raw": "20 milli liters", "normalized": "20 mL", "source": "builtin"}
+{"raw": "20 square meters", "normalized": "20 m²", "source": "builtin"}
+{"raw": "200 kilog", "normalized": "200 kg", "source": "builtin"}
+{"raw": "200 millig", "normalized": "200 mg", "source": "builtin"}
+{"raw": "200 square meters", "normalized": "200 m²", "source": "builtin"}
+{"raw": "2000 kilocal", "normalized": "2000 kcal", "source": "builtin"}
+{"raw": "22 deg C", "normalized": "22 °C", "source": "builtin"}
+{"raw": "22 giga bytes", "normalized": "22 GB", "source": "builtin"}
+{"raw": "22 kilo grams", "normalized": "22 kg", "source": "builtin"}
+{"raw": "22 kilo meters", "normalized": "22 km", "source": "builtin"}
+{"raw": "22 mega bytes", "normalized": "22 MB", "source": "builtin"}
+{"raw": "22 milli liters", "normalized": "22 mL", "source": "builtin"}
+{"raw": "220 volts", "normalized": "220 V", "source": "builtin"}
+{"raw": "24 deg C", "normalized": "24 °C", "source": "builtin"}
+{"raw": "24 giga bytes", "normalized": "24 GB", "source": "builtin"}
+{"raw": "24 kilo grams", "normalized": "24 kg", "source": "builtin"}
+{"raw": "24 kilo meters", "normalized": "24 km", "source": "builtin"}
+{"raw": "24 mega bytes", "normalized": "24 MB", "source": "builtin"}
+{"raw": "24 milli liters", "normalized": "24 mL", "source": "builtin"}
+{"raw": "25 centim", "normalized": "25 cm", "source": "builtin"}
+{"raw": "26 deg C", "normalized": "26 °C", "source": "builtin"}
+{"raw": "26 giga bytes", "normalized": "26 GB", "source": "builtin"}
+{"raw": "26 kilo grams", "normalized": "26 kg", "source": "builtin"}
+{"raw": "26 kilo meters", "normalized": "26 km", "source": "builtin"}
+{"raw": "26 mega bytes", "normalized": "26 MB", "source": "builtin"}
+{"raw": "26 milli liters", "normalized": "26 mL", "source": "builtin"}
+{"raw": "28 deg C", "normalized": "28 °C", "source": "builtin"}
+{"raw": "28 giga bytes", "normalized": "28 GB", "source": "builtin"}
+{"raw": "28 kilo grams", "normalized": "28 kg", "source": "builtin"}
+{"raw": "28 kilo meters", "normalized": "28 km", "source": "builtin"}
+{"raw": "28 mega bytes", "normalized": "28 MB", "source": "builtin"}
+{"raw": "28 milli liters", "normalized": "28 mL", "source": "builtin"}
+{"raw": "3.5 kilom", "normalized": "3.5 km", "source": "builtin"}
+{"raw": "30 deg C", "normalized": "30 °C", "source": "builtin"}
+{"raw": "30 giga bytes", "normalized": "30 GB", "source": "builtin"}
+{"raw": "30 kilo grams", "normalized": "30 kg", "source": "builtin"}
+{"raw": "30 kilo meters", "normalized": "30 km", "source": "builtin"}
+{"raw": "30 mega bytes", "normalized": "30 MB", "source": "builtin"}
+{"raw": "30 milli liters", "normalized": "30 mL", "source": "builtin"}
+{"raw": "32 deg C", "normalized": "32 °C", "source": "builtin"}
+{"raw": "32 giga bytes", "normalized": "32 GB", "source": "builtin"}
+{"raw": "32 kilo grams", "normalized": "32 kg", "source": "builtin"}
+{"raw": "32 kilo meters", "normalized": "32 km", "source": "builtin"}
+{"raw": "32 mega bytes", "normalized": "32 MB", "source": "builtin"}
+{"raw": "32 milli liters", "normalized": "32 mL", "source": "builtin"}
+{"raw": "32 pounds per square i", "normalized": "32 psi", "source": "builtin"}
+{"raw": "34 deg C", "normalized": "34 °C", "source": "builtin"}
+{"raw": "34 giga bytes", "normalized": "34 GB", "source": "builtin"}
+{"raw": "34 kilo grams", "normalized": "34 kg", "source": "builtin"}
+{"raw": "34 kilo meters", "normalized": "34 km", "source": "builtin"}
+{"raw": "34 mega bytes", "normalized": "34 MB", "source": "builtin"}
+{"raw": "34 milli liters", "normalized": "34 mL", "source": "builtin"}
+{"raw": "36 deg C", "normalized": "36 °C", "source": "builtin"}
+{"raw": "36 giga bytes", "normalized": "36 GB", "source": "builtin"}
+{"raw": "36 kilo grams", "normalized": "36 kg", "source": "builtin"}
+{"raw": "36 kilo meters", "normalized": "36 km", "source": "builtin"}
+{"raw": "36 mega bytes", "normalized": "36 MB", "source": "builtin"}
+{"raw": "36 milli liters", "normalized": "36 mL", "source": "builtin"}
+{"raw": "37 degrees celsius", "normalized": "37°C", "source": "builtin"}
+{"raw": "38 deg C", "normalized": "38 °C", "source": "builtin"}
+{"raw": "38 giga bytes", "normalized": "38 GB", "source": "builtin"}
+{"raw": "38 kilo grams", "normalized": "38 kg", "source": "builtin"}
+{"raw": "38 kilo meters", "normalized": "38 km", "source": "builtin"}
+{"raw": "38 mega bytes", "normalized": "38 MB", "source": "builtin"}
+{"raw": "38 milli liters", "normalized": "38 mL", "source": "builtin"}
+{"raw": "4 deg C", "normalized": "4 °C", "source": "builtin"}
+{"raw": "4 deg F", "normalized": "4 °F", "source": "builtin"}
+{"raw": "4 giga bytes", "normalized": "4 GB", "source": "builtin"}
+{"raw": "4 kilo grams", "normalized": "4 kg", "source": "builtin"}
+{"raw": "4 kilo meters", "normalized": "4 km", "source": "builtin"}
+{"raw": "4 mega bytes", "normalized": "4 MB", "source": "builtin"}
+{"raw": "4 milli liters", "normalized": "4 mL", "source": "builtin"}
+{"raw": "40 deg C", "normalized": "40 °C", "source": "builtin"}
+{"raw": "40 giga bytes", "normalized": "40 GB", "source": "builtin"}
+{"raw": "40 kilo grams", "normalized": "40 kg", "source": "builtin"}
+{"raw": "40 kilo meters", "normalized": "40 km", "source": "builtin"}
+{"raw": "40 mega bytes", "normalized": "40 MB", "source": "builtin"}
+{"raw": "40 milli liters", "normalized": "40 mL", "source": "builtin"}
+{"raw": "42 deg C", "normalized": "42 °C", "source": "builtin"}
+{"raw": "42 giga bytes", "normalized": "42 GB", "source": "builtin"}
+{"raw": "42 kilo grams", "normalized": "42 kg", "source": "builtin"}
+{"raw": "42 kilo meters", "normalized": "42 km", "source": "builtin"}
+{"raw": "42 mega bytes", "normalized": "42 MB", "source": "builtin"}
+{"raw": "42 milli liters", "normalized": "42 mL", "source": "builtin"}
+{"raw": "44 deg C", "normalized": "44 °C", "source": "builtin"}
+{"raw": "44 giga bytes", "normalized": "44 GB", "source": "builtin"}
+{"raw": "44 kilo grams", "normalized": "44 kg", "source": "builtin"}
+{"raw": "44 kilo meters", "normalized": "44 km", "source": "builtin"}
+{"raw": "44 mega bytes", "normalized": "44 MB", "source": "builtin"}
+{"raw": "44 milli liters", "normalized": "44 mL", "source": "builtin"}
+{"raw": "46 deg C", "normalized": "46 °C", "source": "builtin"}
+{"raw": "46 giga bytes", "normalized": "46 GB", "source": "builtin"}
+{"raw": "46 kilo grams", "normalized": "46 kg", "source": "builtin"}
+{"raw": "46 kilo meters", "normalized": "46 km", "source": "builtin"}
+{"raw": "46 mega bytes", "normalized": "46 MB", "source": "builtin"}
+{"raw": "46 milli liters", "normalized": "46 mL", "source": "builtin"}
+{"raw": "48 deg C", "normalized": "48 °C", "source": "builtin"}
+{"raw": "48 giga bytes", "normalized": "48 GB", "source": "builtin"}
+{"raw": "48 kilo grams", "normalized": "48 kg", "source": "builtin"}
+{"raw": "48 kilo meters", "normalized": "48 km", "source": "builtin"}
+{"raw": "48 mega bytes", "normalized": "48 MB", "source": "builtin"}
+{"raw": "48 milli liters", "normalized": "48 mL", "source": "builtin"}
+{"raw": "5 kilom", "normalized": "5 km", "source": "builtin"}
+{"raw": "50 deg C", "normalized": "50 °C", "source": "builtin"}
+{"raw": "50 giga bytes", "normalized": "50 GB", "source": "builtin"}
+{"raw": "50 hertz", "normalized": "50 Hz", "source": "builtin"}
+{"raw": "50 kilo grams", "normalized": "50 kg", "source": "builtin"}
+{"raw": "50 kilo meters", "normalized": "50 km", "source": "builtin"}
+{"raw": "50 mega bytes", "normalized": "50 MB", "source": "builtin"}
+{"raw": "50 milli liters", "normalized": "50 mL", "source": "builtin"}
+{"raw": "500 kilojoules", "normalized": "500 kJ", "source": "builtin"}
+{"raw": "500 kilowatt h", "normalized": "500 kWh", "source": "builtin"}
+{"raw": "500 millig", "normalized": "500 mg", "source": "builtin"}
+{"raw": "500 milliliters", "normalized": "500 mL", "source": "builtin"}
+{"raw": "512 megabytes", "normalized": "512 MB", "source": "builtin"}
+{"raw": "52 deg C", "normalized": "52 °C", "source": "builtin"}
+{"raw": "52 giga bytes", "normalized": "52 GB", "source": "builtin"}
+{"raw": "52 kilo grams", "normalized": "52 kg", "source": "builtin"}
+{"raw": "52 kilo meters", "normalized": "52 km", "source": "builtin"}
+{"raw": "52 mega bytes", "normalized": "52 MB", "source": "builtin"}
+{"raw": "52 milli liters", "normalized": "52 mL", "source": "builtin"}
+{"raw": "54 deg C", "normalized": "54 °C", "source": "builtin"}
+{"raw": "54 giga bytes", "normalized": "54 GB", "source": "builtin"}
+{"raw": "54 kilo grams", "normalized": "54 kg", "source": "builtin"}
+{"raw": "54 kilo meters", "normalized": "54 km", "source": "builtin"}
+{"raw": "54 mega bytes", "normalized": "54 MB", "source": "builtin"}
+{"raw": "54 milli liters", "normalized": "54 mL", "source": "builtin"}
+{"raw": "56 deg C", "normalized": "56 °C", "source": "builtin"}
+{"raw": "56 giga bytes", "normalized": "56 GB", "source": "builtin"}
+{"raw": "56 kilo grams", "normalized": "56 kg", "source": "builtin"}
+{"raw": "56 kilo meters", "normalized": "56 km", "source": "builtin"}
+{"raw": "56 mega bytes", "normalized": "56 MB", "source": "builtin"}
+{"raw": "56 milli liters", "normalized": "56 mL", "source": "builtin"}
+{"raw": "58 deg C", "normalized": "58 °C", "source": "builtin"}
+{"raw": "58 giga bytes", "normalized": "58 GB", "source": "builtin"}
+{"raw": "58 kilo grams", "normalized": "58 kg", "source": "builtin"}
+{"raw": "58 kilo meters", "normalized": "58 km", "source": "builtin"}
+{"raw": "58 mega bytes", "normalized": "58 MB", "source": "builtin"}
+{"raw": "58 milli liters", "normalized": "58 mL", "source": "builtin"}
+{"raw": "6 deg C", "normalized": "6 °C", "source": "builtin"}
+{"raw": "6 feet", "normalized": "6 ft", "source": "builtin"}
+{"raw": "6 giga bytes", "normalized": "6 GB", "source": "builtin"}
+{"raw": "6 kilo grams", "normalized": "6 kg", "source": "builtin"}
+{"raw": "6 kilo meters", "normalized": "6 km", "source": "builtin"}
+{"raw": "6 mega bytes", "normalized": "6 MB", "source": "builtin"}
+{"raw": "6 milli liters", "normalized": "6 mL", "source": "builtin"}
+{"raw": "60 deg C", "normalized": "60 °C", "source": "builtin"}
+{"raw": "60 giga bytes", "normalized": "60 GB", "source": "builtin"}
+{"raw": "60 kilo grams", "normalized": "60 kg", "source": "builtin"}
+{"raw": "60 kilo meters", "normalized": "60 km", "source": "builtin"}
+{"raw": "60 mega bytes", "normalized": "60 MB", "source": "builtin"}
+{"raw": "60 miles per h", "normalized": "60 mph", "source": "builtin"}
+{"raw": "60 milli liters", "normalized": "60 mL", "source": "builtin"}
+{"raw": "62 deg C", "normalized": "62 °C", "source": "builtin"}
+{"raw": "62 giga bytes", "normalized": "62 GB", "source": "builtin"}
+{"raw": "62 kilo grams", "normalized": "62 kg", "source": "builtin"}
+{"raw": "62 kilo meters", "normalized": "62 km", "source": "builtin"}
+{"raw": "62 mega bytes", "normalized": "62 MB", "source": "builtin"}
+{"raw": "62 milli liters", "normalized": "62 mL", "source": "builtin"}
+{"raw": "64 deg C", "normalized": "64 °C", "source": "builtin"}
+{"raw": "64 giga bytes", "normalized": "64 GB", "source": "builtin"}
+{"raw": "64 kilo grams", "normalized": "64 kg", "source": "builtin"}
+{"raw": "64 kilo meters", "normalized": "64 km", "source": "builtin"}
+{"raw": "64 mega bytes", "normalized": "64 MB", "source": "builtin"}
+{"raw": "64 milli liters", "normalized": "64 mL", "source": "builtin"}
+{"raw": "66 deg C", "normalized": "66 °C", "source": "builtin"}
+{"raw": "66 giga bytes", "normalized": "66 GB", "source": "builtin"}
+{"raw": "66 kilo grams", "normalized": "66 kg", "source": "builtin"}
+{"raw": "66 kilo meters", "normalized": "66 km", "source": "builtin"}
+{"raw": "66 mega bytes", "normalized": "66 MB", "source": "builtin"}
+{"raw": "66 milli liters", "normalized": "66 mL", "source": "builtin"}
+{"raw": "68 deg C", "normalized": "68 °C", "source": "builtin"}
+{"raw": "68 giga bytes", "normalized": "68 GB", "source": "builtin"}
+{"raw": "68 kilo grams", "normalized": "68 kg", "source": "builtin"}
+{"raw": "68 kilo meters", "normalized": "68 km", "source": "builtin"}
+{"raw": "68 mega bytes", "normalized": "68 MB", "source": "builtin"}
+{"raw": "68 milli liters", "normalized": "68 mL", "source": "builtin"}
+{"raw": "70 deg C", "normalized": "70 °C", "source": "builtin"}
+{"raw": "70 giga bytes", "normalized": "70 GB", "source": "builtin"}
+{"raw": "70 kilo grams", "normalized": "70 kg", "source": "builtin"}
+{"raw": "70 kilo meters", "normalized": "70 km", "source": "builtin"}
+{"raw": "70 mega bytes", "normalized": "70 MB", "source": "builtin"}
+{"raw": "70 milli liters", "normalized": "70 mL", "source": "builtin"}
+{"raw": "72 beats per m", "normalized": "72 bpm", "source": "builtin"}
+{"raw": "72 deg C", "normalized": "72 °C", "source": "builtin"}
+{"raw": "72 giga bytes", "normalized": "72 GB", "source": "builtin"}
+{"raw": "72 kilo grams", "normalized": "72 kg", "source": "builtin"}
+{"raw": "72 kilo meters", "normalized": "72 km", "source": "builtin"}
+{"raw": "72 mega bytes", "normalized": "72 MB", "source": "builtin"}
+{"raw": "72 milli liters", "normalized": "72 mL", "source": "builtin"}
+{"raw": "74 deg C", "normalized": "74 °C", "source": "builtin"}
+{"raw": "74 giga bytes", "normalized": "74 GB", "source": "builtin"}
+{"raw": "74 kilo grams", "normalized": "74 kg", "source": "builtin"}
+{"raw": "74 kilo meters", "normalized": "74 km", "source": "builtin"}
+{"raw": "74 mega bytes", "normalized": "74 MB", "source": "builtin"}
+{"raw": "74 milli liters", "normalized": "74 mL", "source": "builtin"}
+{"raw": "75 kilog", "normalized": "75 kg", "source": "builtin"}
+{"raw": "76 deg C", "normalized": "76 °C", "source": "builtin"}
+{"raw": "76 giga bytes", "normalized": "76 GB", "source": "builtin"}
+{"raw": "76 kilo grams", "normalized": "76 kg", "source": "builtin"}
+{"raw": "76 kilo meters", "normalized": "76 km", "source": "builtin"}
+{"raw": "76 mega bytes", "normalized": "76 MB", "source": "builtin"}
+{"raw": "76 milli liters", "normalized": "76 mL", "source": "builtin"}
+{"raw": "78 deg C", "normalized": "78 °C", "source": "builtin"}
+{"raw": "78 giga bytes", "normalized": "78 GB", "source": "builtin"}
+{"raw": "78 kilo grams", "normalized": "78 kg", "source": "builtin"}
+{"raw": "78 kilo meters", "normalized": "78 km", "source": "builtin"}
+{"raw": "78 mega bytes", "normalized": "78 MB", "source": "builtin"}
+{"raw": "78 milli liters", "normalized": "78 mL", "source": "builtin"}
+{"raw": "8 deg C", "normalized": "8 °C", "source": "builtin"}
+{"raw": "8 giga bytes", "normalized": "8 GB", "source": "builtin"}
+{"raw": "8 kilo grams", "normalized": "8 kg", "source": "builtin"}
+{"raw": "8 kilo meters", "normalized": "8 km", "source": "builtin"}
+{"raw": "8 mega bytes", "normalized": "8 MB", "source": "builtin"}
+{"raw": "8 milli liters", "normalized": "8 mL", "source": "builtin"}
+{"raw": "8 ounces", "normalized": "8 oz", "source": "builtin"}
+{"raw": "80 deg C", "normalized": "80 °C", "source": "builtin"}
+{"raw": "80 giga bytes", "normalized": "80 GB", "source": "builtin"}
+{"raw": "80 kilo grams", "normalized": "80 kg", "source": "builtin"}
+{"raw": "80 kilo meters", "normalized": "80 km", "source": "builtin"}
+{"raw": "80 mega bytes", "normalized": "80 MB", "source": "builtin"}
+{"raw": "80 milli liters", "normalized": "80 mL", "source": "builtin"}
+{"raw": "82 deg C", "normalized": "82 °C", "source": "builtin"}
+{"raw": "82 giga bytes", "normalized": "82 GB", "source": "builtin"}
+{"raw": "82 kilo grams", "normalized": "82 kg", "source": "builtin"}
+{"raw": "82 kilo meters", "normalized": "82 km", "source": "builtin"}
+{"raw": "82 mega bytes", "normalized": "82 MB", "source": "builtin"}
+{"raw": "82 milli liters", "normalized": "82 mL", "source": "builtin"}
+{"raw": "84 deg C", "normalized": "84 °C", "source": "builtin"}
+{"raw": "84 giga bytes", "normalized": "84 GB", "source": "builtin"}
+{"raw": "84 kilo grams", "normalized": "84 kg", "source": "builtin"}
+{"raw": "84 kilo meters", "normalized": "84 km", "source": "builtin"}
+{"raw": "84 mega bytes", "normalized": "84 MB", "source": "builtin"}
+{"raw": "84 milli liters", "normalized": "84 mL", "source": "builtin"}
+{"raw": "86 deg C", "normalized": "86 °C", "source": "builtin"}
+{"raw": "86 giga bytes", "normalized": "86 GB", "source": "builtin"}
+{"raw": "86 kilo grams", "normalized": "86 kg", "source": "builtin"}
+{"raw": "86 kilo meters", "normalized": "86 km", "source": "builtin"}
+{"raw": "86 mega bytes", "normalized": "86 MB", "source": "builtin"}
+{"raw": "86 milli liters", "normalized": "86 mL", "source": "builtin"}
+{"raw": "88 deg C", "normalized": "88 °C", "source": "builtin"}
+{"raw": "88 giga bytes", "normalized": "88 GB", "source": "builtin"}
+{"raw": "88 kilo grams", "normalized": "88 kg", "source": "builtin"}
+{"raw": "88 kilo meters", "normalized": "88 km", "source": "builtin"}
+{"raw": "88 mega bytes", "normalized": "88 MB", "source": "builtin"}
+{"raw": "88 milli liters", "normalized": "88 mL", "source": "builtin"}
+{"raw": "98 degrees fahrenheit", "normalized": "98°F", "source": "builtin"}

@@ -1,0 +1,11 @@
+{"raw_template":"{num_0} euri","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} piotte","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sacchi","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} euri circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} piotte circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} sacchi circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} verdi","normalized_template":"€{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} verdi circa","normalized_template":"€{num_0} circa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} euri","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} piotte","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} sacchi","normalized_template":"€{slot_0}","slots":["slot_0"],"source":"induced"}

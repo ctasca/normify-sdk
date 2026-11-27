@@ -1,0 +1,8 @@
+{"raw_template":"the {num_0} th item","normalized_template":"the {num_0}st item","slots":["num_0"],"source":"induced"}
+{"raw_template":"the {num_0} th item","normalized_template":"the {num_0}nd item","slots":["num_0"],"source":"induced"}
+{"raw_template":"the {num_0} th item","normalized_template":"the {num_0}rd item","slots":["num_0"],"source":"induced"}
+{"raw_template":"the {num_0} th item","normalized_template":"the {num_0}th item","slots":["num_0"],"source":"induced"}
+{"raw_template":"the {slot_0} th item","normalized_template":"the {slot_0}st item","slots":["slot_0"],"source":"induced"}
+{"raw_template":"the {slot_0} th item","normalized_template":"the {slot_0}nd item","slots":["slot_0"],"source":"induced"}
+{"raw_template":"the {slot_0} th item","normalized_template":"the {slot_0}rd item","slots":["slot_0"],"source":"induced"}
+{"raw_template":"the {slot_0} th item","normalized_template":"the {slot_0}th item","slots":["slot_0"],"source":"induced"}

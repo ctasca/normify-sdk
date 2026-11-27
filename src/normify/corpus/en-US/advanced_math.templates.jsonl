@@ -1,0 +1,97 @@
+{"raw_template":"integral from {num_0} to {num_1}","normalized_template":"∫_{num_0}^{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"integral from {num_0} to infinity","normalized_template":"∫_{num_0}^∞","slots":["num_0"],"source":"induced"}
+{"raw_template":"integral from {num_0} to pi","normalized_template":"∫_{num_0}^π","slots":["num_0"],"source":"induced"}
+{"raw_template":"sum from {num_0} to n","normalized_template":"∑_{num_0}^n","slots":["num_0"],"source":"induced"}
+{"raw_template":"summation from k={num_0} to {num_1}","normalized_template":"∑_k={num_0}^{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} to the negative {num_1}","normalized_template":"{num_0}^-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"sqr root({num_0})","normalized_template":"√({num_0})","slots":["num_0"],"source":"induced"}
+{"raw_template":"nat log({num_0})","normalized_template":"ln({num_0})","slots":["num_0"],"source":"induced"}
+{"raw_template":"sine fn({num_0})","normalized_template":"sin({num_0})","slots":["num_0"],"source":"induced"}
+{"raw_template":"cos fn({num_0})","normalized_template":"cos({num_0})","slots":["num_0"],"source":"induced"}
+{"raw_template":"tan fn({num_0})","normalized_template":"tan({num_0})","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-2","normalized_template":"{slot_0}e-2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-3","normalized_template":"{slot_0}e-3","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-4","normalized_template":"{slot_0}e-4","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-5","normalized_template":"{slot_0}e-5","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-6","normalized_template":"{slot_0}e-6","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-7","normalized_template":"{slot_0}e-7","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-8","normalized_template":"{slot_0}e-8","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-9","normalized_template":"{slot_0}e-9","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} x 10^-1","normalized_template":"{slot_0}e-1","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(1)","normalized_template":"{slot_0}(1)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(2)","normalized_template":"{slot_0}(2)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(3)","normalized_template":"{slot_0}(3)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(4)","normalized_template":"{slot_0}(4)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(5)","normalized_template":"{slot_0}(5)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(6)","normalized_template":"{slot_0}(6)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(7)","normalized_template":"{slot_0}(7)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(8)","normalized_template":"{slot_0}(8)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(9)","normalized_template":"{slot_0}(9)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(10)","normalized_template":"{slot_0}(10)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(11)","normalized_template":"{slot_0}(11)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(12)","normalized_template":"{slot_0}(12)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(13)","normalized_template":"{slot_0}(13)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(14)","normalized_template":"{slot_0}(14)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(15)","normalized_template":"{slot_0}(15)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(16)","normalized_template":"{slot_0}(16)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(17)","normalized_template":"{slot_0}(17)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(18)","normalized_template":"{slot_0}(18)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(19)","normalized_template":"{slot_0}(19)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(20)","normalized_template":"{slot_0}(20)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(21)","normalized_template":"{slot_0}(21)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(22)","normalized_template":"{slot_0}(22)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(23)","normalized_template":"{slot_0}(23)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(24)","normalized_template":"{slot_0}(24)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(25)","normalized_template":"{slot_0}(25)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(26)","normalized_template":"{slot_0}(26)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(27)","normalized_template":"{slot_0}(27)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(28)","normalized_template":"{slot_0}(28)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(29)","normalized_template":"{slot_0}(29)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(30)","normalized_template":"{slot_0}(30)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(31)","normalized_template":"{slot_0}(31)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(32)","normalized_template":"{slot_0}(32)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(33)","normalized_template":"{slot_0}(33)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(34)","normalized_template":"{slot_0}(34)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(35)","normalized_template":"{slot_0}(35)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(36)","normalized_template":"{slot_0}(36)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(37)","normalized_template":"{slot_0}(37)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(38)","normalized_template":"{slot_0}(38)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(39)","normalized_template":"{slot_0}(39)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(40)","normalized_template":"{slot_0}(40)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(41)","normalized_template":"{slot_0}(41)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(42)","normalized_template":"{slot_0}(42)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(43)","normalized_template":"{slot_0}(43)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(44)","normalized_template":"{slot_0}(44)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(45)","normalized_template":"{slot_0}(45)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(46)","normalized_template":"{slot_0}(46)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(47)","normalized_template":"{slot_0}(47)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(48)","normalized_template":"{slot_0}(48)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(49)","normalized_template":"{slot_0}(49)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(50)","normalized_template":"{slot_0}(50)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(51)","normalized_template":"{slot_0}(51)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(52)","normalized_template":"{slot_0}(52)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(53)","normalized_template":"{slot_0}(53)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(54)","normalized_template":"{slot_0}(54)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(55)","normalized_template":"{slot_0}(55)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(56)","normalized_template":"{slot_0}(56)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(57)","normalized_template":"{slot_0}(57)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(58)","normalized_template":"{slot_0}(58)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(59)","normalized_template":"{slot_0}(59)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(60)","normalized_template":"{slot_0}(60)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(61)","normalized_template":"{slot_0}(61)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(62)","normalized_template":"{slot_0}(62)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(63)","normalized_template":"{slot_0}(63)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(64)","normalized_template":"{slot_0}(64)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(65)","normalized_template":"{slot_0}(65)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(66)","normalized_template":"{slot_0}(66)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(67)","normalized_template":"{slot_0}(67)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(68)","normalized_template":"{slot_0}(68)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(69)","normalized_template":"{slot_0}(69)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(70)","normalized_template":"{slot_0}(70)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(71)","normalized_template":"{slot_0}(71)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(72)","normalized_template":"{slot_0}(72)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(73)","normalized_template":"{slot_0}(73)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(74)","normalized_template":"{slot_0}(74)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(75)","normalized_template":"{slot_0}(75)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(76)","normalized_template":"{slot_0}(76)","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fn(77)","normalized_template":"{slot_0}(77)","slots":["slot_0"],"source":"induced"}

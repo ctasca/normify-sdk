@@ -1,0 +1,56 @@
+{"raw_template":"say tu vois huitante huitante now {num_0}","normalized_template":"say huitante now {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say tu vois nonante nonante now {num_0}","normalized_template":"say nonante now {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say tu vois septante septante now {num_0}","normalized_template":"say septante now {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois {num_0} item 10","normalized_template":"dix item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois huitante item {num_0}","normalized_template":"huitante item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois nonante item {num_0}","normalized_template":"nonante item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois septante item {num_0}","normalized_template":"septante item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say disons cent cent now {slot_0}","normalized_template":"say cent now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons cinquante cinquante now {slot_0}","normalized_template":"say cinquante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons dix dix now {slot_0}","normalized_template":"say dix now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons quarante quarante now {slot_0}","normalized_template":"say quarante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons soixante soixante now {slot_0}","normalized_template":"say soixante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons trente trente now {slot_0}","normalized_template":"say trente now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say disons vingt vingt now {slot_0}","normalized_template":"say vingt now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh cent cent now {slot_0}","normalized_template":"say cent now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh cinquante cinquante now {slot_0}","normalized_template":"say cinquante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh dix dix now {slot_0}","normalized_template":"say dix now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh quarante quarante now {slot_0}","normalized_template":"say quarante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh soixante soixante now {slot_0}","normalized_template":"say soixante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh trente trente now {slot_0}","normalized_template":"say trente now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say euh vingt vingt now {slot_0}","normalized_template":"say vingt now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre cent cent now {slot_0}","normalized_template":"say cent now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre cinquante cinquante now {slot_0}","normalized_template":"say cinquante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre dix dix now {slot_0}","normalized_template":"say dix now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre quarante quarante now {slot_0}","normalized_template":"say quarante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre soixante soixante now {slot_0}","normalized_template":"say soixante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre trente trente now {slot_0}","normalized_template":"say trente now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say genre vingt vingt now {slot_0}","normalized_template":"say vingt now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait cent cent now {slot_0}","normalized_template":"say cent now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait cinquante cinquante now {slot_0}","normalized_template":"say cinquante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait dix dix now {slot_0}","normalized_template":"say dix now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait quarante quarante now {slot_0}","normalized_template":"say quarante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait soixante soixante now {slot_0}","normalized_template":"say soixante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait trente trente now {slot_0}","normalized_template":"say trente now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say en fait vingt vingt now {slot_0}","normalized_template":"say vingt now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois cent cent now {slot_0}","normalized_template":"say cent now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois cinquante cinquante now {slot_0}","normalized_template":"say cinquante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois dix dix now {slot_0}","normalized_template":"say dix now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois huitante huitante now {slot_0}","normalized_template":"say huitante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois nonante nonante now {slot_0}","normalized_template":"say nonante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois quarante quarante now {slot_0}","normalized_template":"say quarante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois septante septante now {slot_0}","normalized_template":"say septante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois soixante soixante now {slot_0}","normalized_template":"say soixante now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois trente trente now {slot_0}","normalized_template":"say trente now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say tu vois vingt vingt now {slot_0}","normalized_template":"say vingt now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois cent item {slot_0}","normalized_template":"cent item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois {slot_0} item {slot_1}","normalized_template":"{slot_0} item {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"tu vois tu vois cinquante item {slot_0}","normalized_template":"cinquante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois dix item {slot_0}","normalized_template":"dix item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois huitante item {slot_0}","normalized_template":"huitante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois nonante item {slot_0}","normalized_template":"nonante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois quarante item {slot_0}","normalized_template":"quarante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois septante item {slot_0}","normalized_template":"septante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois soixante item {slot_0}","normalized_template":"soixante item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois trente item {slot_0}","normalized_template":"trente item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"tu vois tu vois vingt item {slot_0}","normalized_template":"vingt item {slot_0}","slots":["slot_0"],"source":"induced"}

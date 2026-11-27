@@ -1,0 +1,5 @@
+{"raw_template":"{slot_0} commax","normalized_template":"{slot_0},","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} exclam","normalized_template":"{slot_0}!","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} fullstop","normalized_template":"{slot_0}.","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} questionmark","normalized_template":"{slot_0}?","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} semicol","normalized_template":"{slot_0};","slots":["slot_0"],"source":"induced"}

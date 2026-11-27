@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "name": "jira_triage",
+      "label": "Jira Triage",
+      "anchors": ["jira", "ticket"],
+      "negation_cues": ["not a ticket", "no ticket"],
+      "steps": [
+        {
+          "role": "ticket",
+          "normalizers": ["jira"],
+          "span_kinds": ["jira_ticket"],
+          "max_gap_words": 5
+        },
+        {
+          "role": "priority",
+          "normalizers": ["jira"],
+          "span_kinds": ["jira_metric"],
+          "format_filter": "^P\\d$",
+          "max_gap_words": 6,
+          "optional": true
+        },
+        {
+          "role": "points",
+          "normalizers": ["jira"],
+          "span_kinds": ["jira_metric"],
+          "format_filter": "SP$",
+          "max_gap_words": 6,
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

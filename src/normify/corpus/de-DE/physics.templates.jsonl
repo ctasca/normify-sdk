@@ -1,0 +1,70 @@
+{"raw_template":"{num_0} MegaElektronenvolt","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilogramm Meter pro Sekunde","normalized_template":"{num_0} kg·m/s","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Megahertz","normalized_template":"{num_0} MHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Nanotesla","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilohertz","normalized_template":"{num_0} kHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Milliwatt","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Watt pro Meter Kelvin","normalized_template":"{num_0} W/(m·K)","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Millitesla","normalized_template":"{num_0} mT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Megawatt","normalized_template":"{num_0} MW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilovolt","normalized_template":"{num_0} kV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilowattstunden","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Femtos","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Millivolt","normalized_template":"{num_0} mV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Megaohm","normalized_template":"{num_0} MΩ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Picos","normalized_template":"{num_0} ps","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kiloohm","normalized_template":"{num_0} kΩ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilojoule","normalized_template":"{num_0} kJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Gigahertz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Millijoule","normalized_template":"{num_0} mJ","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} KiloElektronenvolt","normalized_template":"{num_0} keV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Kilopa","normalized_template":"{num_0} kPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Mega","normalized_template":"{num_0} MPa","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Ohm","normalized_template":"{num_0} Ω","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Hertz","normalized_template":"{num_0} Hz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Mikrocoulomb","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Nanocoulomb","normalized_template":"{num_0} nC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Joule pro Kilogramm Kelvin","normalized_template":"{num_0} J/(kg·K)","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Newton pro Quadratmeter","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Meter pro Quadratsekunde","normalized_template":"{num_0} m/s^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} m/sec^{num_1}","normalized_template":"{num_0} m/s^{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} N/sq m","normalized_template":"{num_0} N/m^2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} mega eV","normalized_template":"{num_0} MeV","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} micro C","normalized_template":"{num_0} µC","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} nano T","normalized_template":"{num_0} nT","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} femto sec","normalized_template":"{num_0} fs","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} giga Hz","normalized_template":"{num_0} GHz","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milli W","normalized_template":"{num_0} mW","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} kilo Wh","normalized_template":"{num_0} kWh","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} MegaElektronenvolt","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Megahertz","normalized_template":"{slot_0} MHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Nanotesla","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Kilohertz","normalized_template":"{slot_0} kHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Milliwatt","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Millitesla","normalized_template":"{slot_0} mT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Megawatt","normalized_template":"{slot_0} MW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Kilovolt","normalized_template":"{slot_0} kV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Femtos","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Millivolt","normalized_template":"{slot_0} mV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Megaohm","normalized_template":"{slot_0} MΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Picos","normalized_template":"{slot_0} ps","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Kiloohm","normalized_template":"{slot_0} kΩ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Kilojoule","normalized_template":"{slot_0} kJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Gigahertz","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Millijoule","normalized_template":"{slot_0} mJ","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} KiloElektronenvolt","normalized_template":"{slot_0} keV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Kilopa","normalized_template":"{slot_0} kPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Mega","normalized_template":"{slot_0} MPa","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Ohm","normalized_template":"{slot_0} Ω","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Hertz","normalized_template":"{slot_0} Hz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Mikrocoulomb","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Nanocoulomb","normalized_template":"{slot_0} nC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} m/sec^2","normalized_template":"{slot_0} m/s^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} N/sq m","normalized_template":"{slot_0} N/m^2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} mega eV","normalized_template":"{slot_0} MeV","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} micro C","normalized_template":"{slot_0} µC","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} nano T","normalized_template":"{slot_0} nT","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} femto sec","normalized_template":"{slot_0} fs","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} giga Hz","normalized_template":"{slot_0} GHz","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milli W","normalized_template":"{slot_0} mW","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} kilo Wh","normalized_template":"{slot_0} kWh","slots":["slot_0"],"source":"induced"}

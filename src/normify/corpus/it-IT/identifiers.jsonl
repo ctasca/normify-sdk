@@ -1,0 +1,300 @@
+{"raw": "a b c trattino uno due tre", "normalized": "ABC-123", "source": "builtin"}
+{"raw": "a p i", "normalized": "API", "source": "builtin"}
+{"raw": "alpha bravo trattino uno tre", "normalized": "AB-13", "source": "builtin"}
+{"raw": "alpha bravo uno", "normalized": "AB1", "source": "builtin"}
+{"raw": "alpha charlie quattro", "normalized": "AC4", "source": "builtin"}
+{"raw": "alpha charlie trattino quattro sei", "normalized": "AC-46", "source": "builtin"}
+{"raw": "b c d trattino due tre quattro", "normalized": "BCD-234", "source": "builtin"}
+{"raw": "bravo delta cinque", "normalized": "BD5", "source": "builtin"}
+{"raw": "bravo delta trattino cinque sette", "normalized": "BD-57", "source": "builtin"}
+{"raw": "c d e trattino tre quattro cinque", "normalized": "CDE-345", "source": "builtin"}
+{"raw": "c e r n", "normalized": "CERN", "source": "builtin"}
+{"raw": "c l i", "normalized": "CLI", "source": "builtin"}
+{"raw": "c p u", "normalized": "CPU", "source": "builtin"}
+{"raw": "c s s", "normalized": "CSS", "source": "builtin"}
+{"raw": "charlie delta due", "normalized": "CD2", "source": "builtin"}
+{"raw": "charlie delta trattino due quattro", "normalized": "CD-24", "source": "builtin"}
+{"raw": "d e f trattino quattro cinque sei", "normalized": "DEF-456", "source": "builtin"}
+{"raw": "e f g trattino cinque sei sette", "normalized": "EFG-567", "source": "builtin"}
+{"raw": "echo foxtrot trattino tre cinque", "normalized": "EF-35", "source": "builtin"}
+{"raw": "echo foxtrot tre", "normalized": "EF3", "source": "builtin"}
+{"raw": "f g h trattino sei sette otto", "normalized": "FGH-678", "source": "builtin"}
+{"raw": "g d p", "normalized": "GDP", "source": "builtin"}
+{"raw": "g h i trattino sette otto nove", "normalized": "GHI-789", "source": "builtin"}
+{"raw": "g r p c rev 1", "normalized": "GRPC-1", "source": "builtin"}
+{"raw": "g r p c rev 10", "normalized": "GRPC-10", "source": "builtin"}
+{"raw": "g r p c rev 11", "normalized": "GRPC-11", "source": "builtin"}
+{"raw": "g r p c rev 12", "normalized": "GRPC-12", "source": "builtin"}
+{"raw": "g r p c rev 13", "normalized": "GRPC-13", "source": "builtin"}
+{"raw": "g r p c rev 14", "normalized": "GRPC-14", "source": "builtin"}
+{"raw": "g r p c rev 15", "normalized": "GRPC-15", "source": "builtin"}
+{"raw": "g r p c rev 16", "normalized": "GRPC-16", "source": "builtin"}
+{"raw": "g r p c rev 17", "normalized": "GRPC-17", "source": "builtin"}
+{"raw": "g r p c rev 18", "normalized": "GRPC-18", "source": "builtin"}
+{"raw": "g r p c rev 19", "normalized": "GRPC-19", "source": "builtin"}
+{"raw": "g r p c rev 2", "normalized": "GRPC-2", "source": "builtin"}
+{"raw": "g r p c rev 20", "normalized": "GRPC-20", "source": "builtin"}
+{"raw": "g r p c rev 21", "normalized": "GRPC-21", "source": "builtin"}
+{"raw": "g r p c rev 22", "normalized": "GRPC-22", "source": "builtin"}
+{"raw": "g r p c rev 23", "normalized": "GRPC-23", "source": "builtin"}
+{"raw": "g r p c rev 24", "normalized": "GRPC-24", "source": "builtin"}
+{"raw": "g r p c rev 25", "normalized": "GRPC-25", "source": "builtin"}
+{"raw": "g r p c rev 26", "normalized": "GRPC-26", "source": "builtin"}
+{"raw": "g r p c rev 27", "normalized": "GRPC-27", "source": "builtin"}
+{"raw": "g r p c rev 28", "normalized": "GRPC-28", "source": "builtin"}
+{"raw": "g r p c rev 29", "normalized": "GRPC-29", "source": "builtin"}
+{"raw": "g r p c rev 3", "normalized": "GRPC-3", "source": "builtin"}
+{"raw": "g r p c rev 30", "normalized": "GRPC-30", "source": "builtin"}
+{"raw": "g r p c rev 31", "normalized": "GRPC-31", "source": "builtin"}
+{"raw": "g r p c rev 32", "normalized": "GRPC-32", "source": "builtin"}
+{"raw": "g r p c rev 33", "normalized": "GRPC-33", "source": "builtin"}
+{"raw": "g r p c rev 34", "normalized": "GRPC-34", "source": "builtin"}
+{"raw": "g r p c rev 35", "normalized": "GRPC-35", "source": "builtin"}
+{"raw": "g r p c rev 36", "normalized": "GRPC-36", "source": "builtin"}
+{"raw": "g r p c rev 37", "normalized": "GRPC-37", "source": "builtin"}
+{"raw": "g r p c rev 38", "normalized": "GRPC-38", "source": "builtin"}
+{"raw": "g r p c rev 39", "normalized": "GRPC-39", "source": "builtin"}
+{"raw": "g r p c rev 4", "normalized": "GRPC-4", "source": "builtin"}
+{"raw": "g r p c rev 5", "normalized": "GRPC-5", "source": "builtin"}
+{"raw": "g r p c rev 6", "normalized": "GRPC-6", "source": "builtin"}
+{"raw": "g r p c rev 7", "normalized": "GRPC-7", "source": "builtin"}
+{"raw": "g r p c rev 8", "normalized": "GRPC-8", "source": "builtin"}
+{"raw": "g r p c rev 9", "normalized": "GRPC-9", "source": "builtin"}
+{"raw": "golf hotel quattro", "normalized": "GH4", "source": "builtin"}
+{"raw": "golf hotel trattino quattro sei", "normalized": "GH-46", "source": "builtin"}
+{"raw": "h i j trattino otto nove zero", "normalized": "HIJ-890", "source": "builtin"}
+{"raw": "h t m l", "normalized": "HTML", "source": "builtin"}
+{"raw": "h t t p", "normalized": "HTTP", "source": "builtin"}
+{"raw": "h t t p s", "normalized": "HTTPS", "source": "builtin"}
+{"raw": "i j k trattino nove zero uno", "normalized": "IJK-901", "source": "builtin"}
+{"raw": "india juliet cinque", "normalized": "IJ5", "source": "builtin"}
+{"raw": "india juliet trattino cinque sette", "normalized": "IJ-57", "source": "builtin"}
+{"raw": "j k l trattino zero uno due", "normalized": "JKL-012", "source": "builtin"}
+{"raw": "j s o n", "normalized": "JSON", "source": "builtin"}
+{"raw": "j w t rev 1", "normalized": "JWT-1", "source": "builtin"}
+{"raw": "j w t rev 10", "normalized": "JWT-10", "source": "builtin"}
+{"raw": "j w t rev 11", "normalized": "JWT-11", "source": "builtin"}
+{"raw": "j w t rev 12", "normalized": "JWT-12", "source": "builtin"}
+{"raw": "j w t rev 13", "normalized": "JWT-13", "source": "builtin"}
+{"raw": "j w t rev 14", "normalized": "JWT-14", "source": "builtin"}
+{"raw": "j w t rev 15", "normalized": "JWT-15", "source": "builtin"}
+{"raw": "j w t rev 16", "normalized": "JWT-16", "source": "builtin"}
+{"raw": "j w t rev 17", "normalized": "JWT-17", "source": "builtin"}
+{"raw": "j w t rev 18", "normalized": "JWT-18", "source": "builtin"}
+{"raw": "j w t rev 19", "normalized": "JWT-19", "source": "builtin"}
+{"raw": "j w t rev 2", "normalized": "JWT-2", "source": "builtin"}
+{"raw": "j w t rev 20", "normalized": "JWT-20", "source": "builtin"}
+{"raw": "j w t rev 21", "normalized": "JWT-21", "source": "builtin"}
+{"raw": "j w t rev 22", "normalized": "JWT-22", "source": "builtin"}
+{"raw": "j w t rev 23", "normalized": "JWT-23", "source": "builtin"}
+{"raw": "j w t rev 24", "normalized": "JWT-24", "source": "builtin"}
+{"raw": "j w t rev 25", "normalized": "JWT-25", "source": "builtin"}
+{"raw": "j w t rev 26", "normalized": "JWT-26", "source": "builtin"}
+{"raw": "j w t rev 27", "normalized": "JWT-27", "source": "builtin"}
+{"raw": "j w t rev 28", "normalized": "JWT-28", "source": "builtin"}
+{"raw": "j w t rev 29", "normalized": "JWT-29", "source": "builtin"}
+{"raw": "j w t rev 3", "normalized": "JWT-3", "source": "builtin"}
+{"raw": "j w t rev 30", "normalized": "JWT-30", "source": "builtin"}
+{"raw": "j w t rev 31", "normalized": "JWT-31", "source": "builtin"}
+{"raw": "j w t rev 32", "normalized": "JWT-32", "source": "builtin"}
+{"raw": "j w t rev 33", "normalized": "JWT-33", "source": "builtin"}
+{"raw": "j w t rev 34", "normalized": "JWT-34", "source": "builtin"}
+{"raw": "j w t rev 35", "normalized": "JWT-35", "source": "builtin"}
+{"raw": "j w t rev 36", "normalized": "JWT-36", "source": "builtin"}
+{"raw": "j w t rev 37", "normalized": "JWT-37", "source": "builtin"}
+{"raw": "j w t rev 38", "normalized": "JWT-38", "source": "builtin"}
+{"raw": "j w t rev 39", "normalized": "JWT-39", "source": "builtin"}
+{"raw": "j w t rev 4", "normalized": "JWT-4", "source": "builtin"}
+{"raw": "j w t rev 5", "normalized": "JWT-5", "source": "builtin"}
+{"raw": "j w t rev 6", "normalized": "JWT-6", "source": "builtin"}
+{"raw": "j w t rev 7", "normalized": "JWT-7", "source": "builtin"}
+{"raw": "j w t rev 8", "normalized": "JWT-8", "source": "builtin"}
+{"raw": "j w t rev 9", "normalized": "JWT-9", "source": "builtin"}
+{"raw": "k 8 s rev 1", "normalized": "K8S-1", "source": "builtin"}
+{"raw": "k 8 s rev 10", "normalized": "K8S-10", "source": "builtin"}
+{"raw": "k 8 s rev 11", "normalized": "K8S-11", "source": "builtin"}
+{"raw": "k 8 s rev 12", "normalized": "K8S-12", "source": "builtin"}
+{"raw": "k 8 s rev 13", "normalized": "K8S-13", "source": "builtin"}
+{"raw": "k 8 s rev 14", "normalized": "K8S-14", "source": "builtin"}
+{"raw": "k 8 s rev 15", "normalized": "K8S-15", "source": "builtin"}
+{"raw": "k 8 s rev 16", "normalized": "K8S-16", "source": "builtin"}
+{"raw": "k 8 s rev 17", "normalized": "K8S-17", "source": "builtin"}
+{"raw": "k 8 s rev 18", "normalized": "K8S-18", "source": "builtin"}
+{"raw": "k 8 s rev 19", "normalized": "K8S-19", "source": "builtin"}
+{"raw": "k 8 s rev 2", "normalized": "K8S-2", "source": "builtin"}
+{"raw": "k 8 s rev 20", "normalized": "K8S-20", "source": "builtin"}
+{"raw": "k 8 s rev 21", "normalized": "K8S-21", "source": "builtin"}
+{"raw": "k 8 s rev 22", "normalized": "K8S-22", "source": "builtin"}
+{"raw": "k 8 s rev 23", "normalized": "K8S-23", "source": "builtin"}
+{"raw": "k 8 s rev 24", "normalized": "K8S-24", "source": "builtin"}
+{"raw": "k 8 s rev 25", "normalized": "K8S-25", "source": "builtin"}
+{"raw": "k 8 s rev 26", "normalized": "K8S-26", "source": "builtin"}
+{"raw": "k 8 s rev 27", "normalized": "K8S-27", "source": "builtin"}
+{"raw": "k 8 s rev 28", "normalized": "K8S-28", "source": "builtin"}
+{"raw": "k 8 s rev 29", "normalized": "K8S-29", "source": "builtin"}
+{"raw": "k 8 s rev 3", "normalized": "K8S-3", "source": "builtin"}
+{"raw": "k 8 s rev 30", "normalized": "K8S-30", "source": "builtin"}
+{"raw": "k 8 s rev 31", "normalized": "K8S-31", "source": "builtin"}
+{"raw": "k 8 s rev 32", "normalized": "K8S-32", "source": "builtin"}
+{"raw": "k 8 s rev 33", "normalized": "K8S-33", "source": "builtin"}
+{"raw": "k 8 s rev 34", "normalized": "K8S-34", "source": "builtin"}
+{"raw": "k 8 s rev 35", "normalized": "K8S-35", "source": "builtin"}
+{"raw": "k 8 s rev 36", "normalized": "K8S-36", "source": "builtin"}
+{"raw": "k 8 s rev 37", "normalized": "K8S-37", "source": "builtin"}
+{"raw": "k 8 s rev 38", "normalized": "K8S-38", "source": "builtin"}
+{"raw": "k 8 s rev 39", "normalized": "K8S-39", "source": "builtin"}
+{"raw": "k 8 s rev 4", "normalized": "K8S-4", "source": "builtin"}
+{"raw": "k 8 s rev 5", "normalized": "K8S-5", "source": "builtin"}
+{"raw": "k 8 s rev 6", "normalized": "K8S-6", "source": "builtin"}
+{"raw": "k 8 s rev 7", "normalized": "K8S-7", "source": "builtin"}
+{"raw": "k 8 s rev 8", "normalized": "K8S-8", "source": "builtin"}
+{"raw": "k 8 s rev 9", "normalized": "K8S-9", "source": "builtin"}
+{"raw": "kilo lima sei", "normalized": "KL6", "source": "builtin"}
+{"raw": "kilo lima trattino sei otto", "normalized": "KL-68", "source": "builtin"}
+{"raw": "mike november sette", "normalized": "MN7", "source": "builtin"}
+{"raw": "mike november trattino sette nove", "normalized": "MN-79", "source": "builtin"}
+{"raw": "n a s a", "normalized": "NASA", "source": "builtin"}
+{"raw": "n a t o", "normalized": "NATO", "source": "builtin"}
+{"raw": "n p m rev 1", "normalized": "NPM-1", "source": "builtin"}
+{"raw": "n p m rev 10", "normalized": "NPM-10", "source": "builtin"}
+{"raw": "n p m rev 11", "normalized": "NPM-11", "source": "builtin"}
+{"raw": "n p m rev 12", "normalized": "NPM-12", "source": "builtin"}
+{"raw": "n p m rev 13", "normalized": "NPM-13", "source": "builtin"}
+{"raw": "n p m rev 14", "normalized": "NPM-14", "source": "builtin"}
+{"raw": "n p m rev 15", "normalized": "NPM-15", "source": "builtin"}
+{"raw": "n p m rev 16", "normalized": "NPM-16", "source": "builtin"}
+{"raw": "n p m rev 17", "normalized": "NPM-17", "source": "builtin"}
+{"raw": "n p m rev 18", "normalized": "NPM-18", "source": "builtin"}
+{"raw": "n p m rev 19", "normalized": "NPM-19", "source": "builtin"}
+{"raw": "n p m rev 2", "normalized": "NPM-2", "source": "builtin"}
+{"raw": "n p m rev 20", "normalized": "NPM-20", "source": "builtin"}
+{"raw": "n p m rev 21", "normalized": "NPM-21", "source": "builtin"}
+{"raw": "n p m rev 22", "normalized": "NPM-22", "source": "builtin"}
+{"raw": "n p m rev 23", "normalized": "NPM-23", "source": "builtin"}
+{"raw": "n p m rev 24", "normalized": "NPM-24", "source": "builtin"}
+{"raw": "n p m rev 25", "normalized": "NPM-25", "source": "builtin"}
+{"raw": "n p m rev 26", "normalized": "NPM-26", "source": "builtin"}
+{"raw": "n p m rev 27", "normalized": "NPM-27", "source": "builtin"}
+{"raw": "n p m rev 28", "normalized": "NPM-28", "source": "builtin"}
+{"raw": "n p m rev 29", "normalized": "NPM-29", "source": "builtin"}
+{"raw": "n p m rev 3", "normalized": "NPM-3", "source": "builtin"}
+{"raw": "n p m rev 30", "normalized": "NPM-30", "source": "builtin"}
+{"raw": "n p m rev 31", "normalized": "NPM-31", "source": "builtin"}
+{"raw": "n p m rev 32", "normalized": "NPM-32", "source": "builtin"}
+{"raw": "n p m rev 33", "normalized": "NPM-33", "source": "builtin"}
+{"raw": "n p m rev 34", "normalized": "NPM-34", "source": "builtin"}
+{"raw": "n p m rev 35", "normalized": "NPM-35", "source": "builtin"}
+{"raw": "n p m rev 36", "normalized": "NPM-36", "source": "builtin"}
+{"raw": "n p m rev 37", "normalized": "NPM-37", "source": "builtin"}
+{"raw": "n p m rev 38", "normalized": "NPM-38", "source": "builtin"}
+{"raw": "n p m rev 39", "normalized": "NPM-39", "source": "builtin"}
+{"raw": "n p m rev 4", "normalized": "NPM-4", "source": "builtin"}
+{"raw": "n p m rev 5", "normalized": "NPM-5", "source": "builtin"}
+{"raw": "n p m rev 6", "normalized": "NPM-6", "source": "builtin"}
+{"raw": "n p m rev 7", "normalized": "NPM-7", "source": "builtin"}
+{"raw": "n p m rev 8", "normalized": "NPM-8", "source": "builtin"}
+{"raw": "n p m rev 9", "normalized": "NPM-9", "source": "builtin"}
+{"raw": "o a u t h rev 1", "normalized": "OAUTH-1", "source": "builtin"}
+{"raw": "o a u t h rev 10", "normalized": "OAUTH-10", "source": "builtin"}
+{"raw": "o a u t h rev 11", "normalized": "OAUTH-11", "source": "builtin"}
+{"raw": "o a u t h rev 12", "normalized": "OAUTH-12", "source": "builtin"}
+{"raw": "o a u t h rev 13", "normalized": "OAUTH-13", "source": "builtin"}
+{"raw": "o a u t h rev 14", "normalized": "OAUTH-14", "source": "builtin"}
+{"raw": "o a u t h rev 15", "normalized": "OAUTH-15", "source": "builtin"}
+{"raw": "o a u t h rev 16", "normalized": "OAUTH-16", "source": "builtin"}
+{"raw": "o a u t h rev 17", "normalized": "OAUTH-17", "source": "builtin"}
+{"raw": "o a u t h rev 18", "normalized": "OAUTH-18", "source": "builtin"}
+{"raw": "o a u t h rev 19", "normalized": "OAUTH-19", "source": "builtin"}
+{"raw": "o a u t h rev 2", "normalized": "OAUTH-2", "source": "builtin"}
+{"raw": "o a u t h rev 20", "normalized": "OAUTH-20", "source": "builtin"}
+{"raw": "o a u t h rev 21", "normalized": "OAUTH-21", "source": "builtin"}
+{"raw": "o a u t h rev 22", "normalized": "OAUTH-22", "source": "builtin"}
+{"raw": "o a u t h rev 23", "normalized": "OAUTH-23", "source": "builtin"}
+{"raw": "o a u t h rev 24", "normalized": "OAUTH-24", "source": "builtin"}
+{"raw": "o a u t h rev 25", "normalized": "OAUTH-25", "source": "builtin"}
+{"raw": "o a u t h rev 26", "normalized": "OAUTH-26", "source": "builtin"}
+{"raw": "o a u t h rev 27", "normalized": "OAUTH-27", "source": "builtin"}
+{"raw": "o a u t h rev 28", "normalized": "OAUTH-28", "source": "builtin"}
+{"raw": "o a u t h rev 29", "normalized": "OAUTH-29", "source": "builtin"}
+{"raw": "o a u t h rev 3", "normalized": "OAUTH-3", "source": "builtin"}
+{"raw": "o a u t h rev 30", "normalized": "OAUTH-30", "source": "builtin"}
+{"raw": "o a u t h rev 31", "normalized": "OAUTH-31", "source": "builtin"}
+{"raw": "o a u t h rev 32", "normalized": "OAUTH-32", "source": "builtin"}
+{"raw": "o a u t h rev 33", "normalized": "OAUTH-33", "source": "builtin"}
+{"raw": "o a u t h rev 34", "normalized": "OAUTH-34", "source": "builtin"}
+{"raw": "o a u t h rev 35", "normalized": "OAUTH-35", "source": "builtin"}
+{"raw": "o a u t h rev 36", "normalized": "OAUTH-36", "source": "builtin"}
+{"raw": "o a u t h rev 37", "normalized": "OAUTH-37", "source": "builtin"}
+{"raw": "o a u t h rev 38", "normalized": "OAUTH-38", "source": "builtin"}
+{"raw": "o a u t h rev 39", "normalized": "OAUTH-39", "source": "builtin"}
+{"raw": "o a u t h rev 4", "normalized": "OAUTH-4", "source": "builtin"}
+{"raw": "o a u t h rev 5", "normalized": "OAUTH-5", "source": "builtin"}
+{"raw": "o a u t h rev 6", "normalized": "OAUTH-6", "source": "builtin"}
+{"raw": "o a u t h rev 7", "normalized": "OAUTH-7", "source": "builtin"}
+{"raw": "o a u t h rev 8", "normalized": "OAUTH-8", "source": "builtin"}
+{"raw": "o a u t h rev 9", "normalized": "OAUTH-9", "source": "builtin"}
+{"raw": "oscar papa otto", "normalized": "OP8", "source": "builtin"}
+{"raw": "oscar papa trattino otto zero", "normalized": "OP-80", "source": "builtin"}
+{"raw": "p d f", "normalized": "PDF", "source": "builtin"}
+{"raw": "quebec romeo nove", "normalized": "QR9", "source": "builtin"}
+{"raw": "quebec romeo trattino nove uno", "normalized": "QR-91", "source": "builtin"}
+{"raw": "s d k", "normalized": "SDK", "source": "builtin"}
+{"raw": "s q l", "normalized": "SQL", "source": "builtin"}
+{"raw": "s q l i t e rev 1", "normalized": "SQLITE-1", "source": "builtin"}
+{"raw": "s q l i t e rev 10", "normalized": "SQLITE-10", "source": "builtin"}
+{"raw": "s q l i t e rev 11", "normalized": "SQLITE-11", "source": "builtin"}
+{"raw": "s q l i t e rev 12", "normalized": "SQLITE-12", "source": "builtin"}
+{"raw": "s q l i t e rev 13", "normalized": "SQLITE-13", "source": "builtin"}
+{"raw": "s q l i t e rev 14", "normalized": "SQLITE-14", "source": "builtin"}
+{"raw": "s q l i t e rev 15", "normalized": "SQLITE-15", "source": "builtin"}
+{"raw": "s q l i t e rev 16", "normalized": "SQLITE-16", "source": "builtin"}
+{"raw": "s q l i t e rev 17", "normalized": "SQLITE-17", "source": "builtin"}
+{"raw": "s q l i t e rev 18", "normalized": "SQLITE-18", "source": "builtin"}
+{"raw": "s q l i t e rev 19", "normalized": "SQLITE-19", "source": "builtin"}
+{"raw": "s q l i t e rev 2", "normalized": "SQLITE-2", "source": "builtin"}
+{"raw": "s q l i t e rev 20", "normalized": "SQLITE-20", "source": "builtin"}
+{"raw": "s q l i t e rev 21", "normalized": "SQLITE-21", "source": "builtin"}
+{"raw": "s q l i t e rev 22", "normalized": "SQLITE-22", "source": "builtin"}
+{"raw": "s q l i t e rev 23", "normalized": "SQLITE-23", "source": "builtin"}
+{"raw": "s q l i t e rev 24", "normalized": "SQLITE-24", "source": "builtin"}
+{"raw": "s q l i t e rev 25", "normalized": "SQLITE-25", "source": "builtin"}
+{"raw": "s q l i t e rev 26", "normalized": "SQLITE-26", "source": "builtin"}
+{"raw": "s q l i t e rev 27", "normalized": "SQLITE-27", "source": "builtin"}
+{"raw": "s q l i t e rev 28", "normalized": "SQLITE-28", "source": "builtin"}
+{"raw": "s q l i t e rev 29", "normalized": "SQLITE-29", "source": "builtin"}
+{"raw": "s q l i t e rev 3", "normalized": "SQLITE-3", "source": "builtin"}
+{"raw": "s q l i t e rev 30", "normalized": "SQLITE-30", "source": "builtin"}
+{"raw": "s q l i t e rev 31", "normalized": "SQLITE-31", "source": "builtin"}
+{"raw": "s q l i t e rev 32", "normalized": "SQLITE-32", "source": "builtin"}
+{"raw": "s q l i t e rev 33", "normalized": "SQLITE-33", "source": "builtin"}
+{"raw": "s q l i t e rev 34", "normalized": "SQLITE-34", "source": "builtin"}
+{"raw": "s q l i t e rev 35", "normalized": "SQLITE-35", "source": "builtin"}
+{"raw": "s q l i t e rev 36", "normalized": "SQLITE-36", "source": "builtin"}
+{"raw": "s q l i t e rev 37", "normalized": "SQLITE-37", "source": "builtin"}
+{"raw": "s q l i t e rev 38", "normalized": "SQLITE-38", "source": "builtin"}
+{"raw": "s q l i t e rev 39", "normalized": "SQLITE-39", "source": "builtin"}
+{"raw": "s q l i t e rev 4", "normalized": "SQLITE-4", "source": "builtin"}
+{"raw": "s q l i t e rev 5", "normalized": "SQLITE-5", "source": "builtin"}
+{"raw": "s q l i t e rev 6", "normalized": "SQLITE-6", "source": "builtin"}
+{"raw": "s q l i t e rev 7", "normalized": "SQLITE-7", "source": "builtin"}
+{"raw": "s q l i t e rev 8", "normalized": "SQLITE-8", "source": "builtin"}
+{"raw": "s q l i t e rev 9", "normalized": "SQLITE-9", "source": "builtin"}
+{"raw": "sierra tango trattino zero due", "normalized": "ST-02", "source": "builtin"}
+{"raw": "sierra tango zero", "normalized": "ST0", "source": "builtin"}
+{"raw": "u n e s c o", "normalized": "UNESCO", "source": "builtin"}
+{"raw": "u s a", "normalized": "USA", "source": "builtin"}
+{"raw": "u u i d", "normalized": "UUID", "source": "builtin"}
+{"raw": "uniform victor trattino uno tre", "normalized": "UV-13", "source": "builtin"}
+{"raw": "uniform victor uno", "normalized": "UV1", "source": "builtin"}
+{"raw": "w h o", "normalized": "WHO", "source": "builtin"}
+{"raw": "whiskey xray due", "normalized": "WX2", "source": "builtin"}
+{"raw": "whiskey xray trattino due quattro", "normalized": "WX-24", "source": "builtin"}
+{"raw": "y a m l", "normalized": "YAML", "source": "builtin"}
+{"raw": "y a r n rev 1", "normalized": "YARN-1", "source": "builtin"}
+{"raw": "y a r n rev 2", "normalized": "YARN-2", "source": "builtin"}
+{"raw": "y a r n rev 3", "normalized": "YARN-3", "source": "builtin"}
+{"raw": "y a r n rev 4", "normalized": "YARN-4", "source": "builtin"}
+{"raw": "y a r n rev 5", "normalized": "YARN-5", "source": "builtin"}
+{"raw": "y a r n rev 6", "normalized": "YARN-6", "source": "builtin"}
+{"raw": "yankee zulu trattino tre cinque", "normalized": "YZ-35", "source": "builtin"}
+{"raw": "yankee zulu tre", "normalized": "YZ3", "source": "builtin"}

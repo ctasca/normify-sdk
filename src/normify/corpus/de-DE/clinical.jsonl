@@ -1,0 +1,300 @@
+{"raw": "C5 bis C6", "normalized": "C5-C6", "source": "builtin"}
+{"raw": "L4 bis L5", "normalized": "L4-L5", "source": "builtin"}
+{"raw": "Sauerstoffsättigung 98%", "normalized": "SpO2 98%", "source": "builtin"}
+{"raw": "Temperatur 38.5°C", "normalized": "Temp 38.5°C", "source": "builtin"}
+{"raw": "body temp 36.0 deg c", "normalized": "Temp 36.0°C", "source": "builtin"}
+{"raw": "body temp 36.1 deg c", "normalized": "Temp 36.1°C", "source": "builtin"}
+{"raw": "body temp 36.2 deg c", "normalized": "Temp 36.2°C", "source": "builtin"}
+{"raw": "body temp 36.3 deg c", "normalized": "Temp 36.3°C", "source": "builtin"}
+{"raw": "body temp 36.4 deg c", "normalized": "Temp 36.4°C", "source": "builtin"}
+{"raw": "body temp 36.5 deg c", "normalized": "Temp 36.5°C", "source": "builtin"}
+{"raw": "body temp 36.6 deg c", "normalized": "Temp 36.6°C", "source": "builtin"}
+{"raw": "body temp 36.7 deg c", "normalized": "Temp 36.7°C", "source": "builtin"}
+{"raw": "body temp 36.8 deg c", "normalized": "Temp 36.8°C", "source": "builtin"}
+{"raw": "body temp 36.9 deg c", "normalized": "Temp 36.9°C", "source": "builtin"}
+{"raw": "body temp 37.0 deg c", "normalized": "Temp 37.0°C", "source": "builtin"}
+{"raw": "body temp 37.1 deg c", "normalized": "Temp 37.1°C", "source": "builtin"}
+{"raw": "body temp 37.2 deg c", "normalized": "Temp 37.2°C", "source": "builtin"}
+{"raw": "body temp 37.3 deg c", "normalized": "Temp 37.3°C", "source": "builtin"}
+{"raw": "body temp 37.4 deg c", "normalized": "Temp 37.4°C", "source": "builtin"}
+{"raw": "body temp 37.5 deg c", "normalized": "Temp 37.5°C", "source": "builtin"}
+{"raw": "body temp 37.6 deg c", "normalized": "Temp 37.6°C", "source": "builtin"}
+{"raw": "body temp 37.7 deg c", "normalized": "Temp 37.7°C", "source": "builtin"}
+{"raw": "body temp 37.8 deg c", "normalized": "Temp 37.8°C", "source": "builtin"}
+{"raw": "body temp 37.9 deg c", "normalized": "Temp 37.9°C", "source": "builtin"}
+{"raw": "body temp 38.0 deg c", "normalized": "Temp 38.0°C", "source": "builtin"}
+{"raw": "body temp 38.1 deg c", "normalized": "Temp 38.1°C", "source": "builtin"}
+{"raw": "body temp 38.2 deg c", "normalized": "Temp 38.2°C", "source": "builtin"}
+{"raw": "body temp 38.3 deg c", "normalized": "Temp 38.3°C", "source": "builtin"}
+{"raw": "body temp 38.4 deg c", "normalized": "Temp 38.4°C", "source": "builtin"}
+{"raw": "body temp 38.5 deg c", "normalized": "Temp 38.5°C", "source": "builtin"}
+{"raw": "body temp 38.6 deg c", "normalized": "Temp 38.6°C", "source": "builtin"}
+{"raw": "body temp 38.7 deg c", "normalized": "Temp 38.7°C", "source": "builtin"}
+{"raw": "body temp 38.8 deg c", "normalized": "Temp 38.8°C", "source": "builtin"}
+{"raw": "body temp 38.9 deg c", "normalized": "Temp 38.9°C", "source": "builtin"}
+{"raw": "body temp 39.0 deg c", "normalized": "Temp 39.0°C", "source": "builtin"}
+{"raw": "body temp 39.1 deg c", "normalized": "Temp 39.1°C", "source": "builtin"}
+{"raw": "body temp 39.2 deg c", "normalized": "Temp 39.2°C", "source": "builtin"}
+{"raw": "body temp 39.3 deg c", "normalized": "Temp 39.3°C", "source": "builtin"}
+{"raw": "body temp 39.4 deg c", "normalized": "Temp 39.4°C", "source": "builtin"}
+{"raw": "body temp 39.5 deg c", "normalized": "Temp 39.5°C", "source": "builtin"}
+{"raw": "bp reading 100 over 100", "normalized": "BP 100/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 105", "normalized": "BP 100/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 55", "normalized": "BP 100/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 60", "normalized": "BP 100/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 65", "normalized": "BP 100/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 70", "normalized": "BP 100/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 75", "normalized": "BP 100/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 80", "normalized": "BP 100/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 85", "normalized": "BP 100/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 90", "normalized": "BP 100/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 100 over 95", "normalized": "BP 100/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 100", "normalized": "BP 105/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 105", "normalized": "BP 105/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 55", "normalized": "BP 105/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 60", "normalized": "BP 105/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 65", "normalized": "BP 105/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 70", "normalized": "BP 105/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 75", "normalized": "BP 105/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 80", "normalized": "BP 105/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 85", "normalized": "BP 105/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 90", "normalized": "BP 105/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 105 over 95", "normalized": "BP 105/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 100", "normalized": "BP 110/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 105", "normalized": "BP 110/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 55", "normalized": "BP 110/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 60", "normalized": "BP 110/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 65", "normalized": "BP 110/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 70", "normalized": "BP 110/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 75", "normalized": "BP 110/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 80", "normalized": "BP 110/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 85", "normalized": "BP 110/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 90", "normalized": "BP 110/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 110 over 95", "normalized": "BP 110/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 100", "normalized": "BP 115/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 105", "normalized": "BP 115/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 55", "normalized": "BP 115/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 60", "normalized": "BP 115/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 65", "normalized": "BP 115/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 70", "normalized": "BP 115/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 75", "normalized": "BP 115/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 80", "normalized": "BP 115/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 85", "normalized": "BP 115/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 90", "normalized": "BP 115/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 115 over 95", "normalized": "BP 115/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 100", "normalized": "BP 120/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 105", "normalized": "BP 120/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 55", "normalized": "BP 120/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 60", "normalized": "BP 120/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 65", "normalized": "BP 120/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 70", "normalized": "BP 120/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 75", "normalized": "BP 120/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 80", "normalized": "BP 120/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 85", "normalized": "BP 120/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 90", "normalized": "BP 120/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 120 over 95", "normalized": "BP 120/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 100", "normalized": "BP 125/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 105", "normalized": "BP 125/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 55", "normalized": "BP 125/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 60", "normalized": "BP 125/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 65", "normalized": "BP 125/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 70", "normalized": "BP 125/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 75", "normalized": "BP 125/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 80", "normalized": "BP 125/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 85", "normalized": "BP 125/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 90", "normalized": "BP 125/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 125 over 95", "normalized": "BP 125/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 100", "normalized": "BP 130/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 105", "normalized": "BP 130/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 55", "normalized": "BP 130/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 60", "normalized": "BP 130/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 65", "normalized": "BP 130/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 70", "normalized": "BP 130/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 75", "normalized": "BP 130/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 80", "normalized": "BP 130/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 85", "normalized": "BP 130/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 90", "normalized": "BP 130/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 130 over 95", "normalized": "BP 130/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 100", "normalized": "BP 135/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 105", "normalized": "BP 135/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 55", "normalized": "BP 135/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 60", "normalized": "BP 135/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 65", "normalized": "BP 135/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 70", "normalized": "BP 135/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 75", "normalized": "BP 135/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 80", "normalized": "BP 135/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 85", "normalized": "BP 135/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 90", "normalized": "BP 135/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 135 over 95", "normalized": "BP 135/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 100", "normalized": "BP 140/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 105", "normalized": "BP 140/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 55", "normalized": "BP 140/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 60", "normalized": "BP 140/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 65", "normalized": "BP 140/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 70", "normalized": "BP 140/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 75", "normalized": "BP 140/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 80", "normalized": "BP 140/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 85", "normalized": "BP 140/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 90", "normalized": "BP 140/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 140 over 95", "normalized": "BP 140/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 100", "normalized": "BP 145/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 105", "normalized": "BP 145/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 55", "normalized": "BP 145/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 60", "normalized": "BP 145/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 65", "normalized": "BP 145/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 70", "normalized": "BP 145/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 75", "normalized": "BP 145/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 80", "normalized": "BP 145/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 85", "normalized": "BP 145/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 90", "normalized": "BP 145/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 145 over 95", "normalized": "BP 145/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 100", "normalized": "BP 150/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 105", "normalized": "BP 150/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 55", "normalized": "BP 150/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 60", "normalized": "BP 150/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 65", "normalized": "BP 150/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 70", "normalized": "BP 150/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 75", "normalized": "BP 150/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 80", "normalized": "BP 150/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 85", "normalized": "BP 150/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 90", "normalized": "BP 150/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 150 over 95", "normalized": "BP 150/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 100", "normalized": "BP 155/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 105", "normalized": "BP 155/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 55", "normalized": "BP 155/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 60", "normalized": "BP 155/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 65", "normalized": "BP 155/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 70", "normalized": "BP 155/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 75", "normalized": "BP 155/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 80", "normalized": "BP 155/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 85", "normalized": "BP 155/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 90", "normalized": "BP 155/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 155 over 95", "normalized": "BP 155/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 100", "normalized": "BP 160/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 105", "normalized": "BP 160/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 55", "normalized": "BP 160/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 60", "normalized": "BP 160/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 65", "normalized": "BP 160/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 70", "normalized": "BP 160/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 75", "normalized": "BP 160/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 80", "normalized": "BP 160/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 85", "normalized": "BP 160/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 90", "normalized": "BP 160/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 160 over 95", "normalized": "BP 160/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 100", "normalized": "BP 165/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 105", "normalized": "BP 165/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 55", "normalized": "BP 165/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 60", "normalized": "BP 165/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 65", "normalized": "BP 165/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 70", "normalized": "BP 165/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 75", "normalized": "BP 165/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 80", "normalized": "BP 165/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 85", "normalized": "BP 165/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 90", "normalized": "BP 165/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 165 over 95", "normalized": "BP 165/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 100", "normalized": "BP 170/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 105", "normalized": "BP 170/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 55", "normalized": "BP 170/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 60", "normalized": "BP 170/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 65", "normalized": "BP 170/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 70", "normalized": "BP 170/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 75", "normalized": "BP 170/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 80", "normalized": "BP 170/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 85", "normalized": "BP 170/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 90", "normalized": "BP 170/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 170 over 95", "normalized": "BP 170/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 100", "normalized": "BP 175/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 105", "normalized": "BP 175/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 55", "normalized": "BP 175/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 60", "normalized": "BP 175/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 65", "normalized": "BP 175/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 70", "normalized": "BP 175/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 75", "normalized": "BP 175/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 80", "normalized": "BP 175/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 85", "normalized": "BP 175/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 90", "normalized": "BP 175/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 175 over 95", "normalized": "BP 175/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 100", "normalized": "BP 90/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 105", "normalized": "BP 90/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 55", "normalized": "BP 90/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 60", "normalized": "BP 90/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 65", "normalized": "BP 90/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 70", "normalized": "BP 90/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 75", "normalized": "BP 90/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 80", "normalized": "BP 90/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 85", "normalized": "BP 90/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 90", "normalized": "BP 90/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 90 over 95", "normalized": "BP 90/95 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 100", "normalized": "BP 95/100 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 105", "normalized": "BP 95/105 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 55", "normalized": "BP 95/55 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 60", "normalized": "BP 95/60 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 65", "normalized": "BP 95/65 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 70", "normalized": "BP 95/70 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 75", "normalized": "BP 95/75 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 80", "normalized": "BP 95/80 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 85", "normalized": "BP 95/85 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 90", "normalized": "BP 95/90 mmHg", "source": "builtin"}
+{"raw": "bp reading 95 over 95", "normalized": "BP 95/95 mmHg", "source": "builtin"}
+{"raw": "großes Blutbild", "normalized": "CBC", "source": "builtin"}
+{"raw": "o2 sat 100 pct", "normalized": "SpO2 100%", "source": "builtin"}
+{"raw": "o2 sat 75 pct", "normalized": "SpO2 75%", "source": "builtin"}
+{"raw": "o2 sat 80 pct", "normalized": "SpO2 80%", "source": "builtin"}
+{"raw": "o2 sat 85 pct", "normalized": "SpO2 85%", "source": "builtin"}
+{"raw": "o2 sat 90 pct", "normalized": "SpO2 90%", "source": "builtin"}
+{"raw": "o2 sat 95 pct", "normalized": "SpO2 95%", "source": "builtin"}
+{"raw": "pulse rate 100 beats", "normalized": "HR 100 bpm", "source": "builtin"}
+{"raw": "pulse rate 102 beats", "normalized": "HR 102 bpm", "source": "builtin"}
+{"raw": "pulse rate 104 beats", "normalized": "HR 104 bpm", "source": "builtin"}
+{"raw": "pulse rate 106 beats", "normalized": "HR 106 bpm", "source": "builtin"}
+{"raw": "pulse rate 108 beats", "normalized": "HR 108 bpm", "source": "builtin"}
+{"raw": "pulse rate 110 beats", "normalized": "HR 110 bpm", "source": "builtin"}
+{"raw": "pulse rate 112 beats", "normalized": "HR 112 bpm", "source": "builtin"}
+{"raw": "pulse rate 114 beats", "normalized": "HR 114 bpm", "source": "builtin"}
+{"raw": "pulse rate 116 beats", "normalized": "HR 116 bpm", "source": "builtin"}
+{"raw": "pulse rate 118 beats", "normalized": "HR 118 bpm", "source": "builtin"}
+{"raw": "pulse rate 120 beats", "normalized": "HR 120 bpm", "source": "builtin"}
+{"raw": "pulse rate 122 beats", "normalized": "HR 122 bpm", "source": "builtin"}
+{"raw": "pulse rate 124 beats", "normalized": "HR 124 bpm", "source": "builtin"}
+{"raw": "pulse rate 126 beats", "normalized": "HR 126 bpm", "source": "builtin"}
+{"raw": "pulse rate 128 beats", "normalized": "HR 128 bpm", "source": "builtin"}
+{"raw": "pulse rate 130 beats", "normalized": "HR 130 bpm", "source": "builtin"}
+{"raw": "pulse rate 132 beats", "normalized": "HR 132 bpm", "source": "builtin"}
+{"raw": "pulse rate 134 beats", "normalized": "HR 134 bpm", "source": "builtin"}
+{"raw": "pulse rate 136 beats", "normalized": "HR 136 bpm", "source": "builtin"}
+{"raw": "pulse rate 138 beats", "normalized": "HR 138 bpm", "source": "builtin"}
+{"raw": "pulse rate 50 beats", "normalized": "HR 50 bpm", "source": "builtin"}
+{"raw": "pulse rate 52 beats", "normalized": "HR 52 bpm", "source": "builtin"}
+{"raw": "pulse rate 54 beats", "normalized": "HR 54 bpm", "source": "builtin"}
+{"raw": "pulse rate 56 beats", "normalized": "HR 56 bpm", "source": "builtin"}
+{"raw": "pulse rate 58 beats", "normalized": "HR 58 bpm", "source": "builtin"}
+{"raw": "pulse rate 60 beats", "normalized": "HR 60 bpm", "source": "builtin"}
+{"raw": "pulse rate 62 beats", "normalized": "HR 62 bpm", "source": "builtin"}
+{"raw": "pulse rate 64 beats", "normalized": "HR 64 bpm", "source": "builtin"}
+{"raw": "pulse rate 66 beats", "normalized": "HR 66 bpm", "source": "builtin"}
+{"raw": "pulse rate 68 beats", "normalized": "HR 68 bpm", "source": "builtin"}
+{"raw": "pulse rate 70 beats", "normalized": "HR 70 bpm", "source": "builtin"}
+{"raw": "pulse rate 72 beats", "normalized": "HR 72 bpm", "source": "builtin"}
+{"raw": "pulse rate 74 beats", "normalized": "HR 74 bpm", "source": "builtin"}
+{"raw": "pulse rate 76 beats", "normalized": "HR 76 bpm", "source": "builtin"}
+{"raw": "pulse rate 78 beats", "normalized": "HR 78 bpm", "source": "builtin"}
+{"raw": "pulse rate 80 beats", "normalized": "HR 80 bpm", "source": "builtin"}
+{"raw": "pulse rate 82 beats", "normalized": "HR 82 bpm", "source": "builtin"}
+{"raw": "pulse rate 84 beats", "normalized": "HR 84 bpm", "source": "builtin"}
+{"raw": "pulse rate 86 beats", "normalized": "HR 86 bpm", "source": "builtin"}
+{"raw": "pulse rate 88 beats", "normalized": "HR 88 bpm", "source": "builtin"}
+{"raw": "pulse rate 90 beats", "normalized": "HR 90 bpm", "source": "builtin"}
+{"raw": "pulse rate 92 beats", "normalized": "HR 92 bpm", "source": "builtin"}
+{"raw": "pulse rate 94 beats", "normalized": "HR 94 bpm", "source": "builtin"}
+{"raw": "pulse rate 96 beats", "normalized": "HR 96 bpm", "source": "builtin"}
+{"raw": "pulse rate 98 beats", "normalized": "HR 98 bpm", "source": "builtin"}
+{"raw": "resp rate 10 per min", "normalized": "RR 10/min", "source": "builtin"}
+{"raw": "resp rate 12 per min", "normalized": "RR 12/min", "source": "builtin"}
+{"raw": "resp rate 14 per min", "normalized": "RR 14/min", "source": "builtin"}
+{"raw": "resp rate 16 per min", "normalized": "RR 16/min", "source": "builtin"}
+{"raw": "resp rate 18 per min", "normalized": "RR 18/min", "source": "builtin"}
+{"raw": "resp rate 20 per min", "normalized": "RR 20/min", "source": "builtin"}
+{"raw": "resp rate 22 per min", "normalized": "RR 22/min", "source": "builtin"}
+{"raw": "resp rate 24 per min", "normalized": "RR 24/min", "source": "builtin"}
+{"raw": "resp rate 26 per min", "normalized": "RR 26/min", "source": "builtin"}
+{"raw": "resp rate 28 per min", "normalized": "RR 28/min", "source": "builtin"}

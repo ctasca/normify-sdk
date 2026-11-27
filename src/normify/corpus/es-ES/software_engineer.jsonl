@@ -1,0 +1,480 @@
+{"raw": "127.0.0.1 dos puntos 5432", "normalized": "127.0.0.1:5432", "source": "builtin"}
+{"raw": "a p i", "normalized": "API", "source": "builtin"}
+{"raw": "advanced math", "normalized": "advanced-math", "source": "builtin"}
+{"raw": "app dot tsx", "normalized": "app.tsx", "source": "builtin"}
+{"raw": "c l i", "normalized": "CLI", "source": "builtin"}
+{"raw": "config dot yaml", "normalized": "config.yaml", "source": "builtin"}
+{"raw": "const build cache", "normalized": "BUILD_CACHE", "source": "builtin"}
+{"raw": "const build client", "normalized": "BUILD_CLIENT", "source": "builtin"}
+{"raw": "const build config", "normalized": "BUILD_CONFIG", "source": "builtin"}
+{"raw": "const build corpus", "normalized": "BUILD_CORPUS", "source": "builtin"}
+{"raw": "const build index", "normalized": "BUILD_INDEX", "source": "builtin"}
+{"raw": "const build model", "normalized": "BUILD_MODEL", "source": "builtin"}
+{"raw": "const build queue", "normalized": "BUILD_QUEUE", "source": "builtin"}
+{"raw": "const build router", "normalized": "BUILD_ROUTER", "source": "builtin"}
+{"raw": "const build server", "normalized": "BUILD_SERVER", "source": "builtin"}
+{"raw": "const build span", "normalized": "BUILD_SPAN", "source": "builtin"}
+{"raw": "const build token", "normalized": "BUILD_TOKEN", "source": "builtin"}
+{"raw": "const build user", "normalized": "BUILD_USER", "source": "builtin"}
+{"raw": "const check cache", "normalized": "CHECK_CACHE", "source": "builtin"}
+{"raw": "const check client", "normalized": "CHECK_CLIENT", "source": "builtin"}
+{"raw": "const check config", "normalized": "CHECK_CONFIG", "source": "builtin"}
+{"raw": "const check corpus", "normalized": "CHECK_CORPUS", "source": "builtin"}
+{"raw": "const check index", "normalized": "CHECK_INDEX", "source": "builtin"}
+{"raw": "const check model", "normalized": "CHECK_MODEL", "source": "builtin"}
+{"raw": "const check router", "normalized": "CHECK_ROUTER", "source": "builtin"}
+{"raw": "const check server", "normalized": "CHECK_SERVER", "source": "builtin"}
+{"raw": "const check span", "normalized": "CHECK_SPAN", "source": "builtin"}
+{"raw": "const check token", "normalized": "CHECK_TOKEN", "source": "builtin"}
+{"raw": "const check user", "normalized": "CHECK_USER", "source": "builtin"}
+{"raw": "const get cache", "normalized": "GET_CACHE", "source": "builtin"}
+{"raw": "const get client", "normalized": "GET_CLIENT", "source": "builtin"}
+{"raw": "const get config", "normalized": "GET_CONFIG", "source": "builtin"}
+{"raw": "const get corpus", "normalized": "GET_CORPUS", "source": "builtin"}
+{"raw": "const get index", "normalized": "GET_INDEX", "source": "builtin"}
+{"raw": "const get model", "normalized": "GET_MODEL", "source": "builtin"}
+{"raw": "const get queue", "normalized": "GET_QUEUE", "source": "builtin"}
+{"raw": "const get router", "normalized": "GET_ROUTER", "source": "builtin"}
+{"raw": "const get server", "normalized": "GET_SERVER", "source": "builtin"}
+{"raw": "const get span", "normalized": "GET_SPAN", "source": "builtin"}
+{"raw": "const get token", "normalized": "GET_TOKEN", "source": "builtin"}
+{"raw": "const get user", "normalized": "GET_USER", "source": "builtin"}
+{"raw": "const load cache", "normalized": "LOAD_CACHE", "source": "builtin"}
+{"raw": "const load client", "normalized": "LOAD_CLIENT", "source": "builtin"}
+{"raw": "const load config", "normalized": "LOAD_CONFIG", "source": "builtin"}
+{"raw": "const load corpus", "normalized": "LOAD_CORPUS", "source": "builtin"}
+{"raw": "const load index", "normalized": "LOAD_INDEX", "source": "builtin"}
+{"raw": "const load model", "normalized": "LOAD_MODEL", "source": "builtin"}
+{"raw": "const load queue", "normalized": "LOAD_QUEUE", "source": "builtin"}
+{"raw": "const load router", "normalized": "LOAD_ROUTER", "source": "builtin"}
+{"raw": "const load server", "normalized": "LOAD_SERVER", "source": "builtin"}
+{"raw": "const load span", "normalized": "LOAD_SPAN", "source": "builtin"}
+{"raw": "const load token", "normalized": "LOAD_TOKEN", "source": "builtin"}
+{"raw": "const load user", "normalized": "LOAD_USER", "source": "builtin"}
+{"raw": "const parse cache", "normalized": "PARSE_CACHE", "source": "builtin"}
+{"raw": "const parse client", "normalized": "PARSE_CLIENT", "source": "builtin"}
+{"raw": "const parse config", "normalized": "PARSE_CONFIG", "source": "builtin"}
+{"raw": "const parse corpus", "normalized": "PARSE_CORPUS", "source": "builtin"}
+{"raw": "const parse index", "normalized": "PARSE_INDEX", "source": "builtin"}
+{"raw": "const parse model", "normalized": "PARSE_MODEL", "source": "builtin"}
+{"raw": "const parse queue", "normalized": "PARSE_QUEUE", "source": "builtin"}
+{"raw": "const parse router", "normalized": "PARSE_ROUTER", "source": "builtin"}
+{"raw": "const parse server", "normalized": "PARSE_SERVER", "source": "builtin"}
+{"raw": "const parse span", "normalized": "PARSE_SPAN", "source": "builtin"}
+{"raw": "const parse token", "normalized": "PARSE_TOKEN", "source": "builtin"}
+{"raw": "const parse user", "normalized": "PARSE_USER", "source": "builtin"}
+{"raw": "const run cache", "normalized": "RUN_CACHE", "source": "builtin"}
+{"raw": "const run client", "normalized": "RUN_CLIENT", "source": "builtin"}
+{"raw": "const run config", "normalized": "RUN_CONFIG", "source": "builtin"}
+{"raw": "const run corpus", "normalized": "RUN_CORPUS", "source": "builtin"}
+{"raw": "const run index", "normalized": "RUN_INDEX", "source": "builtin"}
+{"raw": "const run model", "normalized": "RUN_MODEL", "source": "builtin"}
+{"raw": "const run queue", "normalized": "RUN_QUEUE", "source": "builtin"}
+{"raw": "const run router", "normalized": "RUN_ROUTER", "source": "builtin"}
+{"raw": "const run server", "normalized": "RUN_SERVER", "source": "builtin"}
+{"raw": "const run span", "normalized": "RUN_SPAN", "source": "builtin"}
+{"raw": "const run token", "normalized": "RUN_TOKEN", "source": "builtin"}
+{"raw": "const run user", "normalized": "RUN_USER", "source": "builtin"}
+{"raw": "const save cache", "normalized": "SAVE_CACHE", "source": "builtin"}
+{"raw": "const save client", "normalized": "SAVE_CLIENT", "source": "builtin"}
+{"raw": "const save config", "normalized": "SAVE_CONFIG", "source": "builtin"}
+{"raw": "const save corpus", "normalized": "SAVE_CORPUS", "source": "builtin"}
+{"raw": "const save index", "normalized": "SAVE_INDEX", "source": "builtin"}
+{"raw": "const save model", "normalized": "SAVE_MODEL", "source": "builtin"}
+{"raw": "const save queue", "normalized": "SAVE_QUEUE", "source": "builtin"}
+{"raw": "const save router", "normalized": "SAVE_ROUTER", "source": "builtin"}
+{"raw": "const save server", "normalized": "SAVE_SERVER", "source": "builtin"}
+{"raw": "const save span", "normalized": "SAVE_SPAN", "source": "builtin"}
+{"raw": "const save token", "normalized": "SAVE_TOKEN", "source": "builtin"}
+{"raw": "const save user", "normalized": "SAVE_USER", "source": "builtin"}
+{"raw": "const set cache", "normalized": "SET_CACHE", "source": "builtin"}
+{"raw": "const set client", "normalized": "SET_CLIENT", "source": "builtin"}
+{"raw": "const set config", "normalized": "SET_CONFIG", "source": "builtin"}
+{"raw": "const set corpus", "normalized": "SET_CORPUS", "source": "builtin"}
+{"raw": "const set index", "normalized": "SET_INDEX", "source": "builtin"}
+{"raw": "const set model", "normalized": "SET_MODEL", "source": "builtin"}
+{"raw": "const set queue", "normalized": "SET_QUEUE", "source": "builtin"}
+{"raw": "const set router", "normalized": "SET_ROUTER", "source": "builtin"}
+{"raw": "const set server", "normalized": "SET_SERVER", "source": "builtin"}
+{"raw": "const set span", "normalized": "SET_SPAN", "source": "builtin"}
+{"raw": "const set token", "normalized": "SET_TOKEN", "source": "builtin"}
+{"raw": "const set user", "normalized": "SET_USER", "source": "builtin"}
+{"raw": "const sync cache", "normalized": "SYNC_CACHE", "source": "builtin"}
+{"raw": "const sync client", "normalized": "SYNC_CLIENT", "source": "builtin"}
+{"raw": "const sync config", "normalized": "SYNC_CONFIG", "source": "builtin"}
+{"raw": "const sync corpus", "normalized": "SYNC_CORPUS", "source": "builtin"}
+{"raw": "const sync index", "normalized": "SYNC_INDEX", "source": "builtin"}
+{"raw": "const sync model", "normalized": "SYNC_MODEL", "source": "builtin"}
+{"raw": "const sync queue", "normalized": "SYNC_QUEUE", "source": "builtin"}
+{"raw": "const sync router", "normalized": "SYNC_ROUTER", "source": "builtin"}
+{"raw": "const sync server", "normalized": "SYNC_SERVER", "source": "builtin"}
+{"raw": "const sync span", "normalized": "SYNC_SPAN", "source": "builtin"}
+{"raw": "const sync token", "normalized": "SYNC_TOKEN", "source": "builtin"}
+{"raw": "const sync user", "normalized": "SYNC_USER", "source": "builtin"}
+{"raw": "corpus memory", "normalized": "corpus_memory", "source": "builtin"}
+{"raw": "corpus template", "normalized": "corpus-template", "source": "builtin"}
+{"raw": "created at", "normalized": "created_at", "source": "builtin"}
+{"raw": "dash dash dry-run", "normalized": "--dry-run", "source": "builtin"}
+{"raw": "dash dash fallback", "normalized": "--fallback", "source": "builtin"}
+{"raw": "dash dash locale", "normalized": "--locale", "source": "builtin"}
+{"raw": "dash dash verbose", "normalized": "--verbose", "source": "builtin"}
+{"raw": "deploy dot sh", "normalized": "deploy.sh", "source": "builtin"}
+{"raw": "doble guion help", "normalized": "--help", "source": "builtin"}
+{"raw": "fetch data", "normalized": "fetchData", "source": "builtin"}
+{"raw": "flag --build-cache", "normalized": "--build-cache", "source": "builtin"}
+{"raw": "flag --build-client", "normalized": "--build-client", "source": "builtin"}
+{"raw": "flag --build-config", "normalized": "--build-config", "source": "builtin"}
+{"raw": "flag --build-corpus", "normalized": "--build-corpus", "source": "builtin"}
+{"raw": "flag --build-index", "normalized": "--build-index", "source": "builtin"}
+{"raw": "flag --build-model", "normalized": "--build-model", "source": "builtin"}
+{"raw": "flag --build-queue", "normalized": "--build-queue", "source": "builtin"}
+{"raw": "flag --build-router", "normalized": "--build-router", "source": "builtin"}
+{"raw": "flag --build-server", "normalized": "--build-server", "source": "builtin"}
+{"raw": "flag --build-span", "normalized": "--build-span", "source": "builtin"}
+{"raw": "flag --build-token", "normalized": "--build-token", "source": "builtin"}
+{"raw": "flag --build-user", "normalized": "--build-user", "source": "builtin"}
+{"raw": "flag --check-cache", "normalized": "--check-cache", "source": "builtin"}
+{"raw": "flag --check-client", "normalized": "--check-client", "source": "builtin"}
+{"raw": "flag --check-config", "normalized": "--check-config", "source": "builtin"}
+{"raw": "flag --check-corpus", "normalized": "--check-corpus", "source": "builtin"}
+{"raw": "flag --check-index", "normalized": "--check-index", "source": "builtin"}
+{"raw": "flag --check-model", "normalized": "--check-model", "source": "builtin"}
+{"raw": "flag --check-server", "normalized": "--check-server", "source": "builtin"}
+{"raw": "flag --check-span", "normalized": "--check-span", "source": "builtin"}
+{"raw": "flag --check-token", "normalized": "--check-token", "source": "builtin"}
+{"raw": "flag --check-user", "normalized": "--check-user", "source": "builtin"}
+{"raw": "flag --get-cache", "normalized": "--get-cache", "source": "builtin"}
+{"raw": "flag --get-client", "normalized": "--get-client", "source": "builtin"}
+{"raw": "flag --get-config", "normalized": "--get-config", "source": "builtin"}
+{"raw": "flag --get-corpus", "normalized": "--get-corpus", "source": "builtin"}
+{"raw": "flag --get-index", "normalized": "--get-index", "source": "builtin"}
+{"raw": "flag --get-model", "normalized": "--get-model", "source": "builtin"}
+{"raw": "flag --get-queue", "normalized": "--get-queue", "source": "builtin"}
+{"raw": "flag --get-router", "normalized": "--get-router", "source": "builtin"}
+{"raw": "flag --get-server", "normalized": "--get-server", "source": "builtin"}
+{"raw": "flag --get-span", "normalized": "--get-span", "source": "builtin"}
+{"raw": "flag --get-token", "normalized": "--get-token", "source": "builtin"}
+{"raw": "flag --get-user", "normalized": "--get-user", "source": "builtin"}
+{"raw": "flag --load-cache", "normalized": "--load-cache", "source": "builtin"}
+{"raw": "flag --load-client", "normalized": "--load-client", "source": "builtin"}
+{"raw": "flag --load-config", "normalized": "--load-config", "source": "builtin"}
+{"raw": "flag --load-corpus", "normalized": "--load-corpus", "source": "builtin"}
+{"raw": "flag --load-index", "normalized": "--load-index", "source": "builtin"}
+{"raw": "flag --load-model", "normalized": "--load-model", "source": "builtin"}
+{"raw": "flag --load-queue", "normalized": "--load-queue", "source": "builtin"}
+{"raw": "flag --load-router", "normalized": "--load-router", "source": "builtin"}
+{"raw": "flag --load-server", "normalized": "--load-server", "source": "builtin"}
+{"raw": "flag --load-span", "normalized": "--load-span", "source": "builtin"}
+{"raw": "flag --load-token", "normalized": "--load-token", "source": "builtin"}
+{"raw": "flag --load-user", "normalized": "--load-user", "source": "builtin"}
+{"raw": "flag --parse-cache", "normalized": "--parse-cache", "source": "builtin"}
+{"raw": "flag --parse-client", "normalized": "--parse-client", "source": "builtin"}
+{"raw": "flag --parse-config", "normalized": "--parse-config", "source": "builtin"}
+{"raw": "flag --parse-corpus", "normalized": "--parse-corpus", "source": "builtin"}
+{"raw": "flag --parse-index", "normalized": "--parse-index", "source": "builtin"}
+{"raw": "flag --parse-model", "normalized": "--parse-model", "source": "builtin"}
+{"raw": "flag --parse-queue", "normalized": "--parse-queue", "source": "builtin"}
+{"raw": "flag --parse-router", "normalized": "--parse-router", "source": "builtin"}
+{"raw": "flag --parse-server", "normalized": "--parse-server", "source": "builtin"}
+{"raw": "flag --parse-span", "normalized": "--parse-span", "source": "builtin"}
+{"raw": "flag --parse-token", "normalized": "--parse-token", "source": "builtin"}
+{"raw": "flag --parse-user", "normalized": "--parse-user", "source": "builtin"}
+{"raw": "flag --run-cache", "normalized": "--run-cache", "source": "builtin"}
+{"raw": "flag --run-client", "normalized": "--run-client", "source": "builtin"}
+{"raw": "flag --run-config", "normalized": "--run-config", "source": "builtin"}
+{"raw": "flag --run-corpus", "normalized": "--run-corpus", "source": "builtin"}
+{"raw": "flag --run-index", "normalized": "--run-index", "source": "builtin"}
+{"raw": "flag --run-model", "normalized": "--run-model", "source": "builtin"}
+{"raw": "flag --run-queue", "normalized": "--run-queue", "source": "builtin"}
+{"raw": "flag --run-router", "normalized": "--run-router", "source": "builtin"}
+{"raw": "flag --run-server", "normalized": "--run-server", "source": "builtin"}
+{"raw": "flag --run-span", "normalized": "--run-span", "source": "builtin"}
+{"raw": "flag --run-token", "normalized": "--run-token", "source": "builtin"}
+{"raw": "flag --run-user", "normalized": "--run-user", "source": "builtin"}
+{"raw": "flag --save-cache", "normalized": "--save-cache", "source": "builtin"}
+{"raw": "flag --save-client", "normalized": "--save-client", "source": "builtin"}
+{"raw": "flag --save-config", "normalized": "--save-config", "source": "builtin"}
+{"raw": "flag --save-corpus", "normalized": "--save-corpus", "source": "builtin"}
+{"raw": "flag --save-index", "normalized": "--save-index", "source": "builtin"}
+{"raw": "flag --save-model", "normalized": "--save-model", "source": "builtin"}
+{"raw": "flag --save-queue", "normalized": "--save-queue", "source": "builtin"}
+{"raw": "flag --save-router", "normalized": "--save-router", "source": "builtin"}
+{"raw": "flag --save-server", "normalized": "--save-server", "source": "builtin"}
+{"raw": "flag --save-span", "normalized": "--save-span", "source": "builtin"}
+{"raw": "flag --save-token", "normalized": "--save-token", "source": "builtin"}
+{"raw": "flag --save-user", "normalized": "--save-user", "source": "builtin"}
+{"raw": "flag --set-cache", "normalized": "--set-cache", "source": "builtin"}
+{"raw": "flag --set-client", "normalized": "--set-client", "source": "builtin"}
+{"raw": "flag --set-config", "normalized": "--set-config", "source": "builtin"}
+{"raw": "flag --set-corpus", "normalized": "--set-corpus", "source": "builtin"}
+{"raw": "flag --set-index", "normalized": "--set-index", "source": "builtin"}
+{"raw": "flag --set-model", "normalized": "--set-model", "source": "builtin"}
+{"raw": "flag --set-queue", "normalized": "--set-queue", "source": "builtin"}
+{"raw": "flag --set-router", "normalized": "--set-router", "source": "builtin"}
+{"raw": "flag --set-server", "normalized": "--set-server", "source": "builtin"}
+{"raw": "flag --set-span", "normalized": "--set-span", "source": "builtin"}
+{"raw": "flag --set-token", "normalized": "--set-token", "source": "builtin"}
+{"raw": "flag --set-user", "normalized": "--set-user", "source": "builtin"}
+{"raw": "flag --sync-cache", "normalized": "--sync-cache", "source": "builtin"}
+{"raw": "flag --sync-client", "normalized": "--sync-client", "source": "builtin"}
+{"raw": "flag --sync-config", "normalized": "--sync-config", "source": "builtin"}
+{"raw": "flag --sync-corpus", "normalized": "--sync-corpus", "source": "builtin"}
+{"raw": "flag --sync-index", "normalized": "--sync-index", "source": "builtin"}
+{"raw": "flag --sync-model", "normalized": "--sync-model", "source": "builtin"}
+{"raw": "flag --sync-queue", "normalized": "--sync-queue", "source": "builtin"}
+{"raw": "flag --sync-router", "normalized": "--sync-router", "source": "builtin"}
+{"raw": "flag --sync-server", "normalized": "--sync-server", "source": "builtin"}
+{"raw": "flag --sync-span", "normalized": "--sync-span", "source": "builtin"}
+{"raw": "flag --sync-token", "normalized": "--sync-token", "source": "builtin"}
+{"raw": "flag --sync-user", "normalized": "--sync-user", "source": "builtin"}
+{"raw": "fn build_cache v2", "normalized": "buildCacheV2", "source": "builtin"}
+{"raw": "fn build_client v2", "normalized": "buildClientV2", "source": "builtin"}
+{"raw": "fn build_config v2", "normalized": "buildConfigV2", "source": "builtin"}
+{"raw": "fn build_corpus v2", "normalized": "buildCorpusV2", "source": "builtin"}
+{"raw": "fn build_index v2", "normalized": "buildIndexV2", "source": "builtin"}
+{"raw": "fn build_model v2", "normalized": "buildModelV2", "source": "builtin"}
+{"raw": "fn build_queue v2", "normalized": "buildQueueV2", "source": "builtin"}
+{"raw": "fn build_router v2", "normalized": "buildRouterV2", "source": "builtin"}
+{"raw": "fn build_server v2", "normalized": "buildServerV2", "source": "builtin"}
+{"raw": "fn build_span v2", "normalized": "buildSpanV2", "source": "builtin"}
+{"raw": "fn build_token v2", "normalized": "buildTokenV2", "source": "builtin"}
+{"raw": "fn build_user v2", "normalized": "buildUserV2", "source": "builtin"}
+{"raw": "fn check_cache v2", "normalized": "checkCacheV2", "source": "builtin"}
+{"raw": "fn check_client v2", "normalized": "checkClientV2", "source": "builtin"}
+{"raw": "fn check_config v2", "normalized": "checkConfigV2", "source": "builtin"}
+{"raw": "fn check_corpus v2", "normalized": "checkCorpusV2", "source": "builtin"}
+{"raw": "fn check_index v2", "normalized": "checkIndexV2", "source": "builtin"}
+{"raw": "fn check_model v2", "normalized": "checkModelV2", "source": "builtin"}
+{"raw": "fn check_router v2", "normalized": "checkRouterV2", "source": "builtin"}
+{"raw": "fn check_server v2", "normalized": "checkServerV2", "source": "builtin"}
+{"raw": "fn check_span v2", "normalized": "checkSpanV2", "source": "builtin"}
+{"raw": "fn check_token v2", "normalized": "checkTokenV2", "source": "builtin"}
+{"raw": "fn check_user v2", "normalized": "checkUserV2", "source": "builtin"}
+{"raw": "fn get_cache v2", "normalized": "getCacheV2", "source": "builtin"}
+{"raw": "fn get_client v2", "normalized": "getClientV2", "source": "builtin"}
+{"raw": "fn get_config v2", "normalized": "getConfigV2", "source": "builtin"}
+{"raw": "fn get_corpus v2", "normalized": "getCorpusV2", "source": "builtin"}
+{"raw": "fn get_index v2", "normalized": "getIndexV2", "source": "builtin"}
+{"raw": "fn get_model v2", "normalized": "getModelV2", "source": "builtin"}
+{"raw": "fn get_queue v2", "normalized": "getQueueV2", "source": "builtin"}
+{"raw": "fn get_router v2", "normalized": "getRouterV2", "source": "builtin"}
+{"raw": "fn get_server v2", "normalized": "getServerV2", "source": "builtin"}
+{"raw": "fn get_span v2", "normalized": "getSpanV2", "source": "builtin"}
+{"raw": "fn get_token v2", "normalized": "getTokenV2", "source": "builtin"}
+{"raw": "fn get_user v2", "normalized": "getUserV2", "source": "builtin"}
+{"raw": "fn load_cache v2", "normalized": "loadCacheV2", "source": "builtin"}
+{"raw": "fn load_client v2", "normalized": "loadClientV2", "source": "builtin"}
+{"raw": "fn load_config v2", "normalized": "loadConfigV2", "source": "builtin"}
+{"raw": "fn load_corpus v2", "normalized": "loadCorpusV2", "source": "builtin"}
+{"raw": "fn load_index v2", "normalized": "loadIndexV2", "source": "builtin"}
+{"raw": "fn load_model v2", "normalized": "loadModelV2", "source": "builtin"}
+{"raw": "fn load_queue v2", "normalized": "loadQueueV2", "source": "builtin"}
+{"raw": "fn load_router v2", "normalized": "loadRouterV2", "source": "builtin"}
+{"raw": "fn load_server v2", "normalized": "loadServerV2", "source": "builtin"}
+{"raw": "fn load_span v2", "normalized": "loadSpanV2", "source": "builtin"}
+{"raw": "fn load_token v2", "normalized": "loadTokenV2", "source": "builtin"}
+{"raw": "fn load_user v2", "normalized": "loadUserV2", "source": "builtin"}
+{"raw": "fn parse_cache v2", "normalized": "parseCacheV2", "source": "builtin"}
+{"raw": "fn parse_client v2", "normalized": "parseClientV2", "source": "builtin"}
+{"raw": "fn parse_config v2", "normalized": "parseConfigV2", "source": "builtin"}
+{"raw": "fn parse_corpus v2", "normalized": "parseCorpusV2", "source": "builtin"}
+{"raw": "fn parse_index v2", "normalized": "parseIndexV2", "source": "builtin"}
+{"raw": "fn parse_model v2", "normalized": "parseModelV2", "source": "builtin"}
+{"raw": "fn parse_queue v2", "normalized": "parseQueueV2", "source": "builtin"}
+{"raw": "fn parse_router v2", "normalized": "parseRouterV2", "source": "builtin"}
+{"raw": "fn parse_server v2", "normalized": "parseServerV2", "source": "builtin"}
+{"raw": "fn parse_span v2", "normalized": "parseSpanV2", "source": "builtin"}
+{"raw": "fn parse_token v2", "normalized": "parseTokenV2", "source": "builtin"}
+{"raw": "fn parse_user v2", "normalized": "parseUserV2", "source": "builtin"}
+{"raw": "fn run_cache v2", "normalized": "runCacheV2", "source": "builtin"}
+{"raw": "fn run_client v2", "normalized": "runClientV2", "source": "builtin"}
+{"raw": "fn run_config v2", "normalized": "runConfigV2", "source": "builtin"}
+{"raw": "fn run_corpus v2", "normalized": "runCorpusV2", "source": "builtin"}
+{"raw": "fn run_index v2", "normalized": "runIndexV2", "source": "builtin"}
+{"raw": "fn run_model v2", "normalized": "runModelV2", "source": "builtin"}
+{"raw": "fn run_queue v2", "normalized": "runQueueV2", "source": "builtin"}
+{"raw": "fn run_router v2", "normalized": "runRouterV2", "source": "builtin"}
+{"raw": "fn run_server v2", "normalized": "runServerV2", "source": "builtin"}
+{"raw": "fn run_span v2", "normalized": "runSpanV2", "source": "builtin"}
+{"raw": "fn run_token v2", "normalized": "runTokenV2", "source": "builtin"}
+{"raw": "fn run_user v2", "normalized": "runUserV2", "source": "builtin"}
+{"raw": "fn save_cache v2", "normalized": "saveCacheV2", "source": "builtin"}
+{"raw": "fn save_client v2", "normalized": "saveClientV2", "source": "builtin"}
+{"raw": "fn save_config v2", "normalized": "saveConfigV2", "source": "builtin"}
+{"raw": "fn save_corpus v2", "normalized": "saveCorpusV2", "source": "builtin"}
+{"raw": "fn save_index v2", "normalized": "saveIndexV2", "source": "builtin"}
+{"raw": "fn save_model v2", "normalized": "saveModelV2", "source": "builtin"}
+{"raw": "fn save_queue v2", "normalized": "saveQueueV2", "source": "builtin"}
+{"raw": "fn save_router v2", "normalized": "saveRouterV2", "source": "builtin"}
+{"raw": "fn save_server v2", "normalized": "saveServerV2", "source": "builtin"}
+{"raw": "fn save_span v2", "normalized": "saveSpanV2", "source": "builtin"}
+{"raw": "fn save_token v2", "normalized": "saveTokenV2", "source": "builtin"}
+{"raw": "fn save_user v2", "normalized": "saveUserV2", "source": "builtin"}
+{"raw": "fn set_cache v2", "normalized": "setCacheV2", "source": "builtin"}
+{"raw": "fn set_client v2", "normalized": "setClientV2", "source": "builtin"}
+{"raw": "fn set_config v2", "normalized": "setConfigV2", "source": "builtin"}
+{"raw": "fn set_corpus v2", "normalized": "setCorpusV2", "source": "builtin"}
+{"raw": "fn set_index v2", "normalized": "setIndexV2", "source": "builtin"}
+{"raw": "fn set_model v2", "normalized": "setModelV2", "source": "builtin"}
+{"raw": "fn set_queue v2", "normalized": "setQueueV2", "source": "builtin"}
+{"raw": "fn set_router v2", "normalized": "setRouterV2", "source": "builtin"}
+{"raw": "fn set_server v2", "normalized": "setServerV2", "source": "builtin"}
+{"raw": "fn set_span v2", "normalized": "setSpanV2", "source": "builtin"}
+{"raw": "fn set_token v2", "normalized": "setTokenV2", "source": "builtin"}
+{"raw": "fn set_user v2", "normalized": "setUserV2", "source": "builtin"}
+{"raw": "fn sync_cache v2", "normalized": "syncCacheV2", "source": "builtin"}
+{"raw": "fn sync_client v2", "normalized": "syncClientV2", "source": "builtin"}
+{"raw": "fn sync_config v2", "normalized": "syncConfigV2", "source": "builtin"}
+{"raw": "fn sync_corpus v2", "normalized": "syncCorpusV2", "source": "builtin"}
+{"raw": "fn sync_index v2", "normalized": "syncIndexV2", "source": "builtin"}
+{"raw": "fn sync_model v2", "normalized": "syncModelV2", "source": "builtin"}
+{"raw": "fn sync_queue v2", "normalized": "syncQueueV2", "source": "builtin"}
+{"raw": "fn sync_router v2", "normalized": "syncRouterV2", "source": "builtin"}
+{"raw": "fn sync_server v2", "normalized": "syncServerV2", "source": "builtin"}
+{"raw": "fn sync_span v2", "normalized": "syncSpanV2", "source": "builtin"}
+{"raw": "fn sync_token v2", "normalized": "syncTokenV2", "source": "builtin"}
+{"raw": "fn sync_user v2", "normalized": "syncUserV2", "source": "builtin"}
+{"raw": "g r p c", "normalized": "gRPC", "source": "builtin"}
+{"raw": "index dot ts", "normalized": "index.ts", "source": "builtin"}
+{"raw": "is valid", "normalized": "isValid", "source": "builtin"}
+{"raw": "issue 404", "normalized": "#404", "source": "builtin"}
+{"raw": "issue 99", "normalized": "#99", "source": "builtin"}
+{"raw": "j s o n", "normalized": "JSON", "source": "builtin"}
+{"raw": "j w t", "normalized": "JWT", "source": "builtin"}
+{"raw": "lib dot rs", "normalized": "lib.rs", "source": "builtin"}
+{"raw": "load config", "normalized": "loadConfig", "source": "builtin"}
+{"raw": "localhost dos puntos 8000", "normalized": "localhost:8000", "source": "builtin"}
+{"raw": "main dot go", "normalized": "main.go", "source": "builtin"}
+{"raw": "max retries", "normalized": "max_retries", "source": "builtin"}
+{"raw": "package dot json", "normalized": "package.json", "source": "builtin"}
+{"raw": "parse json response", "normalized": "parseJsonResponse", "source": "builtin"}
+{"raw": "pascal case base span", "normalized": "BaseSpan", "source": "builtin"}
+{"raw": "pascal case corpus memory", "normalized": "CorpusMemory", "source": "builtin"}
+{"raw": "pascal case normify settings", "normalized": "NormifySettings", "source": "builtin"}
+{"raw": "pascal case user service", "normalized": "UserService", "source": "builtin"}
+{"raw": "pkg build/cache.py", "normalized": "build/cache.py", "source": "builtin"}
+{"raw": "pkg build/client.py", "normalized": "build/client.py", "source": "builtin"}
+{"raw": "pkg build/config.py", "normalized": "build/config.py", "source": "builtin"}
+{"raw": "pkg build/corpus.py", "normalized": "build/corpus.py", "source": "builtin"}
+{"raw": "pkg build/index.py", "normalized": "build/index.py", "source": "builtin"}
+{"raw": "pkg build/model.py", "normalized": "build/model.py", "source": "builtin"}
+{"raw": "pkg build/queue.py", "normalized": "build/queue.py", "source": "builtin"}
+{"raw": "pkg build/router.py", "normalized": "build/router.py", "source": "builtin"}
+{"raw": "pkg build/server.py", "normalized": "build/server.py", "source": "builtin"}
+{"raw": "pkg build/span.py", "normalized": "build/span.py", "source": "builtin"}
+{"raw": "pkg build/token.py", "normalized": "build/token.py", "source": "builtin"}
+{"raw": "pkg build/user.py", "normalized": "build/user.py", "source": "builtin"}
+{"raw": "pkg check/cache.py", "normalized": "check/cache.py", "source": "builtin"}
+{"raw": "pkg check/client.py", "normalized": "check/client.py", "source": "builtin"}
+{"raw": "pkg check/config.py", "normalized": "check/config.py", "source": "builtin"}
+{"raw": "pkg check/corpus.py", "normalized": "check/corpus.py", "source": "builtin"}
+{"raw": "pkg check/index.py", "normalized": "check/index.py", "source": "builtin"}
+{"raw": "pkg check/model.py", "normalized": "check/model.py", "source": "builtin"}
+{"raw": "pkg check/router.py", "normalized": "check/router.py", "source": "builtin"}
+{"raw": "pkg check/server.py", "normalized": "check/server.py", "source": "builtin"}
+{"raw": "pkg check/span.py", "normalized": "check/span.py", "source": "builtin"}
+{"raw": "pkg check/token.py", "normalized": "check/token.py", "source": "builtin"}
+{"raw": "pkg check/user.py", "normalized": "check/user.py", "source": "builtin"}
+{"raw": "pkg get/cache.py", "normalized": "get/cache.py", "source": "builtin"}
+{"raw": "pkg get/client.py", "normalized": "get/client.py", "source": "builtin"}
+{"raw": "pkg get/config.py", "normalized": "get/config.py", "source": "builtin"}
+{"raw": "pkg get/corpus.py", "normalized": "get/corpus.py", "source": "builtin"}
+{"raw": "pkg get/index.py", "normalized": "get/index.py", "source": "builtin"}
+{"raw": "pkg get/model.py", "normalized": "get/model.py", "source": "builtin"}
+{"raw": "pkg get/queue.py", "normalized": "get/queue.py", "source": "builtin"}
+{"raw": "pkg get/router.py", "normalized": "get/router.py", "source": "builtin"}
+{"raw": "pkg get/server.py", "normalized": "get/server.py", "source": "builtin"}
+{"raw": "pkg get/span.py", "normalized": "get/span.py", "source": "builtin"}
+{"raw": "pkg get/token.py", "normalized": "get/token.py", "source": "builtin"}
+{"raw": "pkg get/user.py", "normalized": "get/user.py", "source": "builtin"}
+{"raw": "pkg load/cache.py", "normalized": "load/cache.py", "source": "builtin"}
+{"raw": "pkg load/client.py", "normalized": "load/client.py", "source": "builtin"}
+{"raw": "pkg load/config.py", "normalized": "load/config.py", "source": "builtin"}
+{"raw": "pkg load/corpus.py", "normalized": "load/corpus.py", "source": "builtin"}
+{"raw": "pkg load/index.py", "normalized": "load/index.py", "source": "builtin"}
+{"raw": "pkg load/model.py", "normalized": "load/model.py", "source": "builtin"}
+{"raw": "pkg load/queue.py", "normalized": "load/queue.py", "source": "builtin"}
+{"raw": "pkg load/router.py", "normalized": "load/router.py", "source": "builtin"}
+{"raw": "pkg load/server.py", "normalized": "load/server.py", "source": "builtin"}
+{"raw": "pkg load/span.py", "normalized": "load/span.py", "source": "builtin"}
+{"raw": "pkg load/token.py", "normalized": "load/token.py", "source": "builtin"}
+{"raw": "pkg load/user.py", "normalized": "load/user.py", "source": "builtin"}
+{"raw": "pkg parse/cache.py", "normalized": "parse/cache.py", "source": "builtin"}
+{"raw": "pkg parse/client.py", "normalized": "parse/client.py", "source": "builtin"}
+{"raw": "pkg parse/config.py", "normalized": "parse/config.py", "source": "builtin"}
+{"raw": "pkg parse/corpus.py", "normalized": "parse/corpus.py", "source": "builtin"}
+{"raw": "pkg parse/index.py", "normalized": "parse/index.py", "source": "builtin"}
+{"raw": "pkg parse/model.py", "normalized": "parse/model.py", "source": "builtin"}
+{"raw": "pkg parse/queue.py", "normalized": "parse/queue.py", "source": "builtin"}
+{"raw": "pkg parse/router.py", "normalized": "parse/router.py", "source": "builtin"}
+{"raw": "pkg parse/server.py", "normalized": "parse/server.py", "source": "builtin"}
+{"raw": "pkg parse/span.py", "normalized": "parse/span.py", "source": "builtin"}
+{"raw": "pkg parse/token.py", "normalized": "parse/token.py", "source": "builtin"}
+{"raw": "pkg parse/user.py", "normalized": "parse/user.py", "source": "builtin"}
+{"raw": "pkg run/cache.py", "normalized": "run/cache.py", "source": "builtin"}
+{"raw": "pkg run/client.py", "normalized": "run/client.py", "source": "builtin"}
+{"raw": "pkg run/config.py", "normalized": "run/config.py", "source": "builtin"}
+{"raw": "pkg run/corpus.py", "normalized": "run/corpus.py", "source": "builtin"}
+{"raw": "pkg run/index.py", "normalized": "run/index.py", "source": "builtin"}
+{"raw": "pkg run/model.py", "normalized": "run/model.py", "source": "builtin"}
+{"raw": "pkg run/queue.py", "normalized": "run/queue.py", "source": "builtin"}
+{"raw": "pkg run/router.py", "normalized": "run/router.py", "source": "builtin"}
+{"raw": "pkg run/server.py", "normalized": "run/server.py", "source": "builtin"}
+{"raw": "pkg run/span.py", "normalized": "run/span.py", "source": "builtin"}
+{"raw": "pkg run/token.py", "normalized": "run/token.py", "source": "builtin"}
+{"raw": "pkg run/user.py", "normalized": "run/user.py", "source": "builtin"}
+{"raw": "pkg save/cache.py", "normalized": "save/cache.py", "source": "builtin"}
+{"raw": "pkg save/client.py", "normalized": "save/client.py", "source": "builtin"}
+{"raw": "pkg save/config.py", "normalized": "save/config.py", "source": "builtin"}
+{"raw": "pkg save/corpus.py", "normalized": "save/corpus.py", "source": "builtin"}
+{"raw": "pkg save/index.py", "normalized": "save/index.py", "source": "builtin"}
+{"raw": "pkg save/model.py", "normalized": "save/model.py", "source": "builtin"}
+{"raw": "pkg save/queue.py", "normalized": "save/queue.py", "source": "builtin"}
+{"raw": "pkg save/router.py", "normalized": "save/router.py", "source": "builtin"}
+{"raw": "pkg save/server.py", "normalized": "save/server.py", "source": "builtin"}
+{"raw": "pkg save/span.py", "normalized": "save/span.py", "source": "builtin"}
+{"raw": "pkg save/token.py", "normalized": "save/token.py", "source": "builtin"}
+{"raw": "pkg save/user.py", "normalized": "save/user.py", "source": "builtin"}
+{"raw": "pkg set/cache.py", "normalized": "set/cache.py", "source": "builtin"}
+{"raw": "pkg set/client.py", "normalized": "set/client.py", "source": "builtin"}
+{"raw": "pkg set/config.py", "normalized": "set/config.py", "source": "builtin"}
+{"raw": "pkg set/corpus.py", "normalized": "set/corpus.py", "source": "builtin"}
+{"raw": "pkg set/index.py", "normalized": "set/index.py", "source": "builtin"}
+{"raw": "pkg set/model.py", "normalized": "set/model.py", "source": "builtin"}
+{"raw": "pkg set/queue.py", "normalized": "set/queue.py", "source": "builtin"}
+{"raw": "pkg set/router.py", "normalized": "set/router.py", "source": "builtin"}
+{"raw": "pkg set/server.py", "normalized": "set/server.py", "source": "builtin"}
+{"raw": "pkg set/span.py", "normalized": "set/span.py", "source": "builtin"}
+{"raw": "pkg set/token.py", "normalized": "set/token.py", "source": "builtin"}
+{"raw": "pkg set/user.py", "normalized": "set/user.py", "source": "builtin"}
+{"raw": "pkg sync/cache.py", "normalized": "sync/cache.py", "source": "builtin"}
+{"raw": "pkg sync/client.py", "normalized": "sync/client.py", "source": "builtin"}
+{"raw": "pkg sync/config.py", "normalized": "sync/config.py", "source": "builtin"}
+{"raw": "pkg sync/corpus.py", "normalized": "sync/corpus.py", "source": "builtin"}
+{"raw": "pkg sync/index.py", "normalized": "sync/index.py", "source": "builtin"}
+{"raw": "pkg sync/model.py", "normalized": "sync/model.py", "source": "builtin"}
+{"raw": "pkg sync/queue.py", "normalized": "sync/queue.py", "source": "builtin"}
+{"raw": "pkg sync/router.py", "normalized": "sync/router.py", "source": "builtin"}
+{"raw": "pkg sync/server.py", "normalized": "sync/server.py", "source": "builtin"}
+{"raw": "pkg sync/span.py", "normalized": "sync/span.py", "source": "builtin"}
+{"raw": "pkg sync/token.py", "normalized": "sync/token.py", "source": "builtin"}
+{"raw": "pkg sync/user.py", "normalized": "sync/user.py", "source": "builtin"}
+{"raw": "pr 88", "normalized": "PR #88", "source": "builtin"}
+{"raw": "pull request 142", "normalized": "PR #142", "source": "builtin"}
+{"raw": "pyproject dot toml", "normalized": "pyproject.toml", "source": "builtin"}
+{"raw": "readme dot md", "normalized": "readme.md", "source": "builtin"}
+{"raw": "s d k", "normalized": "SDK", "source": "builtin"}
+{"raw": "s q l", "normalized": "SQL", "source": "builtin"}
+{"raw": "schema dot sql", "normalized": "schema.sql", "source": "builtin"}
+{"raw": "screaming snake case default locale", "normalized": "DEFAULT_LOCALE", "source": "builtin"}
+{"raw": "screaming snake case fallback mode", "normalized": "FALLBACK_MODE", "source": "builtin"}
+{"raw": "screaming snake case max tokens", "normalized": "MAX_TOKENS", "source": "builtin"}
+{"raw": "src slash normify slash cli dot py", "normalized": "src/normify/cli.py", "source": "builtin"}
+{"raw": "tests slash test_cli dot py", "normalized": "tests/test_cli.py", "source": "builtin"}
+{"raw": "total amount", "normalized": "total_amount", "source": "builtin"}
+{"raw": "u u i d", "normalized": "UUID", "source": "builtin"}
+{"raw": "user id", "normalized": "user_id", "source": "builtin"}
+{"raw": "user profile", "normalized": "user-profile", "source": "builtin"}
+{"raw": "versión 0 dot 26 dot 0", "normalized": "v0.26.0", "source": "builtin"}
+{"raw": "versión 2 dot 1 dot 3", "normalized": "v2.1.3", "source": "builtin"}
+{"raw": "y a m l", "normalized": "YAML", "source": "builtin"}

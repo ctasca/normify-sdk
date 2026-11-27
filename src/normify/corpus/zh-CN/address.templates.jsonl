@@ -1,0 +1,33 @@
+{"raw_template":"中山路 {num_0} 号 {num_1} 单元 {num_2} 室","normalized_template":"中山路{num_0}号 {num_1}单元{num_2}室","slots":["num_0","num_1","num_2"],"source":"induced"}
+{"raw_template":"中山路 {num_0} 号","normalized_template":"中山路{num_0}号","slots":["num_0"],"source":"induced"}
+{"raw_template":"南京路 {num_0} 号","normalized_template":"南京路{num_0}号","slots":["num_0"],"source":"induced"}
+{"raw_template":"南京路 {num_0} 号 {num_1} 单元 {num_2} 室","normalized_template":"南京路{num_0}号 {num_1}单元{num_2}室","slots":["num_0","num_1","num_2"],"source":"induced"}
+{"raw_template":"复兴大道 {num_0} 号 {num_1} 单元 {num_2} 室","normalized_template":"复兴大道{num_0}号 {num_1}单元{num_2}室","slots":["num_0","num_1","num_2"],"source":"induced"}
+{"raw_template":"复兴大道 {num_0} 号","normalized_template":"复兴大道{num_0}号","slots":["num_0"],"source":"induced"}
+{"raw_template":"建国路 {num_0} 号 {num_1} 单元 {num_2} 室","normalized_template":"建国路{num_0}号 {num_1}单元{num_2}室","slots":["num_0","num_1","num_2"],"source":"induced"}
+{"raw_template":"建国路 {num_0} 号","normalized_template":"建国路{num_0}号","slots":["num_0"],"source":"induced"}
+{"raw_template":"长安街 {num_0} 号","normalized_template":"长安街{num_0}号","slots":["num_0"],"source":"induced"}
+{"raw_template":"长安街 {num_0} 号 {num_1} 单元 {num_2} 室","normalized_template":"长安街{num_0}号 {num_1}单元{num_2}室","slots":["num_0","num_1","num_2"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"中山路 {slot_0} 号 5 单元 {slot_1} 室","normalized_template":"中山路{slot_0}号 5单元{slot_1}室","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"南京路 {slot_0} 号 4 单元 {slot_1} 室","normalized_template":"南京路{slot_0}号 4单元{slot_1}室","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} {slot_1} 号 {slot_2} 单元 {slot_3} 室","normalized_template":"{slot_0}{slot_1}号 {slot_2}单元{slot_3}室","slots":["slot_0","slot_1","slot_2","slot_3"],"source":"induced"}
+{"raw_template":"复兴大道 {slot_0} 号 3 单元 {slot_1} 室","normalized_template":"复兴大道{slot_0}号 3单元{slot_1}室","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"建国路 {slot_0} 号 1 单元 {slot_1} 室","normalized_template":"建国路{slot_0}号 1单元{slot_1}室","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"长安街 {slot_0} 号 2 单元 {slot_1} 室","normalized_template":"长安街{slot_0}号 2单元{slot_1}室","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"中山路 {slot_0} 号","normalized_template":"中山路{slot_0}号","slots":["slot_0"],"source":"induced"}
+{"raw_template":"南京路 {slot_0} 号","normalized_template":"南京路{slot_0}号","slots":["slot_0"],"source":"induced"}
+{"raw_template":"复兴大道 {slot_0} 号","normalized_template":"复兴大道{slot_0}号","slots":["slot_0"],"source":"induced"}
+{"raw_template":"建国路 {slot_0} 号","normalized_template":"建国路{slot_0}号","slots":["slot_0"],"source":"induced"}
+{"raw_template":"长安街 {slot_0} 号","normalized_template":"长安街{slot_0}号","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

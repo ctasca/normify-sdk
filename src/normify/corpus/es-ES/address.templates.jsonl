@@ -1,0 +1,36 @@
+{"raw_template":"avenida diagonal {num_0}","normalized_template":"Avda. Diagonal {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"avenida diagonal {num_0} piso {num_1}","normalized_template":"Avda. Diagonal {num_0} Piso {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"bloque {num_0}","normalized_template":"Blq. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"calle mayor {num_0} piso {num_1}","normalized_template":"C/ Mayor {num_0} Piso {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"calle mayor {num_0}","normalized_template":"C/ Mayor {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"camino alcalá {num_0} piso {num_1}","normalized_template":"Cno. Alcalá {num_0} Piso {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"camino alcalá {num_0}","normalized_template":"Cno. Alcalá {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"escalera {num_0}","normalized_template":"Esc. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"paseo prado {num_0}","normalized_template":"P.º Prado {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"paseo prado {num_0} piso {num_1}","normalized_template":"P.º Prado {num_0} Piso {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"piso {num_0}","normalized_template":"Piso {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"plaza velázquez {num_0} piso {num_1}","normalized_template":"Pza. Velázquez {num_0} Piso {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"plaza velázquez {num_0}","normalized_template":"Pza. Velázquez {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"puerta {num_0}","normalized_template":"Pta. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"avenida diagonal {slot_0}","normalized_template":"Avda. Diagonal {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"calle mayor {slot_0}","normalized_template":"C/ Mayor {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"camino alcalá {slot_0}","normalized_template":"Cno. Alcalá {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"paseo prado {slot_0}","normalized_template":"P.º Prado {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"plaza velázquez {slot_0}","normalized_template":"Pza. Velázquez {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"avenida diagonal {slot_0} piso {slot_1}","normalized_template":"Avda. Diagonal {slot_0} Piso {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"calle mayor {slot_0} piso {slot_1}","normalized_template":"C/ Mayor {slot_0} Piso {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"camino alcalá {slot_0} piso {slot_1}","normalized_template":"Cno. Alcalá {slot_0} Piso {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"paseo prado {slot_0} piso {slot_1}","normalized_template":"P.º Prado {slot_0} Piso {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"plaza velázquez {slot_0} piso {slot_1}","normalized_template":"Pza. Velázquez {slot_0} Piso {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

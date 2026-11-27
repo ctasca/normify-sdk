@@ -1,0 +1,21 @@
+{"raw_template":"{num_0}:{num_1} a.m. eastern","normalized_template":"{num_0}:{num_1} AM ET","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"January 1st, {num_0}","normalized_template":"01/01/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"July 4th, {num_0}","normalized_template":"07/04/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"March fifteenth, {num_0}","normalized_template":"03/15/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"November 21st, {num_0}","normalized_template":"11/21/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"November 6th, {num_0}","normalized_template":"11/06/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"October 31st, {num_0}","normalized_template":"10/31/{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"half past {num_0}","normalized_template":"{num_0}:30 AM","slots":["num_0"],"source":"induced"}
+{"raw_template":"half past {num_0} pm","normalized_template":"{num_0}:30 PM","slots":["num_0"],"source":"induced"}
+{"raw_template":"half past {num_0} am","normalized_template":"{num_0}:30 AM","slots":["num_0"],"source":"induced"}
+{"raw_template":"quarter past {num_0} pm","normalized_template":"{num_0}:15 PM","slots":["num_0"],"source":"induced"}
+{"raw_template":"janury {num_0}, {num_1}","normalized_template":"{num_1}-01-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"febuary {num_0}, {num_1}","normalized_template":"{num_1}-02-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"marc {num_0}, {num_1}","normalized_template":"{num_1}-03-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"aprl {num_0}, {num_1}","normalized_template":"{num_1}-04-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"juni {num_0}, {num_1}","normalized_template":"{num_1}-06-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"juli {num_0}, {num_1}","normalized_template":"{num_1}-07-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"augst {num_0}, {num_1}","normalized_template":"{num_1}-08-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"septembr {num_0}, {num_1}","normalized_template":"{num_1}-09-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"octobr {num_0}, {num_1}","normalized_template":"{num_1}-10-{num_0}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"novemvre {num_0}, {num_1}","normalized_template":"{num_1}-11-{num_0}","slots":["num_0","num_1"],"source":"induced"}

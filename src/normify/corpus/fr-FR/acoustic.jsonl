@@ -1,0 +1,300 @@
+{"raw": "say disons cent cent now 19", "normalized": "say cent now 19", "source": "builtin"}
+{"raw": "say disons cent cent now 9", "normalized": "say cent now 9", "source": "builtin"}
+{"raw": "say disons cinquante cinquante now 14", "normalized": "say cinquante now 14", "source": "builtin"}
+{"raw": "say disons cinquante cinquante now 24", "normalized": "say cinquante now 24", "source": "builtin"}
+{"raw": "say disons cinquante cinquante now 4", "normalized": "say cinquante now 4", "source": "builtin"}
+{"raw": "say disons dix dix now 10", "normalized": "say dix now 10", "source": "builtin"}
+{"raw": "say disons dix dix now 20", "normalized": "say dix now 20", "source": "builtin"}
+{"raw": "say disons quarante quarante now 13", "normalized": "say quarante now 13", "source": "builtin"}
+{"raw": "say disons quarante quarante now 23", "normalized": "say quarante now 23", "source": "builtin"}
+{"raw": "say disons quarante quarante now 3", "normalized": "say quarante now 3", "source": "builtin"}
+{"raw": "say disons soixante soixante now 15", "normalized": "say soixante now 15", "source": "builtin"}
+{"raw": "say disons soixante soixante now 5", "normalized": "say soixante now 5", "source": "builtin"}
+{"raw": "say disons trente trente now 12", "normalized": "say trente now 12", "source": "builtin"}
+{"raw": "say disons trente trente now 2", "normalized": "say trente now 2", "source": "builtin"}
+{"raw": "say disons trente trente now 22", "normalized": "say trente now 22", "source": "builtin"}
+{"raw": "say disons vingt vingt now 1", "normalized": "say vingt now 1", "source": "builtin"}
+{"raw": "say disons vingt vingt now 11", "normalized": "say vingt now 11", "source": "builtin"}
+{"raw": "say disons vingt vingt now 21", "normalized": "say vingt now 21", "source": "builtin"}
+{"raw": "say en fait cent cent now 19", "normalized": "say cent now 19", "source": "builtin"}
+{"raw": "say en fait cent cent now 29", "normalized": "say cent now 29", "source": "builtin"}
+{"raw": "say en fait cent cent now 39", "normalized": "say cent now 39", "source": "builtin"}
+{"raw": "say en fait cent cent now 49", "normalized": "say cent now 49", "source": "builtin"}
+{"raw": "say en fait cent cent now 59", "normalized": "say cent now 59", "source": "builtin"}
+{"raw": "say en fait cent cent now 69", "normalized": "say cent now 69", "source": "builtin"}
+{"raw": "say en fait cent cent now 9", "normalized": "say cent now 9", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 14", "normalized": "say cinquante now 14", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 24", "normalized": "say cinquante now 24", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 34", "normalized": "say cinquante now 34", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 4", "normalized": "say cinquante now 4", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 44", "normalized": "say cinquante now 44", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 54", "normalized": "say cinquante now 54", "source": "builtin"}
+{"raw": "say en fait cinquante cinquante now 64", "normalized": "say cinquante now 64", "source": "builtin"}
+{"raw": "say en fait dix dix now 10", "normalized": "say dix now 10", "source": "builtin"}
+{"raw": "say en fait dix dix now 20", "normalized": "say dix now 20", "source": "builtin"}
+{"raw": "say en fait dix dix now 30", "normalized": "say dix now 30", "source": "builtin"}
+{"raw": "say en fait dix dix now 40", "normalized": "say dix now 40", "source": "builtin"}
+{"raw": "say en fait dix dix now 50", "normalized": "say dix now 50", "source": "builtin"}
+{"raw": "say en fait dix dix now 60", "normalized": "say dix now 60", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 13", "normalized": "say quarante now 13", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 23", "normalized": "say quarante now 23", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 3", "normalized": "say quarante now 3", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 33", "normalized": "say quarante now 33", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 43", "normalized": "say quarante now 43", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 53", "normalized": "say quarante now 53", "source": "builtin"}
+{"raw": "say en fait quarante quarante now 63", "normalized": "say quarante now 63", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 15", "normalized": "say soixante now 15", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 25", "normalized": "say soixante now 25", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 35", "normalized": "say soixante now 35", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 45", "normalized": "say soixante now 45", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 5", "normalized": "say soixante now 5", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 55", "normalized": "say soixante now 55", "source": "builtin"}
+{"raw": "say en fait soixante soixante now 65", "normalized": "say soixante now 65", "source": "builtin"}
+{"raw": "say en fait trente trente now 12", "normalized": "say trente now 12", "source": "builtin"}
+{"raw": "say en fait trente trente now 2", "normalized": "say trente now 2", "source": "builtin"}
+{"raw": "say en fait trente trente now 22", "normalized": "say trente now 22", "source": "builtin"}
+{"raw": "say en fait trente trente now 32", "normalized": "say trente now 32", "source": "builtin"}
+{"raw": "say en fait trente trente now 42", "normalized": "say trente now 42", "source": "builtin"}
+{"raw": "say en fait trente trente now 52", "normalized": "say trente now 52", "source": "builtin"}
+{"raw": "say en fait trente trente now 62", "normalized": "say trente now 62", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 1", "normalized": "say vingt now 1", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 11", "normalized": "say vingt now 11", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 21", "normalized": "say vingt now 21", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 31", "normalized": "say vingt now 31", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 41", "normalized": "say vingt now 41", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 51", "normalized": "say vingt now 51", "source": "builtin"}
+{"raw": "say en fait vingt vingt now 61", "normalized": "say vingt now 61", "source": "builtin"}
+{"raw": "say euh cent cent now 19", "normalized": "say cent now 19", "source": "builtin"}
+{"raw": "say euh cent cent now 29", "normalized": "say cent now 29", "source": "builtin"}
+{"raw": "say euh cent cent now 39", "normalized": "say cent now 39", "source": "builtin"}
+{"raw": "say euh cent cent now 49", "normalized": "say cent now 49", "source": "builtin"}
+{"raw": "say euh cent cent now 59", "normalized": "say cent now 59", "source": "builtin"}
+{"raw": "say euh cent cent now 69", "normalized": "say cent now 69", "source": "builtin"}
+{"raw": "say euh cent cent now 9", "normalized": "say cent now 9", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 14", "normalized": "say cinquante now 14", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 24", "normalized": "say cinquante now 24", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 34", "normalized": "say cinquante now 34", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 4", "normalized": "say cinquante now 4", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 44", "normalized": "say cinquante now 44", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 54", "normalized": "say cinquante now 54", "source": "builtin"}
+{"raw": "say euh cinquante cinquante now 64", "normalized": "say cinquante now 64", "source": "builtin"}
+{"raw": "say euh dix dix now 10", "normalized": "say dix now 10", "source": "builtin"}
+{"raw": "say euh dix dix now 20", "normalized": "say dix now 20", "source": "builtin"}
+{"raw": "say euh dix dix now 30", "normalized": "say dix now 30", "source": "builtin"}
+{"raw": "say euh dix dix now 40", "normalized": "say dix now 40", "source": "builtin"}
+{"raw": "say euh dix dix now 50", "normalized": "say dix now 50", "source": "builtin"}
+{"raw": "say euh dix dix now 60", "normalized": "say dix now 60", "source": "builtin"}
+{"raw": "say euh quarante quarante now 13", "normalized": "say quarante now 13", "source": "builtin"}
+{"raw": "say euh quarante quarante now 23", "normalized": "say quarante now 23", "source": "builtin"}
+{"raw": "say euh quarante quarante now 3", "normalized": "say quarante now 3", "source": "builtin"}
+{"raw": "say euh quarante quarante now 33", "normalized": "say quarante now 33", "source": "builtin"}
+{"raw": "say euh quarante quarante now 43", "normalized": "say quarante now 43", "source": "builtin"}
+{"raw": "say euh quarante quarante now 53", "normalized": "say quarante now 53", "source": "builtin"}
+{"raw": "say euh quarante quarante now 63", "normalized": "say quarante now 63", "source": "builtin"}
+{"raw": "say euh soixante soixante now 15", "normalized": "say soixante now 15", "source": "builtin"}
+{"raw": "say euh soixante soixante now 25", "normalized": "say soixante now 25", "source": "builtin"}
+{"raw": "say euh soixante soixante now 35", "normalized": "say soixante now 35", "source": "builtin"}
+{"raw": "say euh soixante soixante now 45", "normalized": "say soixante now 45", "source": "builtin"}
+{"raw": "say euh soixante soixante now 5", "normalized": "say soixante now 5", "source": "builtin"}
+{"raw": "say euh soixante soixante now 55", "normalized": "say soixante now 55", "source": "builtin"}
+{"raw": "say euh soixante soixante now 65", "normalized": "say soixante now 65", "source": "builtin"}
+{"raw": "say euh trente trente now 12", "normalized": "say trente now 12", "source": "builtin"}
+{"raw": "say euh trente trente now 2", "normalized": "say trente now 2", "source": "builtin"}
+{"raw": "say euh trente trente now 22", "normalized": "say trente now 22", "source": "builtin"}
+{"raw": "say euh trente trente now 32", "normalized": "say trente now 32", "source": "builtin"}
+{"raw": "say euh trente trente now 42", "normalized": "say trente now 42", "source": "builtin"}
+{"raw": "say euh trente trente now 52", "normalized": "say trente now 52", "source": "builtin"}
+{"raw": "say euh trente trente now 62", "normalized": "say trente now 62", "source": "builtin"}
+{"raw": "say euh vingt vingt now 1", "normalized": "say vingt now 1", "source": "builtin"}
+{"raw": "say euh vingt vingt now 11", "normalized": "say vingt now 11", "source": "builtin"}
+{"raw": "say euh vingt vingt now 21", "normalized": "say vingt now 21", "source": "builtin"}
+{"raw": "say euh vingt vingt now 31", "normalized": "say vingt now 31", "source": "builtin"}
+{"raw": "say euh vingt vingt now 41", "normalized": "say vingt now 41", "source": "builtin"}
+{"raw": "say euh vingt vingt now 51", "normalized": "say vingt now 51", "source": "builtin"}
+{"raw": "say euh vingt vingt now 61", "normalized": "say vingt now 61", "source": "builtin"}
+{"raw": "say genre cent cent now 19", "normalized": "say cent now 19", "source": "builtin"}
+{"raw": "say genre cent cent now 29", "normalized": "say cent now 29", "source": "builtin"}
+{"raw": "say genre cent cent now 39", "normalized": "say cent now 39", "source": "builtin"}
+{"raw": "say genre cent cent now 49", "normalized": "say cent now 49", "source": "builtin"}
+{"raw": "say genre cent cent now 59", "normalized": "say cent now 59", "source": "builtin"}
+{"raw": "say genre cent cent now 69", "normalized": "say cent now 69", "source": "builtin"}
+{"raw": "say genre cent cent now 9", "normalized": "say cent now 9", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 14", "normalized": "say cinquante now 14", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 24", "normalized": "say cinquante now 24", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 34", "normalized": "say cinquante now 34", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 4", "normalized": "say cinquante now 4", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 44", "normalized": "say cinquante now 44", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 54", "normalized": "say cinquante now 54", "source": "builtin"}
+{"raw": "say genre cinquante cinquante now 64", "normalized": "say cinquante now 64", "source": "builtin"}
+{"raw": "say genre dix dix now 10", "normalized": "say dix now 10", "source": "builtin"}
+{"raw": "say genre dix dix now 20", "normalized": "say dix now 20", "source": "builtin"}
+{"raw": "say genre dix dix now 30", "normalized": "say dix now 30", "source": "builtin"}
+{"raw": "say genre dix dix now 40", "normalized": "say dix now 40", "source": "builtin"}
+{"raw": "say genre dix dix now 50", "normalized": "say dix now 50", "source": "builtin"}
+{"raw": "say genre dix dix now 60", "normalized": "say dix now 60", "source": "builtin"}
+{"raw": "say genre quarante quarante now 13", "normalized": "say quarante now 13", "source": "builtin"}
+{"raw": "say genre quarante quarante now 23", "normalized": "say quarante now 23", "source": "builtin"}
+{"raw": "say genre quarante quarante now 3", "normalized": "say quarante now 3", "source": "builtin"}
+{"raw": "say genre quarante quarante now 33", "normalized": "say quarante now 33", "source": "builtin"}
+{"raw": "say genre quarante quarante now 43", "normalized": "say quarante now 43", "source": "builtin"}
+{"raw": "say genre quarante quarante now 53", "normalized": "say quarante now 53", "source": "builtin"}
+{"raw": "say genre quarante quarante now 63", "normalized": "say quarante now 63", "source": "builtin"}
+{"raw": "say genre soixante soixante now 15", "normalized": "say soixante now 15", "source": "builtin"}
+{"raw": "say genre soixante soixante now 25", "normalized": "say soixante now 25", "source": "builtin"}
+{"raw": "say genre soixante soixante now 35", "normalized": "say soixante now 35", "source": "builtin"}
+{"raw": "say genre soixante soixante now 45", "normalized": "say soixante now 45", "source": "builtin"}
+{"raw": "say genre soixante soixante now 5", "normalized": "say soixante now 5", "source": "builtin"}
+{"raw": "say genre soixante soixante now 55", "normalized": "say soixante now 55", "source": "builtin"}
+{"raw": "say genre soixante soixante now 65", "normalized": "say soixante now 65", "source": "builtin"}
+{"raw": "say genre trente trente now 12", "normalized": "say trente now 12", "source": "builtin"}
+{"raw": "say genre trente trente now 2", "normalized": "say trente now 2", "source": "builtin"}
+{"raw": "say genre trente trente now 22", "normalized": "say trente now 22", "source": "builtin"}
+{"raw": "say genre trente trente now 32", "normalized": "say trente now 32", "source": "builtin"}
+{"raw": "say genre trente trente now 42", "normalized": "say trente now 42", "source": "builtin"}
+{"raw": "say genre trente trente now 52", "normalized": "say trente now 52", "source": "builtin"}
+{"raw": "say genre trente trente now 62", "normalized": "say trente now 62", "source": "builtin"}
+{"raw": "say genre vingt vingt now 1", "normalized": "say vingt now 1", "source": "builtin"}
+{"raw": "say genre vingt vingt now 11", "normalized": "say vingt now 11", "source": "builtin"}
+{"raw": "say genre vingt vingt now 21", "normalized": "say vingt now 21", "source": "builtin"}
+{"raw": "say genre vingt vingt now 31", "normalized": "say vingt now 31", "source": "builtin"}
+{"raw": "say genre vingt vingt now 41", "normalized": "say vingt now 41", "source": "builtin"}
+{"raw": "say genre vingt vingt now 51", "normalized": "say vingt now 51", "source": "builtin"}
+{"raw": "say genre vingt vingt now 61", "normalized": "say vingt now 61", "source": "builtin"}
+{"raw": "say tu vois cent cent now 19", "normalized": "say cent now 19", "source": "builtin"}
+{"raw": "say tu vois cent cent now 29", "normalized": "say cent now 29", "source": "builtin"}
+{"raw": "say tu vois cent cent now 39", "normalized": "say cent now 39", "source": "builtin"}
+{"raw": "say tu vois cent cent now 49", "normalized": "say cent now 49", "source": "builtin"}
+{"raw": "say tu vois cent cent now 59", "normalized": "say cent now 59", "source": "builtin"}
+{"raw": "say tu vois cent cent now 69", "normalized": "say cent now 69", "source": "builtin"}
+{"raw": "say tu vois cent cent now 9", "normalized": "say cent now 9", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 14", "normalized": "say cinquante now 14", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 24", "normalized": "say cinquante now 24", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 34", "normalized": "say cinquante now 34", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 4", "normalized": "say cinquante now 4", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 44", "normalized": "say cinquante now 44", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 54", "normalized": "say cinquante now 54", "source": "builtin"}
+{"raw": "say tu vois cinquante cinquante now 64", "normalized": "say cinquante now 64", "source": "builtin"}
+{"raw": "say tu vois dix dix now 10", "normalized": "say dix now 10", "source": "builtin"}
+{"raw": "say tu vois dix dix now 20", "normalized": "say dix now 20", "source": "builtin"}
+{"raw": "say tu vois dix dix now 30", "normalized": "say dix now 30", "source": "builtin"}
+{"raw": "say tu vois dix dix now 40", "normalized": "say dix now 40", "source": "builtin"}
+{"raw": "say tu vois dix dix now 50", "normalized": "say dix now 50", "source": "builtin"}
+{"raw": "say tu vois dix dix now 60", "normalized": "say dix now 60", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 17", "normalized": "say huitante now 17", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 27", "normalized": "say huitante now 27", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 37", "normalized": "say huitante now 37", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 47", "normalized": "say huitante now 47", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 57", "normalized": "say huitante now 57", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 67", "normalized": "say huitante now 67", "source": "builtin"}
+{"raw": "say tu vois huitante huitante now 7", "normalized": "say huitante now 7", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 18", "normalized": "say nonante now 18", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 28", "normalized": "say nonante now 28", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 38", "normalized": "say nonante now 38", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 48", "normalized": "say nonante now 48", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 58", "normalized": "say nonante now 58", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 68", "normalized": "say nonante now 68", "source": "builtin"}
+{"raw": "say tu vois nonante nonante now 8", "normalized": "say nonante now 8", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 13", "normalized": "say quarante now 13", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 23", "normalized": "say quarante now 23", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 3", "normalized": "say quarante now 3", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 33", "normalized": "say quarante now 33", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 43", "normalized": "say quarante now 43", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 53", "normalized": "say quarante now 53", "source": "builtin"}
+{"raw": "say tu vois quarante quarante now 63", "normalized": "say quarante now 63", "source": "builtin"}
+{"raw": "say tu vois septante septante now 16", "normalized": "say septante now 16", "source": "builtin"}
+{"raw": "say tu vois septante septante now 26", "normalized": "say septante now 26", "source": "builtin"}
+{"raw": "say tu vois septante septante now 36", "normalized": "say septante now 36", "source": "builtin"}
+{"raw": "say tu vois septante septante now 46", "normalized": "say septante now 46", "source": "builtin"}
+{"raw": "say tu vois septante septante now 56", "normalized": "say septante now 56", "source": "builtin"}
+{"raw": "say tu vois septante septante now 6", "normalized": "say septante now 6", "source": "builtin"}
+{"raw": "say tu vois septante septante now 66", "normalized": "say septante now 66", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 15", "normalized": "say soixante now 15", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 25", "normalized": "say soixante now 25", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 35", "normalized": "say soixante now 35", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 45", "normalized": "say soixante now 45", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 5", "normalized": "say soixante now 5", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 55", "normalized": "say soixante now 55", "source": "builtin"}
+{"raw": "say tu vois soixante soixante now 65", "normalized": "say soixante now 65", "source": "builtin"}
+{"raw": "say tu vois trente trente now 12", "normalized": "say trente now 12", "source": "builtin"}
+{"raw": "say tu vois trente trente now 2", "normalized": "say trente now 2", "source": "builtin"}
+{"raw": "say tu vois trente trente now 22", "normalized": "say trente now 22", "source": "builtin"}
+{"raw": "say tu vois trente trente now 32", "normalized": "say trente now 32", "source": "builtin"}
+{"raw": "say tu vois trente trente now 42", "normalized": "say trente now 42", "source": "builtin"}
+{"raw": "say tu vois trente trente now 52", "normalized": "say trente now 52", "source": "builtin"}
+{"raw": "say tu vois trente trente now 62", "normalized": "say trente now 62", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 1", "normalized": "say vingt now 1", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 11", "normalized": "say vingt now 11", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 21", "normalized": "say vingt now 21", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 31", "normalized": "say vingt now 31", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 41", "normalized": "say vingt now 41", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 51", "normalized": "say vingt now 51", "source": "builtin"}
+{"raw": "say tu vois vingt vingt now 61", "normalized": "say vingt now 61", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 19", "normalized": "cent item 19", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 29", "normalized": "cent item 29", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 39", "normalized": "cent item 39", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 49", "normalized": "cent item 49", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 59", "normalized": "cent item 59", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 69", "normalized": "cent item 69", "source": "builtin"}
+{"raw": "tu vois tu vois cent item 9", "normalized": "cent item 9", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 14", "normalized": "cinquante item 14", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 24", "normalized": "cinquante item 24", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 34", "normalized": "cinquante item 34", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 4", "normalized": "cinquante item 4", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 44", "normalized": "cinquante item 44", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 54", "normalized": "cinquante item 54", "source": "builtin"}
+{"raw": "tu vois tu vois cinquante item 64", "normalized": "cinquante item 64", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 10", "normalized": "dix item 10", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 20", "normalized": "dix item 20", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 30", "normalized": "dix item 30", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 40", "normalized": "dix item 40", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 50", "normalized": "dix item 50", "source": "builtin"}
+{"raw": "tu vois tu vois dix item 60", "normalized": "dix item 60", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 17", "normalized": "huitante item 17", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 27", "normalized": "huitante item 27", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 37", "normalized": "huitante item 37", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 47", "normalized": "huitante item 47", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 57", "normalized": "huitante item 57", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 67", "normalized": "huitante item 67", "source": "builtin"}
+{"raw": "tu vois tu vois huitante item 7", "normalized": "huitante item 7", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 18", "normalized": "nonante item 18", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 28", "normalized": "nonante item 28", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 38", "normalized": "nonante item 38", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 48", "normalized": "nonante item 48", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 58", "normalized": "nonante item 58", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 68", "normalized": "nonante item 68", "source": "builtin"}
+{"raw": "tu vois tu vois nonante item 8", "normalized": "nonante item 8", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 13", "normalized": "quarante item 13", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 23", "normalized": "quarante item 23", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 3", "normalized": "quarante item 3", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 33", "normalized": "quarante item 33", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 43", "normalized": "quarante item 43", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 53", "normalized": "quarante item 53", "source": "builtin"}
+{"raw": "tu vois tu vois quarante item 63", "normalized": "quarante item 63", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 16", "normalized": "septante item 16", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 26", "normalized": "septante item 26", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 36", "normalized": "septante item 36", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 46", "normalized": "septante item 46", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 56", "normalized": "septante item 56", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 6", "normalized": "septante item 6", "source": "builtin"}
+{"raw": "tu vois tu vois septante item 66", "normalized": "septante item 66", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 15", "normalized": "soixante item 15", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 25", "normalized": "soixante item 25", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 35", "normalized": "soixante item 35", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 45", "normalized": "soixante item 45", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 5", "normalized": "soixante item 5", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 55", "normalized": "soixante item 55", "source": "builtin"}
+{"raw": "tu vois tu vois soixante item 65", "normalized": "soixante item 65", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 12", "normalized": "trente item 12", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 2", "normalized": "trente item 2", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 22", "normalized": "trente item 22", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 32", "normalized": "trente item 32", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 42", "normalized": "trente item 42", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 52", "normalized": "trente item 52", "source": "builtin"}
+{"raw": "tu vois tu vois trente item 62", "normalized": "trente item 62", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 1", "normalized": "vingt item 1", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 11", "normalized": "vingt item 11", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 21", "normalized": "vingt item 21", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 31", "normalized": "vingt item 31", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 41", "normalized": "vingt item 41", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 51", "normalized": "vingt item 51", "source": "builtin"}
+{"raw": "tu vois tu vois vingt item 61", "normalized": "vingt item 61", "source": "builtin"}

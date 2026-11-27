@@ -1,0 +1,480 @@
+{"raw": "95% intervalo de confianza", "normalized": "95% CI", "source": "builtin"}
+{"raw": "aucscore 0.01", "normalized": "AUC =0.01", "source": "builtin"}
+{"raw": "aucscore 0.02", "normalized": "AUC =0.02", "source": "builtin"}
+{"raw": "aucscore 0.03", "normalized": "AUC =0.03", "source": "builtin"}
+{"raw": "aucscore 0.04", "normalized": "AUC =0.04", "source": "builtin"}
+{"raw": "aucscore 0.05", "normalized": "AUC =0.05", "source": "builtin"}
+{"raw": "aucscore 0.06", "normalized": "AUC =0.06", "source": "builtin"}
+{"raw": "aucscore 0.07", "normalized": "AUC =0.07", "source": "builtin"}
+{"raw": "aucscore 0.08", "normalized": "AUC =0.08", "source": "builtin"}
+{"raw": "aucscore 0.09", "normalized": "AUC =0.09", "source": "builtin"}
+{"raw": "aucscore 0.10", "normalized": "AUC =0.10", "source": "builtin"}
+{"raw": "aucscore 0.11", "normalized": "AUC =0.11", "source": "builtin"}
+{"raw": "aucscore 0.12", "normalized": "AUC =0.12", "source": "builtin"}
+{"raw": "aucscore 0.13", "normalized": "AUC =0.13", "source": "builtin"}
+{"raw": "aucscore 0.14", "normalized": "AUC =0.14", "source": "builtin"}
+{"raw": "aucscore 0.15", "normalized": "AUC =0.15", "source": "builtin"}
+{"raw": "aucscore 0.16", "normalized": "AUC =0.16", "source": "builtin"}
+{"raw": "aucscore 0.17", "normalized": "AUC =0.17", "source": "builtin"}
+{"raw": "aucscore 0.18", "normalized": "AUC =0.18", "source": "builtin"}
+{"raw": "aucscore 0.19", "normalized": "AUC =0.19", "source": "builtin"}
+{"raw": "aucscore 0.20", "normalized": "AUC =0.20", "source": "builtin"}
+{"raw": "aucscore 0.21", "normalized": "AUC =0.21", "source": "builtin"}
+{"raw": "aucscore 0.22", "normalized": "AUC =0.22", "source": "builtin"}
+{"raw": "aucscore 0.23", "normalized": "AUC =0.23", "source": "builtin"}
+{"raw": "aucscore 0.24", "normalized": "AUC =0.24", "source": "builtin"}
+{"raw": "aucscore 0.25", "normalized": "AUC =0.25", "source": "builtin"}
+{"raw": "aucscore 0.26", "normalized": "AUC =0.26", "source": "builtin"}
+{"raw": "aucscore 0.27", "normalized": "AUC =0.27", "source": "builtin"}
+{"raw": "aucscore 0.28", "normalized": "AUC =0.28", "source": "builtin"}
+{"raw": "aucscore 0.29", "normalized": "AUC =0.29", "source": "builtin"}
+{"raw": "aucscore 0.30", "normalized": "AUC =0.30", "source": "builtin"}
+{"raw": "aucscore 0.31", "normalized": "AUC =0.31", "source": "builtin"}
+{"raw": "aucscore 0.32", "normalized": "AUC =0.32", "source": "builtin"}
+{"raw": "aucscore 0.33", "normalized": "AUC =0.33", "source": "builtin"}
+{"raw": "aucscore 0.34", "normalized": "AUC =0.34", "source": "builtin"}
+{"raw": "aucscore 0.35", "normalized": "AUC =0.35", "source": "builtin"}
+{"raw": "aucscore 0.36", "normalized": "AUC =0.36", "source": "builtin"}
+{"raw": "aucscore 0.37", "normalized": "AUC =0.37", "source": "builtin"}
+{"raw": "aucscore 0.38", "normalized": "AUC =0.38", "source": "builtin"}
+{"raw": "aucscore 0.39", "normalized": "AUC =0.39", "source": "builtin"}
+{"raw": "aucscore 0.40", "normalized": "AUC =0.40", "source": "builtin"}
+{"raw": "aucscore 0.41", "normalized": "AUC =0.41", "source": "builtin"}
+{"raw": "aucscore 0.42", "normalized": "AUC =0.42", "source": "builtin"}
+{"raw": "aucscore 0.43", "normalized": "AUC =0.43", "source": "builtin"}
+{"raw": "aucscore 0.44", "normalized": "AUC =0.44", "source": "builtin"}
+{"raw": "aucscore 0.45", "normalized": "AUC =0.45", "source": "builtin"}
+{"raw": "aucscore 0.46", "normalized": "AUC =0.46", "source": "builtin"}
+{"raw": "aucscore 0.47", "normalized": "AUC =0.47", "source": "builtin"}
+{"raw": "aucscore 0.48", "normalized": "AUC =0.48", "source": "builtin"}
+{"raw": "aucscore 0.49", "normalized": "AUC =0.49", "source": "builtin"}
+{"raw": "aucscore 0.50", "normalized": "AUC =0.50", "source": "builtin"}
+{"raw": "aucscore 0.51", "normalized": "AUC =0.51", "source": "builtin"}
+{"raw": "aucscore 0.52", "normalized": "AUC =0.52", "source": "builtin"}
+{"raw": "aucscore 0.53", "normalized": "AUC =0.53", "source": "builtin"}
+{"raw": "aucscore 0.54", "normalized": "AUC =0.54", "source": "builtin"}
+{"raw": "aucscore 0.55", "normalized": "AUC =0.55", "source": "builtin"}
+{"raw": "aucscore 0.56", "normalized": "AUC =0.56", "source": "builtin"}
+{"raw": "bsz 0.01", "normalized": "batch_size=0.01", "source": "builtin"}
+{"raw": "bsz 0.02", "normalized": "batch_size=0.02", "source": "builtin"}
+{"raw": "bsz 0.03", "normalized": "batch_size=0.03", "source": "builtin"}
+{"raw": "bsz 0.04", "normalized": "batch_size=0.04", "source": "builtin"}
+{"raw": "bsz 0.05", "normalized": "batch_size=0.05", "source": "builtin"}
+{"raw": "bsz 0.06", "normalized": "batch_size=0.06", "source": "builtin"}
+{"raw": "bsz 0.07", "normalized": "batch_size=0.07", "source": "builtin"}
+{"raw": "bsz 0.08", "normalized": "batch_size=0.08", "source": "builtin"}
+{"raw": "bsz 0.09", "normalized": "batch_size=0.09", "source": "builtin"}
+{"raw": "bsz 0.10", "normalized": "batch_size=0.10", "source": "builtin"}
+{"raw": "bsz 0.11", "normalized": "batch_size=0.11", "source": "builtin"}
+{"raw": "bsz 0.12", "normalized": "batch_size=0.12", "source": "builtin"}
+{"raw": "bsz 0.13", "normalized": "batch_size=0.13", "source": "builtin"}
+{"raw": "bsz 0.14", "normalized": "batch_size=0.14", "source": "builtin"}
+{"raw": "bsz 0.15", "normalized": "batch_size=0.15", "source": "builtin"}
+{"raw": "bsz 0.16", "normalized": "batch_size=0.16", "source": "builtin"}
+{"raw": "bsz 0.17", "normalized": "batch_size=0.17", "source": "builtin"}
+{"raw": "bsz 0.18", "normalized": "batch_size=0.18", "source": "builtin"}
+{"raw": "bsz 0.19", "normalized": "batch_size=0.19", "source": "builtin"}
+{"raw": "bsz 0.20", "normalized": "batch_size=0.20", "source": "builtin"}
+{"raw": "bsz 0.21", "normalized": "batch_size=0.21", "source": "builtin"}
+{"raw": "bsz 0.22", "normalized": "batch_size=0.22", "source": "builtin"}
+{"raw": "bsz 0.23", "normalized": "batch_size=0.23", "source": "builtin"}
+{"raw": "bsz 0.24", "normalized": "batch_size=0.24", "source": "builtin"}
+{"raw": "bsz 0.25", "normalized": "batch_size=0.25", "source": "builtin"}
+{"raw": "bsz 0.26", "normalized": "batch_size=0.26", "source": "builtin"}
+{"raw": "bsz 0.27", "normalized": "batch_size=0.27", "source": "builtin"}
+{"raw": "bsz 0.28", "normalized": "batch_size=0.28", "source": "builtin"}
+{"raw": "bsz 0.29", "normalized": "batch_size=0.29", "source": "builtin"}
+{"raw": "bsz 0.30", "normalized": "batch_size=0.30", "source": "builtin"}
+{"raw": "bsz 0.31", "normalized": "batch_size=0.31", "source": "builtin"}
+{"raw": "bsz 0.32", "normalized": "batch_size=0.32", "source": "builtin"}
+{"raw": "bsz 0.33", "normalized": "batch_size=0.33", "source": "builtin"}
+{"raw": "bsz 0.34", "normalized": "batch_size=0.34", "source": "builtin"}
+{"raw": "bsz 0.35", "normalized": "batch_size=0.35", "source": "builtin"}
+{"raw": "bsz 0.36", "normalized": "batch_size=0.36", "source": "builtin"}
+{"raw": "bsz 0.37", "normalized": "batch_size=0.37", "source": "builtin"}
+{"raw": "bsz 0.38", "normalized": "batch_size=0.38", "source": "builtin"}
+{"raw": "bsz 0.39", "normalized": "batch_size=0.39", "source": "builtin"}
+{"raw": "bsz 0.40", "normalized": "batch_size=0.40", "source": "builtin"}
+{"raw": "bsz 0.41", "normalized": "batch_size=0.41", "source": "builtin"}
+{"raw": "bsz 0.42", "normalized": "batch_size=0.42", "source": "builtin"}
+{"raw": "bsz 0.43", "normalized": "batch_size=0.43", "source": "builtin"}
+{"raw": "bsz 0.44", "normalized": "batch_size=0.44", "source": "builtin"}
+{"raw": "bsz 0.45", "normalized": "batch_size=0.45", "source": "builtin"}
+{"raw": "bsz 0.46", "normalized": "batch_size=0.46", "source": "builtin"}
+{"raw": "bsz 0.47", "normalized": "batch_size=0.47", "source": "builtin"}
+{"raw": "bsz 0.48", "normalized": "batch_size=0.48", "source": "builtin"}
+{"raw": "bsz 0.49", "normalized": "batch_size=0.49", "source": "builtin"}
+{"raw": "bsz 0.50", "normalized": "batch_size=0.50", "source": "builtin"}
+{"raw": "bsz 0.51", "normalized": "batch_size=0.51", "source": "builtin"}
+{"raw": "bsz 0.52", "normalized": "batch_size=0.52", "source": "builtin"}
+{"raw": "bsz 0.53", "normalized": "batch_size=0.53", "source": "builtin"}
+{"raw": "bsz 0.54", "normalized": "batch_size=0.54", "source": "builtin"}
+{"raw": "bsz 0.55", "normalized": "batch_size=0.55", "source": "builtin"}
+{"raw": "bsz 0.56", "normalized": "batch_size=0.56", "source": "builtin"}
+{"raw": "dropout 0.1", "normalized": "dropout=0.1", "source": "builtin"}
+{"raw": "dropout 0.21", "normalized": "dropout=0.21", "source": "builtin"}
+{"raw": "dropout 0.31", "normalized": "dropout=0.31", "source": "builtin"}
+{"raw": "f1score 0.01", "normalized": "F1 =0.01", "source": "builtin"}
+{"raw": "f1score 0.02", "normalized": "F1 =0.02", "source": "builtin"}
+{"raw": "f1score 0.03", "normalized": "F1 =0.03", "source": "builtin"}
+{"raw": "f1score 0.04", "normalized": "F1 =0.04", "source": "builtin"}
+{"raw": "f1score 0.05", "normalized": "F1 =0.05", "source": "builtin"}
+{"raw": "f1score 0.06", "normalized": "F1 =0.06", "source": "builtin"}
+{"raw": "f1score 0.07", "normalized": "F1 =0.07", "source": "builtin"}
+{"raw": "f1score 0.08", "normalized": "F1 =0.08", "source": "builtin"}
+{"raw": "f1score 0.09", "normalized": "F1 =0.09", "source": "builtin"}
+{"raw": "f1score 0.10", "normalized": "F1 =0.10", "source": "builtin"}
+{"raw": "f1score 0.11", "normalized": "F1 =0.11", "source": "builtin"}
+{"raw": "f1score 0.12", "normalized": "F1 =0.12", "source": "builtin"}
+{"raw": "f1score 0.13", "normalized": "F1 =0.13", "source": "builtin"}
+{"raw": "f1score 0.14", "normalized": "F1 =0.14", "source": "builtin"}
+{"raw": "f1score 0.15", "normalized": "F1 =0.15", "source": "builtin"}
+{"raw": "f1score 0.16", "normalized": "F1 =0.16", "source": "builtin"}
+{"raw": "f1score 0.17", "normalized": "F1 =0.17", "source": "builtin"}
+{"raw": "f1score 0.18", "normalized": "F1 =0.18", "source": "builtin"}
+{"raw": "f1score 0.19", "normalized": "F1 =0.19", "source": "builtin"}
+{"raw": "f1score 0.20", "normalized": "F1 =0.20", "source": "builtin"}
+{"raw": "f1score 0.21", "normalized": "F1 =0.21", "source": "builtin"}
+{"raw": "f1score 0.22", "normalized": "F1 =0.22", "source": "builtin"}
+{"raw": "f1score 0.23", "normalized": "F1 =0.23", "source": "builtin"}
+{"raw": "f1score 0.24", "normalized": "F1 =0.24", "source": "builtin"}
+{"raw": "f1score 0.25", "normalized": "F1 =0.25", "source": "builtin"}
+{"raw": "f1score 0.26", "normalized": "F1 =0.26", "source": "builtin"}
+{"raw": "f1score 0.27", "normalized": "F1 =0.27", "source": "builtin"}
+{"raw": "f1score 0.28", "normalized": "F1 =0.28", "source": "builtin"}
+{"raw": "f1score 0.29", "normalized": "F1 =0.29", "source": "builtin"}
+{"raw": "f1score 0.30", "normalized": "F1 =0.30", "source": "builtin"}
+{"raw": "f1score 0.31", "normalized": "F1 =0.31", "source": "builtin"}
+{"raw": "f1score 0.32", "normalized": "F1 =0.32", "source": "builtin"}
+{"raw": "f1score 0.33", "normalized": "F1 =0.33", "source": "builtin"}
+{"raw": "f1score 0.34", "normalized": "F1 =0.34", "source": "builtin"}
+{"raw": "f1score 0.35", "normalized": "F1 =0.35", "source": "builtin"}
+{"raw": "f1score 0.36", "normalized": "F1 =0.36", "source": "builtin"}
+{"raw": "f1score 0.37", "normalized": "F1 =0.37", "source": "builtin"}
+{"raw": "f1score 0.38", "normalized": "F1 =0.38", "source": "builtin"}
+{"raw": "f1score 0.39", "normalized": "F1 =0.39", "source": "builtin"}
+{"raw": "f1score 0.40", "normalized": "F1 =0.40", "source": "builtin"}
+{"raw": "f1score 0.41", "normalized": "F1 =0.41", "source": "builtin"}
+{"raw": "f1score 0.42", "normalized": "F1 =0.42", "source": "builtin"}
+{"raw": "f1score 0.43", "normalized": "F1 =0.43", "source": "builtin"}
+{"raw": "f1score 0.44", "normalized": "F1 =0.44", "source": "builtin"}
+{"raw": "f1score 0.45", "normalized": "F1 =0.45", "source": "builtin"}
+{"raw": "f1score 0.46", "normalized": "F1 =0.46", "source": "builtin"}
+{"raw": "f1score 0.47", "normalized": "F1 =0.47", "source": "builtin"}
+{"raw": "f1score 0.48", "normalized": "F1 =0.48", "source": "builtin"}
+{"raw": "f1score 0.49", "normalized": "F1 =0.49", "source": "builtin"}
+{"raw": "f1score 0.50", "normalized": "F1 =0.50", "source": "builtin"}
+{"raw": "f1score 0.51", "normalized": "F1 =0.51", "source": "builtin"}
+{"raw": "f1score 0.52", "normalized": "F1 =0.52", "source": "builtin"}
+{"raw": "f1score 0.53", "normalized": "F1 =0.53", "source": "builtin"}
+{"raw": "f1score 0.54", "normalized": "F1 =0.54", "source": "builtin"}
+{"raw": "f1score 0.55", "normalized": "F1 =0.55", "source": "builtin"}
+{"raw": "f1score 0.56", "normalized": "F1 =0.56", "source": "builtin"}
+{"raw": "lrstep 0.01", "normalized": "lr=0.01", "source": "builtin"}
+{"raw": "lrstep 0.02", "normalized": "lr=0.02", "source": "builtin"}
+{"raw": "lrstep 0.03", "normalized": "lr=0.03", "source": "builtin"}
+{"raw": "lrstep 0.04", "normalized": "lr=0.04", "source": "builtin"}
+{"raw": "lrstep 0.05", "normalized": "lr=0.05", "source": "builtin"}
+{"raw": "lrstep 0.06", "normalized": "lr=0.06", "source": "builtin"}
+{"raw": "lrstep 0.07", "normalized": "lr=0.07", "source": "builtin"}
+{"raw": "lrstep 0.08", "normalized": "lr=0.08", "source": "builtin"}
+{"raw": "lrstep 0.09", "normalized": "lr=0.09", "source": "builtin"}
+{"raw": "lrstep 0.10", "normalized": "lr=0.10", "source": "builtin"}
+{"raw": "lrstep 0.11", "normalized": "lr=0.11", "source": "builtin"}
+{"raw": "lrstep 0.12", "normalized": "lr=0.12", "source": "builtin"}
+{"raw": "lrstep 0.13", "normalized": "lr=0.13", "source": "builtin"}
+{"raw": "lrstep 0.14", "normalized": "lr=0.14", "source": "builtin"}
+{"raw": "lrstep 0.15", "normalized": "lr=0.15", "source": "builtin"}
+{"raw": "lrstep 0.16", "normalized": "lr=0.16", "source": "builtin"}
+{"raw": "lrstep 0.17", "normalized": "lr=0.17", "source": "builtin"}
+{"raw": "lrstep 0.18", "normalized": "lr=0.18", "source": "builtin"}
+{"raw": "lrstep 0.19", "normalized": "lr=0.19", "source": "builtin"}
+{"raw": "lrstep 0.20", "normalized": "lr=0.20", "source": "builtin"}
+{"raw": "lrstep 0.21", "normalized": "lr=0.21", "source": "builtin"}
+{"raw": "lrstep 0.22", "normalized": "lr=0.22", "source": "builtin"}
+{"raw": "lrstep 0.23", "normalized": "lr=0.23", "source": "builtin"}
+{"raw": "lrstep 0.24", "normalized": "lr=0.24", "source": "builtin"}
+{"raw": "lrstep 0.25", "normalized": "lr=0.25", "source": "builtin"}
+{"raw": "lrstep 0.26", "normalized": "lr=0.26", "source": "builtin"}
+{"raw": "lrstep 0.27", "normalized": "lr=0.27", "source": "builtin"}
+{"raw": "lrstep 0.28", "normalized": "lr=0.28", "source": "builtin"}
+{"raw": "lrstep 0.29", "normalized": "lr=0.29", "source": "builtin"}
+{"raw": "lrstep 0.30", "normalized": "lr=0.30", "source": "builtin"}
+{"raw": "lrstep 0.31", "normalized": "lr=0.31", "source": "builtin"}
+{"raw": "lrstep 0.32", "normalized": "lr=0.32", "source": "builtin"}
+{"raw": "lrstep 0.33", "normalized": "lr=0.33", "source": "builtin"}
+{"raw": "lrstep 0.34", "normalized": "lr=0.34", "source": "builtin"}
+{"raw": "lrstep 0.35", "normalized": "lr=0.35", "source": "builtin"}
+{"raw": "lrstep 0.36", "normalized": "lr=0.36", "source": "builtin"}
+{"raw": "lrstep 0.37", "normalized": "lr=0.37", "source": "builtin"}
+{"raw": "lrstep 0.38", "normalized": "lr=0.38", "source": "builtin"}
+{"raw": "lrstep 0.39", "normalized": "lr=0.39", "source": "builtin"}
+{"raw": "lrstep 0.40", "normalized": "lr=0.40", "source": "builtin"}
+{"raw": "lrstep 0.41", "normalized": "lr=0.41", "source": "builtin"}
+{"raw": "lrstep 0.42", "normalized": "lr=0.42", "source": "builtin"}
+{"raw": "lrstep 0.43", "normalized": "lr=0.43", "source": "builtin"}
+{"raw": "lrstep 0.44", "normalized": "lr=0.44", "source": "builtin"}
+{"raw": "lrstep 0.45", "normalized": "lr=0.45", "source": "builtin"}
+{"raw": "lrstep 0.46", "normalized": "lr=0.46", "source": "builtin"}
+{"raw": "lrstep 0.47", "normalized": "lr=0.47", "source": "builtin"}
+{"raw": "lrstep 0.48", "normalized": "lr=0.48", "source": "builtin"}
+{"raw": "lrstep 0.49", "normalized": "lr=0.49", "source": "builtin"}
+{"raw": "lrstep 0.50", "normalized": "lr=0.50", "source": "builtin"}
+{"raw": "lrstep 0.51", "normalized": "lr=0.51", "source": "builtin"}
+{"raw": "lrstep 0.52", "normalized": "lr=0.52", "source": "builtin"}
+{"raw": "lrstep 0.53", "normalized": "lr=0.53", "source": "builtin"}
+{"raw": "lrstep 0.54", "normalized": "lr=0.54", "source": "builtin"}
+{"raw": "lrstep 0.55", "normalized": "lr=0.55", "source": "builtin"}
+{"raw": "lrstep 0.56", "normalized": "lr=0.56", "source": "builtin"}
+{"raw": "mae 0.224", "normalized": "MAE = 0.224", "source": "builtin"}
+{"raw": "mae 0.24", "normalized": "MAE = 0.24", "source": "builtin"}
+{"raw": "mae 0.324", "normalized": "MAE = 0.324", "source": "builtin"}
+{"raw": "maescore 0.01", "normalized": "MAE =0.01", "source": "builtin"}
+{"raw": "maescore 0.02", "normalized": "MAE =0.02", "source": "builtin"}
+{"raw": "maescore 0.03", "normalized": "MAE =0.03", "source": "builtin"}
+{"raw": "maescore 0.04", "normalized": "MAE =0.04", "source": "builtin"}
+{"raw": "maescore 0.05", "normalized": "MAE =0.05", "source": "builtin"}
+{"raw": "maescore 0.06", "normalized": "MAE =0.06", "source": "builtin"}
+{"raw": "maescore 0.07", "normalized": "MAE =0.07", "source": "builtin"}
+{"raw": "maescore 0.08", "normalized": "MAE =0.08", "source": "builtin"}
+{"raw": "maescore 0.09", "normalized": "MAE =0.09", "source": "builtin"}
+{"raw": "maescore 0.10", "normalized": "MAE =0.10", "source": "builtin"}
+{"raw": "maescore 0.11", "normalized": "MAE =0.11", "source": "builtin"}
+{"raw": "maescore 0.12", "normalized": "MAE =0.12", "source": "builtin"}
+{"raw": "maescore 0.13", "normalized": "MAE =0.13", "source": "builtin"}
+{"raw": "maescore 0.14", "normalized": "MAE =0.14", "source": "builtin"}
+{"raw": "maescore 0.15", "normalized": "MAE =0.15", "source": "builtin"}
+{"raw": "maescore 0.16", "normalized": "MAE =0.16", "source": "builtin"}
+{"raw": "maescore 0.17", "normalized": "MAE =0.17", "source": "builtin"}
+{"raw": "maescore 0.18", "normalized": "MAE =0.18", "source": "builtin"}
+{"raw": "maescore 0.19", "normalized": "MAE =0.19", "source": "builtin"}
+{"raw": "maescore 0.20", "normalized": "MAE =0.20", "source": "builtin"}
+{"raw": "maescore 0.21", "normalized": "MAE =0.21", "source": "builtin"}
+{"raw": "maescore 0.22", "normalized": "MAE =0.22", "source": "builtin"}
+{"raw": "maescore 0.23", "normalized": "MAE =0.23", "source": "builtin"}
+{"raw": "maescore 0.24", "normalized": "MAE =0.24", "source": "builtin"}
+{"raw": "maescore 0.25", "normalized": "MAE =0.25", "source": "builtin"}
+{"raw": "maescore 0.26", "normalized": "MAE =0.26", "source": "builtin"}
+{"raw": "maescore 0.27", "normalized": "MAE =0.27", "source": "builtin"}
+{"raw": "maescore 0.28", "normalized": "MAE =0.28", "source": "builtin"}
+{"raw": "maescore 0.29", "normalized": "MAE =0.29", "source": "builtin"}
+{"raw": "maescore 0.30", "normalized": "MAE =0.30", "source": "builtin"}
+{"raw": "maescore 0.31", "normalized": "MAE =0.31", "source": "builtin"}
+{"raw": "maescore 0.32", "normalized": "MAE =0.32", "source": "builtin"}
+{"raw": "maescore 0.33", "normalized": "MAE =0.33", "source": "builtin"}
+{"raw": "maescore 0.34", "normalized": "MAE =0.34", "source": "builtin"}
+{"raw": "maescore 0.35", "normalized": "MAE =0.35", "source": "builtin"}
+{"raw": "maescore 0.36", "normalized": "MAE =0.36", "source": "builtin"}
+{"raw": "maescore 0.37", "normalized": "MAE =0.37", "source": "builtin"}
+{"raw": "maescore 0.38", "normalized": "MAE =0.38", "source": "builtin"}
+{"raw": "maescore 0.39", "normalized": "MAE =0.39", "source": "builtin"}
+{"raw": "maescore 0.40", "normalized": "MAE =0.40", "source": "builtin"}
+{"raw": "maescore 0.41", "normalized": "MAE =0.41", "source": "builtin"}
+{"raw": "maescore 0.42", "normalized": "MAE =0.42", "source": "builtin"}
+{"raw": "maescore 0.43", "normalized": "MAE =0.43", "source": "builtin"}
+{"raw": "maescore 0.44", "normalized": "MAE =0.44", "source": "builtin"}
+{"raw": "maescore 0.45", "normalized": "MAE =0.45", "source": "builtin"}
+{"raw": "maescore 0.46", "normalized": "MAE =0.46", "source": "builtin"}
+{"raw": "maescore 0.47", "normalized": "MAE =0.47", "source": "builtin"}
+{"raw": "maescore 0.48", "normalized": "MAE =0.48", "source": "builtin"}
+{"raw": "maescore 0.49", "normalized": "MAE =0.49", "source": "builtin"}
+{"raw": "maescore 0.50", "normalized": "MAE =0.50", "source": "builtin"}
+{"raw": "maescore 0.51", "normalized": "MAE =0.51", "source": "builtin"}
+{"raw": "maescore 0.52", "normalized": "MAE =0.52", "source": "builtin"}
+{"raw": "maescore 0.53", "normalized": "MAE =0.53", "source": "builtin"}
+{"raw": "maescore 0.54", "normalized": "MAE =0.54", "source": "builtin"}
+{"raw": "maescore 0.55", "normalized": "MAE =0.55", "source": "builtin"}
+{"raw": "maescore 0.56", "normalized": "MAE =0.56", "source": "builtin"}
+{"raw": "p igual a 0.01", "normalized": "p = 0.01", "source": "builtin"}
+{"raw": "p igual a 0.201", "normalized": "p = 0.201", "source": "builtin"}
+{"raw": "p igual a 0.301", "normalized": "p = 0.301", "source": "builtin"}
+{"raw": "p menor que 0.05", "normalized": "p < 0.05", "source": "builtin"}
+{"raw": "p menor que 0.205", "normalized": "p < 0.205", "source": "builtin"}
+{"raw": "p menor que 0.305", "normalized": "p < 0.305", "source": "builtin"}
+{"raw": "puntuación f1 0.286", "normalized": "F1 = 0.286", "source": "builtin"}
+{"raw": "puntuación f1 0.386", "normalized": "F1 = 0.386", "source": "builtin"}
+{"raw": "puntuación f1 0.86", "normalized": "F1 = 0.86", "source": "builtin"}
+{"raw": "puntuación z", "normalized": "z-score", "source": "builtin"}
+{"raw": "pval below 0.01", "normalized": "p < 0.01", "source": "builtin"}
+{"raw": "pval below 0.02", "normalized": "p < 0.02", "source": "builtin"}
+{"raw": "pval below 0.03", "normalized": "p < 0.03", "source": "builtin"}
+{"raw": "pval below 0.04", "normalized": "p < 0.04", "source": "builtin"}
+{"raw": "pval below 0.05", "normalized": "p < 0.05", "source": "builtin"}
+{"raw": "pval below 0.06", "normalized": "p < 0.06", "source": "builtin"}
+{"raw": "pval below 0.07", "normalized": "p < 0.07", "source": "builtin"}
+{"raw": "pval below 0.08", "normalized": "p < 0.08", "source": "builtin"}
+{"raw": "pval below 0.09", "normalized": "p < 0.09", "source": "builtin"}
+{"raw": "pval below 0.10", "normalized": "p < 0.10", "source": "builtin"}
+{"raw": "pval below 0.11", "normalized": "p < 0.11", "source": "builtin"}
+{"raw": "pval below 0.12", "normalized": "p < 0.12", "source": "builtin"}
+{"raw": "pval below 0.13", "normalized": "p < 0.13", "source": "builtin"}
+{"raw": "pval below 0.14", "normalized": "p < 0.14", "source": "builtin"}
+{"raw": "pval below 0.15", "normalized": "p < 0.15", "source": "builtin"}
+{"raw": "pval below 0.16", "normalized": "p < 0.16", "source": "builtin"}
+{"raw": "pval below 0.17", "normalized": "p < 0.17", "source": "builtin"}
+{"raw": "pval below 0.18", "normalized": "p < 0.18", "source": "builtin"}
+{"raw": "pval below 0.19", "normalized": "p < 0.19", "source": "builtin"}
+{"raw": "pval below 0.20", "normalized": "p < 0.20", "source": "builtin"}
+{"raw": "pval below 0.21", "normalized": "p < 0.21", "source": "builtin"}
+{"raw": "pval below 0.22", "normalized": "p < 0.22", "source": "builtin"}
+{"raw": "pval below 0.23", "normalized": "p < 0.23", "source": "builtin"}
+{"raw": "pval below 0.24", "normalized": "p < 0.24", "source": "builtin"}
+{"raw": "pval below 0.25", "normalized": "p < 0.25", "source": "builtin"}
+{"raw": "pval below 0.26", "normalized": "p < 0.26", "source": "builtin"}
+{"raw": "pval below 0.27", "normalized": "p < 0.27", "source": "builtin"}
+{"raw": "pval below 0.28", "normalized": "p < 0.28", "source": "builtin"}
+{"raw": "pval below 0.29", "normalized": "p < 0.29", "source": "builtin"}
+{"raw": "pval below 0.30", "normalized": "p < 0.30", "source": "builtin"}
+{"raw": "pval below 0.31", "normalized": "p < 0.31", "source": "builtin"}
+{"raw": "pval below 0.32", "normalized": "p < 0.32", "source": "builtin"}
+{"raw": "pval below 0.33", "normalized": "p < 0.33", "source": "builtin"}
+{"raw": "pval below 0.34", "normalized": "p < 0.34", "source": "builtin"}
+{"raw": "pval below 0.35", "normalized": "p < 0.35", "source": "builtin"}
+{"raw": "pval below 0.36", "normalized": "p < 0.36", "source": "builtin"}
+{"raw": "pval below 0.37", "normalized": "p < 0.37", "source": "builtin"}
+{"raw": "pval below 0.38", "normalized": "p < 0.38", "source": "builtin"}
+{"raw": "pval below 0.39", "normalized": "p < 0.39", "source": "builtin"}
+{"raw": "pval below 0.40", "normalized": "p < 0.40", "source": "builtin"}
+{"raw": "pval below 0.41", "normalized": "p < 0.41", "source": "builtin"}
+{"raw": "pval below 0.42", "normalized": "p < 0.42", "source": "builtin"}
+{"raw": "pval below 0.43", "normalized": "p < 0.43", "source": "builtin"}
+{"raw": "pval below 0.44", "normalized": "p < 0.44", "source": "builtin"}
+{"raw": "pval below 0.45", "normalized": "p < 0.45", "source": "builtin"}
+{"raw": "pval below 0.46", "normalized": "p < 0.46", "source": "builtin"}
+{"raw": "pval below 0.47", "normalized": "p < 0.47", "source": "builtin"}
+{"raw": "pval below 0.48", "normalized": "p < 0.48", "source": "builtin"}
+{"raw": "pval below 0.49", "normalized": "p < 0.49", "source": "builtin"}
+{"raw": "pval below 0.50", "normalized": "p < 0.50", "source": "builtin"}
+{"raw": "pval below 0.51", "normalized": "p < 0.51", "source": "builtin"}
+{"raw": "pval below 0.52", "normalized": "p < 0.52", "source": "builtin"}
+{"raw": "pval below 0.53", "normalized": "p < 0.53", "source": "builtin"}
+{"raw": "pval below 0.54", "normalized": "p < 0.54", "source": "builtin"}
+{"raw": "pval below 0.55", "normalized": "p < 0.55", "source": "builtin"}
+{"raw": "pval below 0.56", "normalized": "p < 0.56", "source": "builtin"}
+{"raw": "pval below 0.57", "normalized": "p < 0.57", "source": "builtin"}
+{"raw": "r cuadrado 0.292", "normalized": "R² = 0.292", "source": "builtin"}
+{"raw": "r cuadrado 0.392", "normalized": "R² = 0.392", "source": "builtin"}
+{"raw": "r cuadrado 0.92", "normalized": "R² = 0.92", "source": "builtin"}
+{"raw": "r2score 0.01", "normalized": "R² =0.01", "source": "builtin"}
+{"raw": "r2score 0.02", "normalized": "R² =0.02", "source": "builtin"}
+{"raw": "r2score 0.03", "normalized": "R² =0.03", "source": "builtin"}
+{"raw": "r2score 0.04", "normalized": "R² =0.04", "source": "builtin"}
+{"raw": "r2score 0.05", "normalized": "R² =0.05", "source": "builtin"}
+{"raw": "r2score 0.06", "normalized": "R² =0.06", "source": "builtin"}
+{"raw": "r2score 0.07", "normalized": "R² =0.07", "source": "builtin"}
+{"raw": "r2score 0.08", "normalized": "R² =0.08", "source": "builtin"}
+{"raw": "r2score 0.09", "normalized": "R² =0.09", "source": "builtin"}
+{"raw": "r2score 0.10", "normalized": "R² =0.10", "source": "builtin"}
+{"raw": "r2score 0.11", "normalized": "R² =0.11", "source": "builtin"}
+{"raw": "r2score 0.12", "normalized": "R² =0.12", "source": "builtin"}
+{"raw": "r2score 0.13", "normalized": "R² =0.13", "source": "builtin"}
+{"raw": "r2score 0.14", "normalized": "R² =0.14", "source": "builtin"}
+{"raw": "r2score 0.15", "normalized": "R² =0.15", "source": "builtin"}
+{"raw": "r2score 0.16", "normalized": "R² =0.16", "source": "builtin"}
+{"raw": "r2score 0.17", "normalized": "R² =0.17", "source": "builtin"}
+{"raw": "r2score 0.18", "normalized": "R² =0.18", "source": "builtin"}
+{"raw": "r2score 0.19", "normalized": "R² =0.19", "source": "builtin"}
+{"raw": "r2score 0.20", "normalized": "R² =0.20", "source": "builtin"}
+{"raw": "r2score 0.21", "normalized": "R² =0.21", "source": "builtin"}
+{"raw": "r2score 0.22", "normalized": "R² =0.22", "source": "builtin"}
+{"raw": "r2score 0.23", "normalized": "R² =0.23", "source": "builtin"}
+{"raw": "r2score 0.24", "normalized": "R² =0.24", "source": "builtin"}
+{"raw": "r2score 0.25", "normalized": "R² =0.25", "source": "builtin"}
+{"raw": "r2score 0.26", "normalized": "R² =0.26", "source": "builtin"}
+{"raw": "r2score 0.27", "normalized": "R² =0.27", "source": "builtin"}
+{"raw": "r2score 0.28", "normalized": "R² =0.28", "source": "builtin"}
+{"raw": "r2score 0.29", "normalized": "R² =0.29", "source": "builtin"}
+{"raw": "r2score 0.30", "normalized": "R² =0.30", "source": "builtin"}
+{"raw": "r2score 0.31", "normalized": "R² =0.31", "source": "builtin"}
+{"raw": "r2score 0.32", "normalized": "R² =0.32", "source": "builtin"}
+{"raw": "r2score 0.33", "normalized": "R² =0.33", "source": "builtin"}
+{"raw": "r2score 0.34", "normalized": "R² =0.34", "source": "builtin"}
+{"raw": "r2score 0.35", "normalized": "R² =0.35", "source": "builtin"}
+{"raw": "r2score 0.36", "normalized": "R² =0.36", "source": "builtin"}
+{"raw": "r2score 0.37", "normalized": "R² =0.37", "source": "builtin"}
+{"raw": "r2score 0.38", "normalized": "R² =0.38", "source": "builtin"}
+{"raw": "r2score 0.39", "normalized": "R² =0.39", "source": "builtin"}
+{"raw": "r2score 0.40", "normalized": "R² =0.40", "source": "builtin"}
+{"raw": "r2score 0.41", "normalized": "R² =0.41", "source": "builtin"}
+{"raw": "r2score 0.42", "normalized": "R² =0.42", "source": "builtin"}
+{"raw": "r2score 0.43", "normalized": "R² =0.43", "source": "builtin"}
+{"raw": "r2score 0.44", "normalized": "R² =0.44", "source": "builtin"}
+{"raw": "r2score 0.45", "normalized": "R² =0.45", "source": "builtin"}
+{"raw": "r2score 0.46", "normalized": "R² =0.46", "source": "builtin"}
+{"raw": "r2score 0.47", "normalized": "R² =0.47", "source": "builtin"}
+{"raw": "r2score 0.48", "normalized": "R² =0.48", "source": "builtin"}
+{"raw": "r2score 0.49", "normalized": "R² =0.49", "source": "builtin"}
+{"raw": "r2score 0.50", "normalized": "R² =0.50", "source": "builtin"}
+{"raw": "r2score 0.51", "normalized": "R² =0.51", "source": "builtin"}
+{"raw": "r2score 0.52", "normalized": "R² =0.52", "source": "builtin"}
+{"raw": "r2score 0.53", "normalized": "R² =0.53", "source": "builtin"}
+{"raw": "r2score 0.54", "normalized": "R² =0.54", "source": "builtin"}
+{"raw": "r2score 0.55", "normalized": "R² =0.55", "source": "builtin"}
+{"raw": "r2score 0.56", "normalized": "R² =0.56", "source": "builtin"}
+{"raw": "rmse 0.239", "normalized": "RMSE = 0.239", "source": "builtin"}
+{"raw": "rmse 0.339", "normalized": "RMSE = 0.339", "source": "builtin"}
+{"raw": "rmse 0.39", "normalized": "RMSE = 0.39", "source": "builtin"}
+{"raw": "rmsescore 0.01", "normalized": "RMSE =0.01", "source": "builtin"}
+{"raw": "rmsescore 0.02", "normalized": "RMSE =0.02", "source": "builtin"}
+{"raw": "rmsescore 0.03", "normalized": "RMSE =0.03", "source": "builtin"}
+{"raw": "rmsescore 0.04", "normalized": "RMSE =0.04", "source": "builtin"}
+{"raw": "rmsescore 0.05", "normalized": "RMSE =0.05", "source": "builtin"}
+{"raw": "rmsescore 0.06", "normalized": "RMSE =0.06", "source": "builtin"}
+{"raw": "rmsescore 0.07", "normalized": "RMSE =0.07", "source": "builtin"}
+{"raw": "rmsescore 0.08", "normalized": "RMSE =0.08", "source": "builtin"}
+{"raw": "rmsescore 0.09", "normalized": "RMSE =0.09", "source": "builtin"}
+{"raw": "rmsescore 0.10", "normalized": "RMSE =0.10", "source": "builtin"}
+{"raw": "rmsescore 0.11", "normalized": "RMSE =0.11", "source": "builtin"}
+{"raw": "rmsescore 0.12", "normalized": "RMSE =0.12", "source": "builtin"}
+{"raw": "rmsescore 0.13", "normalized": "RMSE =0.13", "source": "builtin"}
+{"raw": "rmsescore 0.14", "normalized": "RMSE =0.14", "source": "builtin"}
+{"raw": "rmsescore 0.15", "normalized": "RMSE =0.15", "source": "builtin"}
+{"raw": "rmsescore 0.16", "normalized": "RMSE =0.16", "source": "builtin"}
+{"raw": "rmsescore 0.17", "normalized": "RMSE =0.17", "source": "builtin"}
+{"raw": "rmsescore 0.18", "normalized": "RMSE =0.18", "source": "builtin"}
+{"raw": "rmsescore 0.19", "normalized": "RMSE =0.19", "source": "builtin"}
+{"raw": "rmsescore 0.20", "normalized": "RMSE =0.20", "source": "builtin"}
+{"raw": "rmsescore 0.21", "normalized": "RMSE =0.21", "source": "builtin"}
+{"raw": "rmsescore 0.22", "normalized": "RMSE =0.22", "source": "builtin"}
+{"raw": "rmsescore 0.23", "normalized": "RMSE =0.23", "source": "builtin"}
+{"raw": "rmsescore 0.24", "normalized": "RMSE =0.24", "source": "builtin"}
+{"raw": "rmsescore 0.25", "normalized": "RMSE =0.25", "source": "builtin"}
+{"raw": "rmsescore 0.26", "normalized": "RMSE =0.26", "source": "builtin"}
+{"raw": "rmsescore 0.27", "normalized": "RMSE =0.27", "source": "builtin"}
+{"raw": "rmsescore 0.28", "normalized": "RMSE =0.28", "source": "builtin"}
+{"raw": "rmsescore 0.29", "normalized": "RMSE =0.29", "source": "builtin"}
+{"raw": "rmsescore 0.30", "normalized": "RMSE =0.30", "source": "builtin"}
+{"raw": "rmsescore 0.31", "normalized": "RMSE =0.31", "source": "builtin"}
+{"raw": "rmsescore 0.32", "normalized": "RMSE =0.32", "source": "builtin"}
+{"raw": "rmsescore 0.33", "normalized": "RMSE =0.33", "source": "builtin"}
+{"raw": "rmsescore 0.34", "normalized": "RMSE =0.34", "source": "builtin"}
+{"raw": "rmsescore 0.35", "normalized": "RMSE =0.35", "source": "builtin"}
+{"raw": "rmsescore 0.36", "normalized": "RMSE =0.36", "source": "builtin"}
+{"raw": "rmsescore 0.37", "normalized": "RMSE =0.37", "source": "builtin"}
+{"raw": "rmsescore 0.38", "normalized": "RMSE =0.38", "source": "builtin"}
+{"raw": "rmsescore 0.39", "normalized": "RMSE =0.39", "source": "builtin"}
+{"raw": "rmsescore 0.40", "normalized": "RMSE =0.40", "source": "builtin"}
+{"raw": "rmsescore 0.41", "normalized": "RMSE =0.41", "source": "builtin"}
+{"raw": "rmsescore 0.42", "normalized": "RMSE =0.42", "source": "builtin"}
+{"raw": "rmsescore 0.43", "normalized": "RMSE =0.43", "source": "builtin"}
+{"raw": "rmsescore 0.44", "normalized": "RMSE =0.44", "source": "builtin"}
+{"raw": "rmsescore 0.45", "normalized": "RMSE =0.45", "source": "builtin"}
+{"raw": "rmsescore 0.46", "normalized": "RMSE =0.46", "source": "builtin"}
+{"raw": "rmsescore 0.47", "normalized": "RMSE =0.47", "source": "builtin"}
+{"raw": "rmsescore 0.48", "normalized": "RMSE =0.48", "source": "builtin"}
+{"raw": "rmsescore 0.49", "normalized": "RMSE =0.49", "source": "builtin"}
+{"raw": "rmsescore 0.50", "normalized": "RMSE =0.50", "source": "builtin"}
+{"raw": "rmsescore 0.51", "normalized": "RMSE =0.51", "source": "builtin"}
+{"raw": "rmsescore 0.52", "normalized": "RMSE =0.52", "source": "builtin"}
+{"raw": "rmsescore 0.53", "normalized": "RMSE =0.53", "source": "builtin"}
+{"raw": "rmsescore 0.54", "normalized": "RMSE =0.54", "source": "builtin"}
+{"raw": "rmsescore 0.55", "normalized": "RMSE =0.55", "source": "builtin"}
+{"raw": "rmsescore 0.56", "normalized": "RMSE =0.56", "source": "builtin"}
+{"raw": "roc auc 0.294", "normalized": "ROC-AUC = 0.294", "source": "builtin"}
+{"raw": "roc auc 0.394", "normalized": "ROC-AUC = 0.394", "source": "builtin"}
+{"raw": "roc auc 0.94", "normalized": "ROC-AUC = 0.94", "source": "builtin"}
+{"raw": "tasa de aprendizaje 0.001", "normalized": "lr=0.001", "source": "builtin"}
+{"raw": "tasa de aprendizaje 0.2001", "normalized": "lr=0.2001", "source": "builtin"}
+{"raw": "tasa de aprendizaje 0.3001", "normalized": "lr=0.3001", "source": "builtin"}
+{"raw": "top k 5", "normalized": "top-k=5", "source": "builtin"}
+{"raw": "épocas 10", "normalized": "epochs=10", "source": "builtin"}

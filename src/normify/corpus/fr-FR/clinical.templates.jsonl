@@ -1,0 +1,41 @@
+{"raw_template":"saturation {num_0}%","normalized_template":"SpO2 {num_0}%","slots":["num_0"],"source":"induced"}
+{"raw_template":"température {num_0}°C","normalized_template":"Temp {num_0}°C","slots":["num_0"],"source":"induced"}
+{"raw_template":"bp reading {num_0} over {num_1}","normalized_template":"BP {num_0}/{num_1} mmHg","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"o2 sat {num_0} pct","normalized_template":"SpO2 {num_0}%","slots":["num_0"],"source":"induced"}
+{"raw_template":"pulse rate {num_0} beats","normalized_template":"HR {num_0} bpm","slots":["num_0"],"source":"induced"}
+{"raw_template":"resp rate {num_0} per min","normalized_template":"RR {num_0}/min","slots":["num_0"],"source":"induced"}
+{"raw_template":"body temp {num_0} deg c","normalized_template":"Temp {num_0}°C","slots":["num_0"],"source":"induced"}
+{"raw_template":"bp reading 90 over {slot_0}","normalized_template":"BP 90/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 55","normalized_template":"BP {slot_0}/55 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over {slot_1}","normalized_template":"BP {slot_0}/{slot_1} mmHg","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 60","normalized_template":"BP {slot_0}/60 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 65","normalized_template":"BP {slot_0}/65 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 70","normalized_template":"BP {slot_0}/70 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 75","normalized_template":"BP {slot_0}/75 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 80","normalized_template":"BP {slot_0}/80 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 85","normalized_template":"BP {slot_0}/85 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 95","normalized_template":"BP {slot_0}/95 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 100","normalized_template":"BP {slot_0}/100 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 105","normalized_template":"BP {slot_0}/105 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 95 over {slot_0}","normalized_template":"BP 95/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading {slot_0} over 90","normalized_template":"BP {slot_0}/90 mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 100 over {slot_0}","normalized_template":"BP 100/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 105 over {slot_0}","normalized_template":"BP 105/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 110 over {slot_0}","normalized_template":"BP 110/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 115 over {slot_0}","normalized_template":"BP 115/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 120 over {slot_0}","normalized_template":"BP 120/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 125 over {slot_0}","normalized_template":"BP 125/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 130 over {slot_0}","normalized_template":"BP 130/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 135 over {slot_0}","normalized_template":"BP 135/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 140 over {slot_0}","normalized_template":"BP 140/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 145 over {slot_0}","normalized_template":"BP 145/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 150 over {slot_0}","normalized_template":"BP 150/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 155 over {slot_0}","normalized_template":"BP 155/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 160 over {slot_0}","normalized_template":"BP 160/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 165 over {slot_0}","normalized_template":"BP 165/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 170 over {slot_0}","normalized_template":"BP 170/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"bp reading 175 over {slot_0}","normalized_template":"BP 175/{slot_0} mmHg","slots":["slot_0"],"source":"induced"}
+{"raw_template":"resp rate {slot_0} per min","normalized_template":"RR {slot_0}/min","slots":["slot_0"],"source":"induced"}
+{"raw_template":"body temp {slot_0} deg c","normalized_template":"Temp {slot_0}°C","slots":["slot_0"],"source":"induced"}
+{"raw_template":"o2 sat {slot_0} pct","normalized_template":"SpO2 {slot_0}%","slots":["slot_0"],"source":"induced"}
+{"raw_template":"pulse rate {slot_0} beats","normalized_template":"HR {slot_0} bpm","slots":["slot_0"],"source":"induced"}

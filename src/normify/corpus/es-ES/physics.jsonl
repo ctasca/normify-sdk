@@ -1,0 +1,480 @@
+{"raw": "1 megaelectronvoltios", "normalized": "1 MeV", "source": "builtin"}
+{"raw": "1.1 N/sq m", "normalized": "1.1 N/m^2", "source": "builtin"}
+{"raw": "1.1 femto sec", "normalized": "1.1 fs", "source": "builtin"}
+{"raw": "1.1 giga Hz", "normalized": "1.1 GHz", "source": "builtin"}
+{"raw": "1.1 kilo Wh", "normalized": "1.1 kWh", "source": "builtin"}
+{"raw": "1.1 m/sec^2", "normalized": "1.1 m/s^2", "source": "builtin"}
+{"raw": "1.1 mega eV", "normalized": "1.1 MeV", "source": "builtin"}
+{"raw": "1.1 micro C", "normalized": "1.1 µC", "source": "builtin"}
+{"raw": "1.1 milli W", "normalized": "1.1 mW", "source": "builtin"}
+{"raw": "1.1 nano T", "normalized": "1.1 nT", "source": "builtin"}
+{"raw": "10 kilogramo metros", "normalized": "10 kg·m/s", "source": "builtin"}
+{"raw": "10 megahertz", "normalized": "10 MHz", "source": "builtin"}
+{"raw": "10.0 N/sq m", "normalized": "10.0 N/m^2", "source": "builtin"}
+{"raw": "10.0 femto sec", "normalized": "10.0 fs", "source": "builtin"}
+{"raw": "10.0 giga Hz", "normalized": "10.0 GHz", "source": "builtin"}
+{"raw": "10.0 kilo Wh", "normalized": "10.0 kWh", "source": "builtin"}
+{"raw": "10.0 m/sec^2", "normalized": "10.0 m/s^2", "source": "builtin"}
+{"raw": "10.0 mega eV", "normalized": "10.0 MeV", "source": "builtin"}
+{"raw": "10.0 micro C", "normalized": "10.0 µC", "source": "builtin"}
+{"raw": "10.0 milli W", "normalized": "10.0 mW", "source": "builtin"}
+{"raw": "10.0 nano T", "normalized": "10.0 nT", "source": "builtin"}
+{"raw": "10.5 nanotesla", "normalized": "10.5 nT", "source": "builtin"}
+{"raw": "11 kilohertz", "normalized": "11 kHz", "source": "builtin"}
+{"raw": "11.1 N/sq m", "normalized": "11.1 N/m^2", "source": "builtin"}
+{"raw": "11.1 femto sec", "normalized": "11.1 fs", "source": "builtin"}
+{"raw": "11.1 giga Hz", "normalized": "11.1 GHz", "source": "builtin"}
+{"raw": "11.1 kilo Wh", "normalized": "11.1 kWh", "source": "builtin"}
+{"raw": "11.1 m/sec^2", "normalized": "11.1 m/s^2", "source": "builtin"}
+{"raw": "11.1 mega eV", "normalized": "11.1 MeV", "source": "builtin"}
+{"raw": "11.1 micro C", "normalized": "11.1 µC", "source": "builtin"}
+{"raw": "11.1 milli W", "normalized": "11.1 mW", "source": "builtin"}
+{"raw": "11.1 nano T", "normalized": "11.1 nT", "source": "builtin"}
+{"raw": "12 millivatios", "normalized": "12 mW", "source": "builtin"}
+{"raw": "12 vatios por metro kelvin", "normalized": "12 W/(m·K)", "source": "builtin"}
+{"raw": "12.2 N/sq m", "normalized": "12.2 N/m^2", "source": "builtin"}
+{"raw": "12.2 femto sec", "normalized": "12.2 fs", "source": "builtin"}
+{"raw": "12.2 giga Hz", "normalized": "12.2 GHz", "source": "builtin"}
+{"raw": "12.2 kilo Wh", "normalized": "12.2 kWh", "source": "builtin"}
+{"raw": "12.2 m/sec^2", "normalized": "12.2 m/s^2", "source": "builtin"}
+{"raw": "12.2 mega eV", "normalized": "12.2 MeV", "source": "builtin"}
+{"raw": "12.2 micro C", "normalized": "12.2 µC", "source": "builtin"}
+{"raw": "12.2 milli W", "normalized": "12.2 mW", "source": "builtin"}
+{"raw": "12.2 nano T", "normalized": "12.2 nT", "source": "builtin"}
+{"raw": "12.5 millitesla", "normalized": "12.5 mT", "source": "builtin"}
+{"raw": "13 megavatios", "normalized": "13 MW", "source": "builtin"}
+{"raw": "13.3 N/sq m", "normalized": "13.3 N/m^2", "source": "builtin"}
+{"raw": "13.3 femto sec", "normalized": "13.3 fs", "source": "builtin"}
+{"raw": "13.3 giga Hz", "normalized": "13.3 GHz", "source": "builtin"}
+{"raw": "13.3 kilo Wh", "normalized": "13.3 kWh", "source": "builtin"}
+{"raw": "13.3 m/sec^2", "normalized": "13.3 m/s^2", "source": "builtin"}
+{"raw": "13.3 mega eV", "normalized": "13.3 MeV", "source": "builtin"}
+{"raw": "13.3 micro C", "normalized": "13.3 µC", "source": "builtin"}
+{"raw": "13.3 milli W", "normalized": "13.3 mW", "source": "builtin"}
+{"raw": "13.3 nano T", "normalized": "13.3 nT", "source": "builtin"}
+{"raw": "14 kilovatios h", "normalized": "14 kWh", "source": "builtin"}
+{"raw": "14 kilovoltios", "normalized": "14 kV", "source": "builtin"}
+{"raw": "14.4 N/sq m", "normalized": "14.4 N/m^2", "source": "builtin"}
+{"raw": "14.4 femto sec", "normalized": "14.4 fs", "source": "builtin"}
+{"raw": "14.4 giga Hz", "normalized": "14.4 GHz", "source": "builtin"}
+{"raw": "14.4 kilo Wh", "normalized": "14.4 kWh", "source": "builtin"}
+{"raw": "14.4 m/sec^2", "normalized": "14.4 m/s^2", "source": "builtin"}
+{"raw": "14.4 mega eV", "normalized": "14.4 MeV", "source": "builtin"}
+{"raw": "14.4 micro C", "normalized": "14.4 µC", "source": "builtin"}
+{"raw": "14.4 milli W", "normalized": "14.4 mW", "source": "builtin"}
+{"raw": "14.4 nano T", "normalized": "14.4 nT", "source": "builtin"}
+{"raw": "14.5 femtos", "normalized": "14.5 fs", "source": "builtin"}
+{"raw": "15 millivoltios", "normalized": "15 mV", "source": "builtin"}
+{"raw": "15.5 N/sq m", "normalized": "15.5 N/m^2", "source": "builtin"}
+{"raw": "15.5 femto sec", "normalized": "15.5 fs", "source": "builtin"}
+{"raw": "15.5 giga Hz", "normalized": "15.5 GHz", "source": "builtin"}
+{"raw": "15.5 kilo Wh", "normalized": "15.5 kWh", "source": "builtin"}
+{"raw": "15.5 m/sec^2", "normalized": "15.5 m/s^2", "source": "builtin"}
+{"raw": "15.5 mega eV", "normalized": "15.5 MeV", "source": "builtin"}
+{"raw": "15.5 micro C", "normalized": "15.5 µC", "source": "builtin"}
+{"raw": "15.5 milli W", "normalized": "15.5 mW", "source": "builtin"}
+{"raw": "15.5 nano T", "normalized": "15.5 nT", "source": "builtin"}
+{"raw": "16 megaohmios", "normalized": "16 MΩ", "source": "builtin"}
+{"raw": "16.5 picos", "normalized": "16.5 ps", "source": "builtin"}
+{"raw": "16.6 N/sq m", "normalized": "16.6 N/m^2", "source": "builtin"}
+{"raw": "16.6 femto sec", "normalized": "16.6 fs", "source": "builtin"}
+{"raw": "16.6 giga Hz", "normalized": "16.6 GHz", "source": "builtin"}
+{"raw": "16.6 kilo Wh", "normalized": "16.6 kWh", "source": "builtin"}
+{"raw": "16.6 m/sec^2", "normalized": "16.6 m/s^2", "source": "builtin"}
+{"raw": "16.6 mega eV", "normalized": "16.6 MeV", "source": "builtin"}
+{"raw": "16.6 micro C", "normalized": "16.6 µC", "source": "builtin"}
+{"raw": "16.6 milli W", "normalized": "16.6 mW", "source": "builtin"}
+{"raw": "16.6 nano T", "normalized": "16.6 nT", "source": "builtin"}
+{"raw": "17 kiloohmios", "normalized": "17 kΩ", "source": "builtin"}
+{"raw": "17.7 N/sq m", "normalized": "17.7 N/m^2", "source": "builtin"}
+{"raw": "17.7 femto sec", "normalized": "17.7 fs", "source": "builtin"}
+{"raw": "17.7 giga Hz", "normalized": "17.7 GHz", "source": "builtin"}
+{"raw": "17.7 kilo Wh", "normalized": "17.7 kWh", "source": "builtin"}
+{"raw": "17.7 m/sec^2", "normalized": "17.7 m/s^2", "source": "builtin"}
+{"raw": "17.7 mega eV", "normalized": "17.7 MeV", "source": "builtin"}
+{"raw": "17.7 micro C", "normalized": "17.7 µC", "source": "builtin"}
+{"raw": "17.7 milli W", "normalized": "17.7 mW", "source": "builtin"}
+{"raw": "17.7 nano T", "normalized": "17.7 nT", "source": "builtin"}
+{"raw": "18 kilojulios", "normalized": "18 kJ", "source": "builtin"}
+{"raw": "18.5 gigahertz", "normalized": "18.5 GHz", "source": "builtin"}
+{"raw": "18.8 N/sq m", "normalized": "18.8 N/m^2", "source": "builtin"}
+{"raw": "18.8 femto sec", "normalized": "18.8 fs", "source": "builtin"}
+{"raw": "18.8 giga Hz", "normalized": "18.8 GHz", "source": "builtin"}
+{"raw": "18.8 kilo Wh", "normalized": "18.8 kWh", "source": "builtin"}
+{"raw": "18.8 m/sec^2", "normalized": "18.8 m/s^2", "source": "builtin"}
+{"raw": "18.8 mega eV", "normalized": "18.8 MeV", "source": "builtin"}
+{"raw": "18.8 micro C", "normalized": "18.8 µC", "source": "builtin"}
+{"raw": "18.8 milli W", "normalized": "18.8 mW", "source": "builtin"}
+{"raw": "18.8 nano T", "normalized": "18.8 nT", "source": "builtin"}
+{"raw": "19 millijulios", "normalized": "19 mJ", "source": "builtin"}
+{"raw": "19.9 N/sq m", "normalized": "19.9 N/m^2", "source": "builtin"}
+{"raw": "19.9 femto sec", "normalized": "19.9 fs", "source": "builtin"}
+{"raw": "19.9 giga Hz", "normalized": "19.9 GHz", "source": "builtin"}
+{"raw": "19.9 kilo Wh", "normalized": "19.9 kWh", "source": "builtin"}
+{"raw": "19.9 m/sec^2", "normalized": "19.9 m/s^2", "source": "builtin"}
+{"raw": "19.9 mega eV", "normalized": "19.9 MeV", "source": "builtin"}
+{"raw": "19.9 micro C", "normalized": "19.9 µC", "source": "builtin"}
+{"raw": "19.9 milli W", "normalized": "19.9 mW", "source": "builtin"}
+{"raw": "19.9 nano T", "normalized": "19.9 nT", "source": "builtin"}
+{"raw": "2 kiloelectronvoltios", "normalized": "2 keV", "source": "builtin"}
+{"raw": "2.2 N/sq m", "normalized": "2.2 N/m^2", "source": "builtin"}
+{"raw": "2.2 femto sec", "normalized": "2.2 fs", "source": "builtin"}
+{"raw": "2.2 giga Hz", "normalized": "2.2 GHz", "source": "builtin"}
+{"raw": "2.2 kilo Wh", "normalized": "2.2 kWh", "source": "builtin"}
+{"raw": "2.2 m/sec^2", "normalized": "2.2 m/s^2", "source": "builtin"}
+{"raw": "2.2 mega eV", "normalized": "2.2 MeV", "source": "builtin"}
+{"raw": "2.2 micro C", "normalized": "2.2 µC", "source": "builtin"}
+{"raw": "2.2 milli W", "normalized": "2.2 mW", "source": "builtin"}
+{"raw": "2.2 nano T", "normalized": "2.2 nT", "source": "builtin"}
+{"raw": "2.5 megaelectronvoltios", "normalized": "2.5 MeV", "source": "builtin"}
+{"raw": "20 kilopa", "normalized": "20 kPa", "source": "builtin"}
+{"raw": "20.0 N/sq m", "normalized": "20.0 N/m^2", "source": "builtin"}
+{"raw": "20.0 femto sec", "normalized": "20.0 fs", "source": "builtin"}
+{"raw": "20.0 giga Hz", "normalized": "20.0 GHz", "source": "builtin"}
+{"raw": "20.0 kilo Wh", "normalized": "20.0 kWh", "source": "builtin"}
+{"raw": "20.0 m/sec^2", "normalized": "20.0 m/s^2", "source": "builtin"}
+{"raw": "20.0 mega eV", "normalized": "20.0 MeV", "source": "builtin"}
+{"raw": "20.0 micro C", "normalized": "20.0 µC", "source": "builtin"}
+{"raw": "20.0 milli W", "normalized": "20.0 mW", "source": "builtin"}
+{"raw": "20.0 nano T", "normalized": "20.0 nT", "source": "builtin"}
+{"raw": "20.5 megahertz", "normalized": "20.5 MHz", "source": "builtin"}
+{"raw": "21 mega", "normalized": "21 MPa", "source": "builtin"}
+{"raw": "21.1 N/sq m", "normalized": "21.1 N/m^2", "source": "builtin"}
+{"raw": "21.1 femto sec", "normalized": "21.1 fs", "source": "builtin"}
+{"raw": "21.1 giga Hz", "normalized": "21.1 GHz", "source": "builtin"}
+{"raw": "21.1 kilo Wh", "normalized": "21.1 kWh", "source": "builtin"}
+{"raw": "21.1 m/sec^2", "normalized": "21.1 m/s^2", "source": "builtin"}
+{"raw": "21.1 mega eV", "normalized": "21.1 MeV", "source": "builtin"}
+{"raw": "21.1 micro C", "normalized": "21.1 µC", "source": "builtin"}
+{"raw": "21.1 milli W", "normalized": "21.1 mW", "source": "builtin"}
+{"raw": "21.1 nano T", "normalized": "21.1 nT", "source": "builtin"}
+{"raw": "22 ohmios", "normalized": "22 Ω", "source": "builtin"}
+{"raw": "22.2 N/sq m", "normalized": "22.2 N/m^2", "source": "builtin"}
+{"raw": "22.2 femto sec", "normalized": "22.2 fs", "source": "builtin"}
+{"raw": "22.2 giga Hz", "normalized": "22.2 GHz", "source": "builtin"}
+{"raw": "22.2 kilo Wh", "normalized": "22.2 kWh", "source": "builtin"}
+{"raw": "22.2 m/sec^2", "normalized": "22.2 m/s^2", "source": "builtin"}
+{"raw": "22.2 mega eV", "normalized": "22.2 MeV", "source": "builtin"}
+{"raw": "22.2 micro C", "normalized": "22.2 µC", "source": "builtin"}
+{"raw": "22.2 milli W", "normalized": "22.2 mW", "source": "builtin"}
+{"raw": "22.2 nano T", "normalized": "22.2 nT", "source": "builtin"}
+{"raw": "22.5 kilohertz", "normalized": "22.5 kHz", "source": "builtin"}
+{"raw": "23 hercios", "normalized": "23 Hz", "source": "builtin"}
+{"raw": "23.3 N/sq m", "normalized": "23.3 N/m^2", "source": "builtin"}
+{"raw": "23.3 femto sec", "normalized": "23.3 fs", "source": "builtin"}
+{"raw": "23.3 giga Hz", "normalized": "23.3 GHz", "source": "builtin"}
+{"raw": "23.3 kilo Wh", "normalized": "23.3 kWh", "source": "builtin"}
+{"raw": "23.3 m/sec^2", "normalized": "23.3 m/s^2", "source": "builtin"}
+{"raw": "23.3 mega eV", "normalized": "23.3 MeV", "source": "builtin"}
+{"raw": "23.3 micro C", "normalized": "23.3 µC", "source": "builtin"}
+{"raw": "23.3 milli W", "normalized": "23.3 mW", "source": "builtin"}
+{"raw": "23.3 nano T", "normalized": "23.3 nT", "source": "builtin"}
+{"raw": "24 tesla", "normalized": "24 T", "source": "builtin"}
+{"raw": "24.4 N/sq m", "normalized": "24.4 N/m^2", "source": "builtin"}
+{"raw": "24.4 femto sec", "normalized": "24.4 fs", "source": "builtin"}
+{"raw": "24.4 giga Hz", "normalized": "24.4 GHz", "source": "builtin"}
+{"raw": "24.4 kilo Wh", "normalized": "24.4 kWh", "source": "builtin"}
+{"raw": "24.4 m/sec^2", "normalized": "24.4 m/s^2", "source": "builtin"}
+{"raw": "24.4 mega eV", "normalized": "24.4 MeV", "source": "builtin"}
+{"raw": "24.4 micro C", "normalized": "24.4 µC", "source": "builtin"}
+{"raw": "24.4 milli W", "normalized": "24.4 mW", "source": "builtin"}
+{"raw": "24.4 nano T", "normalized": "24.4 nT", "source": "builtin"}
+{"raw": "24.5 millivatios", "normalized": "24.5 mW", "source": "builtin"}
+{"raw": "25 julios", "normalized": "25 J", "source": "builtin"}
+{"raw": "25.5 N/sq m", "normalized": "25.5 N/m^2", "source": "builtin"}
+{"raw": "25.5 femto sec", "normalized": "25.5 fs", "source": "builtin"}
+{"raw": "25.5 giga Hz", "normalized": "25.5 GHz", "source": "builtin"}
+{"raw": "25.5 kilo Wh", "normalized": "25.5 kWh", "source": "builtin"}
+{"raw": "25.5 m/sec^2", "normalized": "25.5 m/s^2", "source": "builtin"}
+{"raw": "25.5 mega eV", "normalized": "25.5 MeV", "source": "builtin"}
+{"raw": "25.5 micro C", "normalized": "25.5 µC", "source": "builtin"}
+{"raw": "25.5 milli W", "normalized": "25.5 mW", "source": "builtin"}
+{"raw": "25.5 nano T", "normalized": "25.5 nT", "source": "builtin"}
+{"raw": "26.5 megavatios", "normalized": "26.5 MW", "source": "builtin"}
+{"raw": "26.6 N/sq m", "normalized": "26.6 N/m^2", "source": "builtin"}
+{"raw": "26.6 femto sec", "normalized": "26.6 fs", "source": "builtin"}
+{"raw": "26.6 giga Hz", "normalized": "26.6 GHz", "source": "builtin"}
+{"raw": "26.6 kilo Wh", "normalized": "26.6 kWh", "source": "builtin"}
+{"raw": "26.6 m/sec^2", "normalized": "26.6 m/s^2", "source": "builtin"}
+{"raw": "26.6 mega eV", "normalized": "26.6 MeV", "source": "builtin"}
+{"raw": "26.6 micro C", "normalized": "26.6 µC", "source": "builtin"}
+{"raw": "26.6 milli W", "normalized": "26.6 mW", "source": "builtin"}
+{"raw": "26.6 nano T", "normalized": "26.6 nT", "source": "builtin"}
+{"raw": "27.7 N/sq m", "normalized": "27.7 N/m^2", "source": "builtin"}
+{"raw": "27.7 femto sec", "normalized": "27.7 fs", "source": "builtin"}
+{"raw": "27.7 giga Hz", "normalized": "27.7 GHz", "source": "builtin"}
+{"raw": "27.7 kilo Wh", "normalized": "27.7 kWh", "source": "builtin"}
+{"raw": "27.7 m/sec^2", "normalized": "27.7 m/s^2", "source": "builtin"}
+{"raw": "27.7 mega eV", "normalized": "27.7 MeV", "source": "builtin"}
+{"raw": "27.7 micro C", "normalized": "27.7 µC", "source": "builtin"}
+{"raw": "27.7 milli W", "normalized": "27.7 mW", "source": "builtin"}
+{"raw": "27.7 nano T", "normalized": "27.7 nT", "source": "builtin"}
+{"raw": "28.5 kilovoltios", "normalized": "28.5 kV", "source": "builtin"}
+{"raw": "28.8 N/sq m", "normalized": "28.8 N/m^2", "source": "builtin"}
+{"raw": "28.8 femto sec", "normalized": "28.8 fs", "source": "builtin"}
+{"raw": "28.8 giga Hz", "normalized": "28.8 GHz", "source": "builtin"}
+{"raw": "28.8 kilo Wh", "normalized": "28.8 kWh", "source": "builtin"}
+{"raw": "28.8 m/sec^2", "normalized": "28.8 m/s^2", "source": "builtin"}
+{"raw": "28.8 mega eV", "normalized": "28.8 MeV", "source": "builtin"}
+{"raw": "28.8 micro C", "normalized": "28.8 µC", "source": "builtin"}
+{"raw": "28.8 milli W", "normalized": "28.8 mW", "source": "builtin"}
+{"raw": "28.8 nano T", "normalized": "28.8 nT", "source": "builtin"}
+{"raw": "29.9 N/sq m", "normalized": "29.9 N/m^2", "source": "builtin"}
+{"raw": "29.9 femto sec", "normalized": "29.9 fs", "source": "builtin"}
+{"raw": "29.9 giga Hz", "normalized": "29.9 GHz", "source": "builtin"}
+{"raw": "29.9 kilo Wh", "normalized": "29.9 kWh", "source": "builtin"}
+{"raw": "29.9 m/sec^2", "normalized": "29.9 m/s^2", "source": "builtin"}
+{"raw": "29.9 mega eV", "normalized": "29.9 MeV", "source": "builtin"}
+{"raw": "29.9 micro C", "normalized": "29.9 µC", "source": "builtin"}
+{"raw": "29.9 milli W", "normalized": "29.9 mW", "source": "builtin"}
+{"raw": "29.9 nano T", "normalized": "29.9 nT", "source": "builtin"}
+{"raw": "3 microculombios", "normalized": "3 µC", "source": "builtin"}
+{"raw": "3.3 N/sq m", "normalized": "3.3 N/m^2", "source": "builtin"}
+{"raw": "3.3 femto sec", "normalized": "3.3 fs", "source": "builtin"}
+{"raw": "3.3 giga Hz", "normalized": "3.3 GHz", "source": "builtin"}
+{"raw": "3.3 kilo Wh", "normalized": "3.3 kWh", "source": "builtin"}
+{"raw": "3.3 m/sec^2", "normalized": "3.3 m/s^2", "source": "builtin"}
+{"raw": "3.3 mega eV", "normalized": "3.3 MeV", "source": "builtin"}
+{"raw": "3.3 micro C", "normalized": "3.3 µC", "source": "builtin"}
+{"raw": "3.3 milli W", "normalized": "3.3 mW", "source": "builtin"}
+{"raw": "3.3 nano T", "normalized": "3.3 nT", "source": "builtin"}
+{"raw": "30.0 N/sq m", "normalized": "30.0 N/m^2", "source": "builtin"}
+{"raw": "30.0 femto sec", "normalized": "30.0 fs", "source": "builtin"}
+{"raw": "30.0 giga Hz", "normalized": "30.0 GHz", "source": "builtin"}
+{"raw": "30.0 kilo Wh", "normalized": "30.0 kWh", "source": "builtin"}
+{"raw": "30.0 m/sec^2", "normalized": "30.0 m/s^2", "source": "builtin"}
+{"raw": "30.0 mega eV", "normalized": "30.0 MeV", "source": "builtin"}
+{"raw": "30.0 micro C", "normalized": "30.0 µC", "source": "builtin"}
+{"raw": "30.0 milli W", "normalized": "30.0 mW", "source": "builtin"}
+{"raw": "30.0 nano T", "normalized": "30.0 nT", "source": "builtin"}
+{"raw": "30.5 millivoltios", "normalized": "30.5 mV", "source": "builtin"}
+{"raw": "31.1 N/sq m", "normalized": "31.1 N/m^2", "source": "builtin"}
+{"raw": "31.1 femto sec", "normalized": "31.1 fs", "source": "builtin"}
+{"raw": "31.1 giga Hz", "normalized": "31.1 GHz", "source": "builtin"}
+{"raw": "31.1 kilo Wh", "normalized": "31.1 kWh", "source": "builtin"}
+{"raw": "31.1 m/sec^2", "normalized": "31.1 m/s^2", "source": "builtin"}
+{"raw": "31.1 mega eV", "normalized": "31.1 MeV", "source": "builtin"}
+{"raw": "31.1 micro C", "normalized": "31.1 µC", "source": "builtin"}
+{"raw": "31.1 milli W", "normalized": "31.1 mW", "source": "builtin"}
+{"raw": "31.1 nano T", "normalized": "31.1 nT", "source": "builtin"}
+{"raw": "32.2 N/sq m", "normalized": "32.2 N/m^2", "source": "builtin"}
+{"raw": "32.2 femto sec", "normalized": "32.2 fs", "source": "builtin"}
+{"raw": "32.2 giga Hz", "normalized": "32.2 GHz", "source": "builtin"}
+{"raw": "32.2 kilo Wh", "normalized": "32.2 kWh", "source": "builtin"}
+{"raw": "32.2 m/sec^2", "normalized": "32.2 m/s^2", "source": "builtin"}
+{"raw": "32.2 mega eV", "normalized": "32.2 MeV", "source": "builtin"}
+{"raw": "32.2 micro C", "normalized": "32.2 µC", "source": "builtin"}
+{"raw": "32.2 milli W", "normalized": "32.2 mW", "source": "builtin"}
+{"raw": "32.2 nano T", "normalized": "32.2 nT", "source": "builtin"}
+{"raw": "32.5 megaohmios", "normalized": "32.5 MΩ", "source": "builtin"}
+{"raw": "33.3 N/sq m", "normalized": "33.3 N/m^2", "source": "builtin"}
+{"raw": "33.3 femto sec", "normalized": "33.3 fs", "source": "builtin"}
+{"raw": "33.3 giga Hz", "normalized": "33.3 GHz", "source": "builtin"}
+{"raw": "33.3 kilo Wh", "normalized": "33.3 kWh", "source": "builtin"}
+{"raw": "33.3 m/sec^2", "normalized": "33.3 m/s^2", "source": "builtin"}
+{"raw": "33.3 mega eV", "normalized": "33.3 MeV", "source": "builtin"}
+{"raw": "33.3 micro C", "normalized": "33.3 µC", "source": "builtin"}
+{"raw": "33.3 milli W", "normalized": "33.3 mW", "source": "builtin"}
+{"raw": "33.3 nano T", "normalized": "33.3 nT", "source": "builtin"}
+{"raw": "34.4 N/sq m", "normalized": "34.4 N/m^2", "source": "builtin"}
+{"raw": "34.4 femto sec", "normalized": "34.4 fs", "source": "builtin"}
+{"raw": "34.4 giga Hz", "normalized": "34.4 GHz", "source": "builtin"}
+{"raw": "34.4 kilo Wh", "normalized": "34.4 kWh", "source": "builtin"}
+{"raw": "34.4 m/sec^2", "normalized": "34.4 m/s^2", "source": "builtin"}
+{"raw": "34.4 mega eV", "normalized": "34.4 MeV", "source": "builtin"}
+{"raw": "34.4 micro C", "normalized": "34.4 µC", "source": "builtin"}
+{"raw": "34.4 milli W", "normalized": "34.4 mW", "source": "builtin"}
+{"raw": "34.4 nano T", "normalized": "34.4 nT", "source": "builtin"}
+{"raw": "34.5 kiloohmios", "normalized": "34.5 kΩ", "source": "builtin"}
+{"raw": "35.5 N/sq m", "normalized": "35.5 N/m^2", "source": "builtin"}
+{"raw": "35.5 femto sec", "normalized": "35.5 fs", "source": "builtin"}
+{"raw": "35.5 giga Hz", "normalized": "35.5 GHz", "source": "builtin"}
+{"raw": "35.5 kilo Wh", "normalized": "35.5 kWh", "source": "builtin"}
+{"raw": "35.5 m/sec^2", "normalized": "35.5 m/s^2", "source": "builtin"}
+{"raw": "35.5 mega eV", "normalized": "35.5 MeV", "source": "builtin"}
+{"raw": "35.5 micro C", "normalized": "35.5 µC", "source": "builtin"}
+{"raw": "35.5 milli W", "normalized": "35.5 mW", "source": "builtin"}
+{"raw": "35.5 nano T", "normalized": "35.5 nT", "source": "builtin"}
+{"raw": "36.5 kilojulios", "normalized": "36.5 kJ", "source": "builtin"}
+{"raw": "36.6 N/sq m", "normalized": "36.6 N/m^2", "source": "builtin"}
+{"raw": "36.6 femto sec", "normalized": "36.6 fs", "source": "builtin"}
+{"raw": "36.6 giga Hz", "normalized": "36.6 GHz", "source": "builtin"}
+{"raw": "36.6 kilo Wh", "normalized": "36.6 kWh", "source": "builtin"}
+{"raw": "36.6 m/sec^2", "normalized": "36.6 m/s^2", "source": "builtin"}
+{"raw": "36.6 mega eV", "normalized": "36.6 MeV", "source": "builtin"}
+{"raw": "36.6 micro C", "normalized": "36.6 µC", "source": "builtin"}
+{"raw": "36.6 milli W", "normalized": "36.6 mW", "source": "builtin"}
+{"raw": "36.6 nano T", "normalized": "36.6 nT", "source": "builtin"}
+{"raw": "37.7 N/sq m", "normalized": "37.7 N/m^2", "source": "builtin"}
+{"raw": "37.7 femto sec", "normalized": "37.7 fs", "source": "builtin"}
+{"raw": "37.7 giga Hz", "normalized": "37.7 GHz", "source": "builtin"}
+{"raw": "37.7 kilo Wh", "normalized": "37.7 kWh", "source": "builtin"}
+{"raw": "37.7 m/sec^2", "normalized": "37.7 m/s^2", "source": "builtin"}
+{"raw": "37.7 mega eV", "normalized": "37.7 MeV", "source": "builtin"}
+{"raw": "37.7 micro C", "normalized": "37.7 µC", "source": "builtin"}
+{"raw": "37.7 milli W", "normalized": "37.7 mW", "source": "builtin"}
+{"raw": "37.7 nano T", "normalized": "37.7 nT", "source": "builtin"}
+{"raw": "38.5 millijulios", "normalized": "38.5 mJ", "source": "builtin"}
+{"raw": "38.8 N/sq m", "normalized": "38.8 N/m^2", "source": "builtin"}
+{"raw": "38.8 femto sec", "normalized": "38.8 fs", "source": "builtin"}
+{"raw": "38.8 giga Hz", "normalized": "38.8 GHz", "source": "builtin"}
+{"raw": "38.8 kilo Wh", "normalized": "38.8 kWh", "source": "builtin"}
+{"raw": "38.8 m/sec^2", "normalized": "38.8 m/s^2", "source": "builtin"}
+{"raw": "38.8 mega eV", "normalized": "38.8 MeV", "source": "builtin"}
+{"raw": "38.8 micro C", "normalized": "38.8 µC", "source": "builtin"}
+{"raw": "38.8 milli W", "normalized": "38.8 mW", "source": "builtin"}
+{"raw": "38.8 nano T", "normalized": "38.8 nT", "source": "builtin"}
+{"raw": "39.9 N/sq m", "normalized": "39.9 N/m^2", "source": "builtin"}
+{"raw": "39.9 femto sec", "normalized": "39.9 fs", "source": "builtin"}
+{"raw": "39.9 giga Hz", "normalized": "39.9 GHz", "source": "builtin"}
+{"raw": "39.9 kilo Wh", "normalized": "39.9 kWh", "source": "builtin"}
+{"raw": "39.9 m/sec^2", "normalized": "39.9 m/s^2", "source": "builtin"}
+{"raw": "39.9 mega eV", "normalized": "39.9 MeV", "source": "builtin"}
+{"raw": "39.9 micro C", "normalized": "39.9 µC", "source": "builtin"}
+{"raw": "39.9 milli W", "normalized": "39.9 mW", "source": "builtin"}
+{"raw": "39.9 nano T", "normalized": "39.9 nT", "source": "builtin"}
+{"raw": "4 nanoculombios", "normalized": "4 nC", "source": "builtin"}
+{"raw": "4.18 julios por kilogramo kelvin", "normalized": "4.18 J/(kg·K)", "source": "builtin"}
+{"raw": "4.4 N/sq m", "normalized": "4.4 N/m^2", "source": "builtin"}
+{"raw": "4.4 femto sec", "normalized": "4.4 fs", "source": "builtin"}
+{"raw": "4.4 giga Hz", "normalized": "4.4 GHz", "source": "builtin"}
+{"raw": "4.4 kilo Wh", "normalized": "4.4 kWh", "source": "builtin"}
+{"raw": "4.4 m/sec^2", "normalized": "4.4 m/s^2", "source": "builtin"}
+{"raw": "4.4 mega eV", "normalized": "4.4 MeV", "source": "builtin"}
+{"raw": "4.4 micro C", "normalized": "4.4 µC", "source": "builtin"}
+{"raw": "4.4 milli W", "normalized": "4.4 mW", "source": "builtin"}
+{"raw": "4.4 nano T", "normalized": "4.4 nT", "source": "builtin"}
+{"raw": "4.5 kiloelectronvoltios", "normalized": "4.5 keV", "source": "builtin"}
+{"raw": "40.0 N/sq m", "normalized": "40.0 N/m^2", "source": "builtin"}
+{"raw": "40.0 femto sec", "normalized": "40.0 fs", "source": "builtin"}
+{"raw": "40.0 giga Hz", "normalized": "40.0 GHz", "source": "builtin"}
+{"raw": "40.0 kilo Wh", "normalized": "40.0 kWh", "source": "builtin"}
+{"raw": "40.0 m/sec^2", "normalized": "40.0 m/s^2", "source": "builtin"}
+{"raw": "40.0 mega eV", "normalized": "40.0 MeV", "source": "builtin"}
+{"raw": "40.0 micro C", "normalized": "40.0 µC", "source": "builtin"}
+{"raw": "40.0 milli W", "normalized": "40.0 mW", "source": "builtin"}
+{"raw": "40.0 nano T", "normalized": "40.0 nT", "source": "builtin"}
+{"raw": "40.5 kilopa", "normalized": "40.5 kPa", "source": "builtin"}
+{"raw": "41.1 N/sq m", "normalized": "41.1 N/m^2", "source": "builtin"}
+{"raw": "41.1 femto sec", "normalized": "41.1 fs", "source": "builtin"}
+{"raw": "41.1 giga Hz", "normalized": "41.1 GHz", "source": "builtin"}
+{"raw": "41.1 kilo Wh", "normalized": "41.1 kWh", "source": "builtin"}
+{"raw": "41.1 m/sec^2", "normalized": "41.1 m/s^2", "source": "builtin"}
+{"raw": "41.1 mega eV", "normalized": "41.1 MeV", "source": "builtin"}
+{"raw": "41.1 micro C", "normalized": "41.1 µC", "source": "builtin"}
+{"raw": "41.1 milli W", "normalized": "41.1 mW", "source": "builtin"}
+{"raw": "41.1 nano T", "normalized": "41.1 nT", "source": "builtin"}
+{"raw": "42.2 N/sq m", "normalized": "42.2 N/m^2", "source": "builtin"}
+{"raw": "42.2 femto sec", "normalized": "42.2 fs", "source": "builtin"}
+{"raw": "42.2 giga Hz", "normalized": "42.2 GHz", "source": "builtin"}
+{"raw": "42.2 kilo Wh", "normalized": "42.2 kWh", "source": "builtin"}
+{"raw": "42.2 m/sec^2", "normalized": "42.2 m/s^2", "source": "builtin"}
+{"raw": "42.2 mega eV", "normalized": "42.2 MeV", "source": "builtin"}
+{"raw": "42.2 micro C", "normalized": "42.2 µC", "source": "builtin"}
+{"raw": "42.2 milli W", "normalized": "42.2 mW", "source": "builtin"}
+{"raw": "42.2 nano T", "normalized": "42.2 nT", "source": "builtin"}
+{"raw": "42.5 mega", "normalized": "42.5 MPa", "source": "builtin"}
+{"raw": "43.3 N/sq m", "normalized": "43.3 N/m^2", "source": "builtin"}
+{"raw": "43.3 femto sec", "normalized": "43.3 fs", "source": "builtin"}
+{"raw": "43.3 giga Hz", "normalized": "43.3 GHz", "source": "builtin"}
+{"raw": "43.3 kilo Wh", "normalized": "43.3 kWh", "source": "builtin"}
+{"raw": "43.3 m/sec^2", "normalized": "43.3 m/s^2", "source": "builtin"}
+{"raw": "43.3 mega eV", "normalized": "43.3 MeV", "source": "builtin"}
+{"raw": "43.3 micro C", "normalized": "43.3 µC", "source": "builtin"}
+{"raw": "43.3 milli W", "normalized": "43.3 mW", "source": "builtin"}
+{"raw": "43.3 nano T", "normalized": "43.3 nT", "source": "builtin"}
+{"raw": "44.4 N/sq m", "normalized": "44.4 N/m^2", "source": "builtin"}
+{"raw": "44.4 femto sec", "normalized": "44.4 fs", "source": "builtin"}
+{"raw": "44.4 giga Hz", "normalized": "44.4 GHz", "source": "builtin"}
+{"raw": "44.4 kilo Wh", "normalized": "44.4 kWh", "source": "builtin"}
+{"raw": "44.4 m/sec^2", "normalized": "44.4 m/s^2", "source": "builtin"}
+{"raw": "44.4 mega eV", "normalized": "44.4 MeV", "source": "builtin"}
+{"raw": "44.4 micro C", "normalized": "44.4 µC", "source": "builtin"}
+{"raw": "44.4 milli W", "normalized": "44.4 mW", "source": "builtin"}
+{"raw": "44.4 nano T", "normalized": "44.4 nT", "source": "builtin"}
+{"raw": "44.5 ohmios", "normalized": "44.5 Ω", "source": "builtin"}
+{"raw": "45.5 N/sq m", "normalized": "45.5 N/m^2", "source": "builtin"}
+{"raw": "45.5 femto sec", "normalized": "45.5 fs", "source": "builtin"}
+{"raw": "45.5 giga Hz", "normalized": "45.5 GHz", "source": "builtin"}
+{"raw": "45.5 kilo Wh", "normalized": "45.5 kWh", "source": "builtin"}
+{"raw": "45.5 m/sec^2", "normalized": "45.5 m/s^2", "source": "builtin"}
+{"raw": "45.5 mega eV", "normalized": "45.5 MeV", "source": "builtin"}
+{"raw": "45.5 micro C", "normalized": "45.5 µC", "source": "builtin"}
+{"raw": "45.5 milli W", "normalized": "45.5 mW", "source": "builtin"}
+{"raw": "45.5 nano T", "normalized": "45.5 nT", "source": "builtin"}
+{"raw": "46.5 hercios", "normalized": "46.5 Hz", "source": "builtin"}
+{"raw": "46.6 N/sq m", "normalized": "46.6 N/m^2", "source": "builtin"}
+{"raw": "46.6 femto sec", "normalized": "46.6 fs", "source": "builtin"}
+{"raw": "46.6 giga Hz", "normalized": "46.6 GHz", "source": "builtin"}
+{"raw": "46.6 kilo Wh", "normalized": "46.6 kWh", "source": "builtin"}
+{"raw": "46.6 m/sec^2", "normalized": "46.6 m/s^2", "source": "builtin"}
+{"raw": "46.6 mega eV", "normalized": "46.6 MeV", "source": "builtin"}
+{"raw": "46.6 micro C", "normalized": "46.6 µC", "source": "builtin"}
+{"raw": "46.6 milli W", "normalized": "46.6 mW", "source": "builtin"}
+{"raw": "46.6 nano T", "normalized": "46.6 nT", "source": "builtin"}
+{"raw": "47.7 N/sq m", "normalized": "47.7 N/m^2", "source": "builtin"}
+{"raw": "47.7 femto sec", "normalized": "47.7 fs", "source": "builtin"}
+{"raw": "47.7 giga Hz", "normalized": "47.7 GHz", "source": "builtin"}
+{"raw": "47.7 m/sec^2", "normalized": "47.7 m/s^2", "source": "builtin"}
+{"raw": "47.7 mega eV", "normalized": "47.7 MeV", "source": "builtin"}
+{"raw": "47.7 micro C", "normalized": "47.7 µC", "source": "builtin"}
+{"raw": "47.7 nano T", "normalized": "47.7 nT", "source": "builtin"}
+{"raw": "48.5 tesla", "normalized": "48.5 T", "source": "builtin"}
+{"raw": "5 nanotesla", "normalized": "5 nT", "source": "builtin"}
+{"raw": "5 newtons por metro cuadrado", "normalized": "5 N/m^2", "source": "builtin"}
+{"raw": "5.5 N/sq m", "normalized": "5.5 N/m^2", "source": "builtin"}
+{"raw": "5.5 femto sec", "normalized": "5.5 fs", "source": "builtin"}
+{"raw": "5.5 giga Hz", "normalized": "5.5 GHz", "source": "builtin"}
+{"raw": "5.5 kilo Wh", "normalized": "5.5 kWh", "source": "builtin"}
+{"raw": "5.5 m/sec^2", "normalized": "5.5 m/s^2", "source": "builtin"}
+{"raw": "5.5 mega eV", "normalized": "5.5 MeV", "source": "builtin"}
+{"raw": "5.5 micro C", "normalized": "5.5 µC", "source": "builtin"}
+{"raw": "5.5 milli W", "normalized": "5.5 mW", "source": "builtin"}
+{"raw": "5.5 nano T", "normalized": "5.5 nT", "source": "builtin"}
+{"raw": "50.5 julios", "normalized": "50.5 J", "source": "builtin"}
+{"raw": "6 millitesla", "normalized": "6 mT", "source": "builtin"}
+{"raw": "6.5 microculombios", "normalized": "6.5 µC", "source": "builtin"}
+{"raw": "6.6 N/sq m", "normalized": "6.6 N/m^2", "source": "builtin"}
+{"raw": "6.6 femto sec", "normalized": "6.6 fs", "source": "builtin"}
+{"raw": "6.6 giga Hz", "normalized": "6.6 GHz", "source": "builtin"}
+{"raw": "6.6 kilo Wh", "normalized": "6.6 kWh", "source": "builtin"}
+{"raw": "6.6 m/sec^2", "normalized": "6.6 m/s^2", "source": "builtin"}
+{"raw": "6.6 mega eV", "normalized": "6.6 MeV", "source": "builtin"}
+{"raw": "6.6 micro C", "normalized": "6.6 µC", "source": "builtin"}
+{"raw": "6.6 milli W", "normalized": "6.6 mW", "source": "builtin"}
+{"raw": "6.6 nano T", "normalized": "6.6 nT", "source": "builtin"}
+{"raw": "7 femtos", "normalized": "7 fs", "source": "builtin"}
+{"raw": "7.7 N/sq m", "normalized": "7.7 N/m^2", "source": "builtin"}
+{"raw": "7.7 femto sec", "normalized": "7.7 fs", "source": "builtin"}
+{"raw": "7.7 giga Hz", "normalized": "7.7 GHz", "source": "builtin"}
+{"raw": "7.7 kilo Wh", "normalized": "7.7 kWh", "source": "builtin"}
+{"raw": "7.7 m/sec^2", "normalized": "7.7 m/s^2", "source": "builtin"}
+{"raw": "7.7 mega eV", "normalized": "7.7 MeV", "source": "builtin"}
+{"raw": "7.7 micro C", "normalized": "7.7 µC", "source": "builtin"}
+{"raw": "7.7 milli W", "normalized": "7.7 mW", "source": "builtin"}
+{"raw": "7.7 nano T", "normalized": "7.7 nT", "source": "builtin"}
+{"raw": "8 picos", "normalized": "8 ps", "source": "builtin"}
+{"raw": "8.5 nanoculombios", "normalized": "8.5 nC", "source": "builtin"}
+{"raw": "8.8 N/sq m", "normalized": "8.8 N/m^2", "source": "builtin"}
+{"raw": "8.8 femto sec", "normalized": "8.8 fs", "source": "builtin"}
+{"raw": "8.8 giga Hz", "normalized": "8.8 GHz", "source": "builtin"}
+{"raw": "8.8 kilo Wh", "normalized": "8.8 kWh", "source": "builtin"}
+{"raw": "8.8 m/sec^2", "normalized": "8.8 m/s^2", "source": "builtin"}
+{"raw": "8.8 mega eV", "normalized": "8.8 MeV", "source": "builtin"}
+{"raw": "8.8 micro C", "normalized": "8.8 µC", "source": "builtin"}
+{"raw": "8.8 milli W", "normalized": "8.8 mW", "source": "builtin"}
+{"raw": "8.8 nano T", "normalized": "8.8 nT", "source": "builtin"}
+{"raw": "9 gigahertz", "normalized": "9 GHz", "source": "builtin"}
+{"raw": "9.81 metros por segundo al cuadrado", "normalized": "9.81 m/s^2", "source": "builtin"}
+{"raw": "9.9 N/sq m", "normalized": "9.9 N/m^2", "source": "builtin"}
+{"raw": "9.9 femto sec", "normalized": "9.9 fs", "source": "builtin"}
+{"raw": "9.9 giga Hz", "normalized": "9.9 GHz", "source": "builtin"}
+{"raw": "9.9 kilo Wh", "normalized": "9.9 kWh", "source": "builtin"}
+{"raw": "9.9 m/sec^2", "normalized": "9.9 m/s^2", "source": "builtin"}
+{"raw": "9.9 mega eV", "normalized": "9.9 MeV", "source": "builtin"}
+{"raw": "9.9 micro C", "normalized": "9.9 µC", "source": "builtin"}
+{"raw": "9.9 milli W", "normalized": "9.9 mW", "source": "builtin"}
+{"raw": "9.9 nano T", "normalized": "9.9 nT", "source": "builtin"}
+{"raw": "constante de boltzmann", "normalized": "k_B", "source": "builtin"}
+{"raw": "constante de planck", "normalized": "h", "source": "builtin"}
+{"raw": "número de avogadro", "normalized": "N_A", "source": "builtin"}

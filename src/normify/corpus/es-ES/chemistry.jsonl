@@ -1,0 +1,480 @@
+{"raw": "1 CO2 gas", "normalized": "1 CO2", "source": "builtin"}
+{"raw": "1 H2O liq", "normalized": "1 H2O", "source": "builtin"}
+{"raw": "1 H2SO4 aq", "normalized": "1 H2SO4", "source": "builtin"}
+{"raw": "1 NaCl aq", "normalized": "1 NaCl", "source": "builtin"}
+{"raw": "1 micromol", "normalized": "1 µM", "source": "builtin"}
+{"raw": "1 milimolar", "normalized": "1 mM", "source": "builtin"}
+{"raw": "1 millimol", "normalized": "1 mmol", "source": "builtin"}
+{"raw": "1 molarity M", "normalized": "1 M", "source": "builtin"}
+{"raw": "1 pH val", "normalized": "1 pH", "source": "builtin"}
+{"raw": "10 CO2 gas", "normalized": "10 CO2", "source": "builtin"}
+{"raw": "10 H2O liq", "normalized": "10 H2O", "source": "builtin"}
+{"raw": "10 H2SO4 aq", "normalized": "10 H2SO4", "source": "builtin"}
+{"raw": "10 NaCl aq", "normalized": "10 NaCl", "source": "builtin"}
+{"raw": "10 micromol", "normalized": "10 µM", "source": "builtin"}
+{"raw": "10 millimol", "normalized": "10 mmol", "source": "builtin"}
+{"raw": "10 molarity M", "normalized": "10 M", "source": "builtin"}
+{"raw": "10 pH val", "normalized": "10 pH", "source": "builtin"}
+{"raw": "11 CO2 gas", "normalized": "11 CO2", "source": "builtin"}
+{"raw": "11 H2O liq", "normalized": "11 H2O", "source": "builtin"}
+{"raw": "11 H2SO4 aq", "normalized": "11 H2SO4", "source": "builtin"}
+{"raw": "11 NaCl aq", "normalized": "11 NaCl", "source": "builtin"}
+{"raw": "11 micromol", "normalized": "11 µM", "source": "builtin"}
+{"raw": "11 milimol", "normalized": "11 mmol", "source": "builtin"}
+{"raw": "11 millimol", "normalized": "11 mmol", "source": "builtin"}
+{"raw": "11 molarity M", "normalized": "11 M", "source": "builtin"}
+{"raw": "11 pH val", "normalized": "11 pH", "source": "builtin"}
+{"raw": "12 CO2 gas", "normalized": "12 CO2", "source": "builtin"}
+{"raw": "12 H2O liq", "normalized": "12 H2O", "source": "builtin"}
+{"raw": "12 H2SO4 aq", "normalized": "12 H2SO4", "source": "builtin"}
+{"raw": "12 NaCl aq", "normalized": "12 NaCl", "source": "builtin"}
+{"raw": "12 micromol", "normalized": "12 µM", "source": "builtin"}
+{"raw": "12 millimol", "normalized": "12 mmol", "source": "builtin"}
+{"raw": "12 molar", "normalized": "12 M", "source": "builtin"}
+{"raw": "12 molarity M", "normalized": "12 M", "source": "builtin"}
+{"raw": "12 pH val", "normalized": "12 pH", "source": "builtin"}
+{"raw": "13 CO2 gas", "normalized": "13 CO2", "source": "builtin"}
+{"raw": "13 H2O liq", "normalized": "13 H2O", "source": "builtin"}
+{"raw": "13 H2SO4 aq", "normalized": "13 H2SO4", "source": "builtin"}
+{"raw": "13 NaCl aq", "normalized": "13 NaCl", "source": "builtin"}
+{"raw": "13 micromol", "normalized": "13 µM", "source": "builtin"}
+{"raw": "13 milimolar", "normalized": "13 mM", "source": "builtin"}
+{"raw": "13 millimol", "normalized": "13 mmol", "source": "builtin"}
+{"raw": "13 molarity M", "normalized": "13 M", "source": "builtin"}
+{"raw": "13 pH val", "normalized": "13 pH", "source": "builtin"}
+{"raw": "14 CO2 gas", "normalized": "14 CO2", "source": "builtin"}
+{"raw": "14 H2O liq", "normalized": "14 H2O", "source": "builtin"}
+{"raw": "14 H2SO4 aq", "normalized": "14 H2SO4", "source": "builtin"}
+{"raw": "14 NaCl aq", "normalized": "14 NaCl", "source": "builtin"}
+{"raw": "14 micromol", "normalized": "14 µM", "source": "builtin"}
+{"raw": "14 micromolar", "normalized": "14 µM", "source": "builtin"}
+{"raw": "14 millimol", "normalized": "14 mmol", "source": "builtin"}
+{"raw": "14 molarity M", "normalized": "14 M", "source": "builtin"}
+{"raw": "14 pH val", "normalized": "14 pH", "source": "builtin"}
+{"raw": "15 CO2 gas", "normalized": "15 CO2", "source": "builtin"}
+{"raw": "15 H2O liq", "normalized": "15 H2O", "source": "builtin"}
+{"raw": "15 H2SO4 aq", "normalized": "15 H2SO4", "source": "builtin"}
+{"raw": "15 NaCl aq", "normalized": "15 NaCl", "source": "builtin"}
+{"raw": "15 micromol", "normalized": "15 µM", "source": "builtin"}
+{"raw": "15 millimol", "normalized": "15 mmol", "source": "builtin"}
+{"raw": "15 molarity M", "normalized": "15 M", "source": "builtin"}
+{"raw": "15 moles por litro", "normalized": "15 mol/L", "source": "builtin"}
+{"raw": "15 pH val", "normalized": "15 pH", "source": "builtin"}
+{"raw": "16 CO2 gas", "normalized": "16 CO2", "source": "builtin"}
+{"raw": "16 H2O liq", "normalized": "16 H2O", "source": "builtin"}
+{"raw": "16 H2SO4 aq", "normalized": "16 H2SO4", "source": "builtin"}
+{"raw": "16 NaCl aq", "normalized": "16 NaCl", "source": "builtin"}
+{"raw": "16 micromol", "normalized": "16 µM", "source": "builtin"}
+{"raw": "16 millimol", "normalized": "16 mmol", "source": "builtin"}
+{"raw": "16 molarity M", "normalized": "16 M", "source": "builtin"}
+{"raw": "16 pH val", "normalized": "16 pH", "source": "builtin"}
+{"raw": "17 CO2 gas", "normalized": "17 CO2", "source": "builtin"}
+{"raw": "17 H2O liq", "normalized": "17 H2O", "source": "builtin"}
+{"raw": "17 H2SO4 aq", "normalized": "17 H2SO4", "source": "builtin"}
+{"raw": "17 NaCl aq", "normalized": "17 NaCl", "source": "builtin"}
+{"raw": "17 micromol", "normalized": "17 µM", "source": "builtin"}
+{"raw": "17 milimol", "normalized": "17 mmol", "source": "builtin"}
+{"raw": "17 millimol", "normalized": "17 mmol", "source": "builtin"}
+{"raw": "17 molarity M", "normalized": "17 M", "source": "builtin"}
+{"raw": "17 pH val", "normalized": "17 pH", "source": "builtin"}
+{"raw": "18 CO2 gas", "normalized": "18 CO2", "source": "builtin"}
+{"raw": "18 H2O liq", "normalized": "18 H2O", "source": "builtin"}
+{"raw": "18 H2SO4 aq", "normalized": "18 H2SO4", "source": "builtin"}
+{"raw": "18 NaCl aq", "normalized": "18 NaCl", "source": "builtin"}
+{"raw": "18 micromol", "normalized": "18 µM", "source": "builtin"}
+{"raw": "18 millimol", "normalized": "18 mmol", "source": "builtin"}
+{"raw": "18 molar", "normalized": "18 M", "source": "builtin"}
+{"raw": "18 molarity M", "normalized": "18 M", "source": "builtin"}
+{"raw": "18 pH val", "normalized": "18 pH", "source": "builtin"}
+{"raw": "19 CO2 gas", "normalized": "19 CO2", "source": "builtin"}
+{"raw": "19 H2O liq", "normalized": "19 H2O", "source": "builtin"}
+{"raw": "19 H2SO4 aq", "normalized": "19 H2SO4", "source": "builtin"}
+{"raw": "19 NaCl aq", "normalized": "19 NaCl", "source": "builtin"}
+{"raw": "19 micromol", "normalized": "19 µM", "source": "builtin"}
+{"raw": "19 milimolar", "normalized": "19 mM", "source": "builtin"}
+{"raw": "19 millimol", "normalized": "19 mmol", "source": "builtin"}
+{"raw": "19 molarity M", "normalized": "19 M", "source": "builtin"}
+{"raw": "19 pH val", "normalized": "19 pH", "source": "builtin"}
+{"raw": "2 CO2 gas", "normalized": "2 CO2", "source": "builtin"}
+{"raw": "2 H2O liq", "normalized": "2 H2O", "source": "builtin"}
+{"raw": "2 H2SO4 aq", "normalized": "2 H2SO4", "source": "builtin"}
+{"raw": "2 NaCl aq", "normalized": "2 NaCl", "source": "builtin"}
+{"raw": "2 micromol", "normalized": "2 µM", "source": "builtin"}
+{"raw": "2 micromolar", "normalized": "2 µM", "source": "builtin"}
+{"raw": "2 millimol", "normalized": "2 mmol", "source": "builtin"}
+{"raw": "2 molarity M", "normalized": "2 M", "source": "builtin"}
+{"raw": "2 pH val", "normalized": "2 pH", "source": "builtin"}
+{"raw": "20 CO2 gas", "normalized": "20 CO2", "source": "builtin"}
+{"raw": "20 H2O liq", "normalized": "20 H2O", "source": "builtin"}
+{"raw": "20 H2SO4 aq", "normalized": "20 H2SO4", "source": "builtin"}
+{"raw": "20 NaCl aq", "normalized": "20 NaCl", "source": "builtin"}
+{"raw": "20 micromol", "normalized": "20 µM", "source": "builtin"}
+{"raw": "20 millimol", "normalized": "20 mmol", "source": "builtin"}
+{"raw": "20 molarity M", "normalized": "20 M", "source": "builtin"}
+{"raw": "20 pH val", "normalized": "20 pH", "source": "builtin"}
+{"raw": "21 CO2 gas", "normalized": "21 CO2", "source": "builtin"}
+{"raw": "21 H2O liq", "normalized": "21 H2O", "source": "builtin"}
+{"raw": "21 H2SO4 aq", "normalized": "21 H2SO4", "source": "builtin"}
+{"raw": "21 NaCl aq", "normalized": "21 NaCl", "source": "builtin"}
+{"raw": "21 micromol", "normalized": "21 µM", "source": "builtin"}
+{"raw": "21 millimol", "normalized": "21 mmol", "source": "builtin"}
+{"raw": "21 molarity M", "normalized": "21 M", "source": "builtin"}
+{"raw": "21 pH val", "normalized": "21 pH", "source": "builtin"}
+{"raw": "22 CO2 gas", "normalized": "22 CO2", "source": "builtin"}
+{"raw": "22 H2O liq", "normalized": "22 H2O", "source": "builtin"}
+{"raw": "22 H2SO4 aq", "normalized": "22 H2SO4", "source": "builtin"}
+{"raw": "22 NaCl aq", "normalized": "22 NaCl", "source": "builtin"}
+{"raw": "22 micromol", "normalized": "22 µM", "source": "builtin"}
+{"raw": "22 millimol", "normalized": "22 mmol", "source": "builtin"}
+{"raw": "22 molarity M", "normalized": "22 M", "source": "builtin"}
+{"raw": "22 pH val", "normalized": "22 pH", "source": "builtin"}
+{"raw": "23 CO2 gas", "normalized": "23 CO2", "source": "builtin"}
+{"raw": "23 H2O liq", "normalized": "23 H2O", "source": "builtin"}
+{"raw": "23 H2SO4 aq", "normalized": "23 H2SO4", "source": "builtin"}
+{"raw": "23 NaCl aq", "normalized": "23 NaCl", "source": "builtin"}
+{"raw": "23 micromol", "normalized": "23 µM", "source": "builtin"}
+{"raw": "23 millimol", "normalized": "23 mmol", "source": "builtin"}
+{"raw": "23 molarity M", "normalized": "23 M", "source": "builtin"}
+{"raw": "23 pH val", "normalized": "23 pH", "source": "builtin"}
+{"raw": "24 CO2 gas", "normalized": "24 CO2", "source": "builtin"}
+{"raw": "24 H2O liq", "normalized": "24 H2O", "source": "builtin"}
+{"raw": "24 H2SO4 aq", "normalized": "24 H2SO4", "source": "builtin"}
+{"raw": "24 NaCl aq", "normalized": "24 NaCl", "source": "builtin"}
+{"raw": "24 micromol", "normalized": "24 µM", "source": "builtin"}
+{"raw": "24 millimol", "normalized": "24 mmol", "source": "builtin"}
+{"raw": "24 molarity M", "normalized": "24 M", "source": "builtin"}
+{"raw": "24 pH val", "normalized": "24 pH", "source": "builtin"}
+{"raw": "25 CO2 gas", "normalized": "25 CO2", "source": "builtin"}
+{"raw": "25 H2O liq", "normalized": "25 H2O", "source": "builtin"}
+{"raw": "25 H2SO4 aq", "normalized": "25 H2SO4", "source": "builtin"}
+{"raw": "25 NaCl aq", "normalized": "25 NaCl", "source": "builtin"}
+{"raw": "25 micromol", "normalized": "25 µM", "source": "builtin"}
+{"raw": "25 millimol", "normalized": "25 mmol", "source": "builtin"}
+{"raw": "25 molarity M", "normalized": "25 M", "source": "builtin"}
+{"raw": "25 pH val", "normalized": "25 pH", "source": "builtin"}
+{"raw": "26 CO2 gas", "normalized": "26 CO2", "source": "builtin"}
+{"raw": "26 H2O liq", "normalized": "26 H2O", "source": "builtin"}
+{"raw": "26 H2SO4 aq", "normalized": "26 H2SO4", "source": "builtin"}
+{"raw": "26 NaCl aq", "normalized": "26 NaCl", "source": "builtin"}
+{"raw": "26 micromol", "normalized": "26 µM", "source": "builtin"}
+{"raw": "26 millimol", "normalized": "26 mmol", "source": "builtin"}
+{"raw": "26 molarity M", "normalized": "26 M", "source": "builtin"}
+{"raw": "26 pH val", "normalized": "26 pH", "source": "builtin"}
+{"raw": "27 CO2 gas", "normalized": "27 CO2", "source": "builtin"}
+{"raw": "27 H2O liq", "normalized": "27 H2O", "source": "builtin"}
+{"raw": "27 H2SO4 aq", "normalized": "27 H2SO4", "source": "builtin"}
+{"raw": "27 NaCl aq", "normalized": "27 NaCl", "source": "builtin"}
+{"raw": "27 micromol", "normalized": "27 µM", "source": "builtin"}
+{"raw": "27 millimol", "normalized": "27 mmol", "source": "builtin"}
+{"raw": "27 molarity M", "normalized": "27 M", "source": "builtin"}
+{"raw": "27 pH val", "normalized": "27 pH", "source": "builtin"}
+{"raw": "28 CO2 gas", "normalized": "28 CO2", "source": "builtin"}
+{"raw": "28 H2O liq", "normalized": "28 H2O", "source": "builtin"}
+{"raw": "28 H2SO4 aq", "normalized": "28 H2SO4", "source": "builtin"}
+{"raw": "28 NaCl aq", "normalized": "28 NaCl", "source": "builtin"}
+{"raw": "28 micromol", "normalized": "28 µM", "source": "builtin"}
+{"raw": "28 millimol", "normalized": "28 mmol", "source": "builtin"}
+{"raw": "28 molarity M", "normalized": "28 M", "source": "builtin"}
+{"raw": "28 pH val", "normalized": "28 pH", "source": "builtin"}
+{"raw": "29 CO2 gas", "normalized": "29 CO2", "source": "builtin"}
+{"raw": "29 H2O liq", "normalized": "29 H2O", "source": "builtin"}
+{"raw": "29 H2SO4 aq", "normalized": "29 H2SO4", "source": "builtin"}
+{"raw": "29 NaCl aq", "normalized": "29 NaCl", "source": "builtin"}
+{"raw": "29 micromol", "normalized": "29 µM", "source": "builtin"}
+{"raw": "29 millimol", "normalized": "29 mmol", "source": "builtin"}
+{"raw": "29 molarity M", "normalized": "29 M", "source": "builtin"}
+{"raw": "29 pH val", "normalized": "29 pH", "source": "builtin"}
+{"raw": "3 CO2 gas", "normalized": "3 CO2", "source": "builtin"}
+{"raw": "3 H2O liq", "normalized": "3 H2O", "source": "builtin"}
+{"raw": "3 H2SO4 aq", "normalized": "3 H2SO4", "source": "builtin"}
+{"raw": "3 NaCl aq", "normalized": "3 NaCl", "source": "builtin"}
+{"raw": "3 micromol", "normalized": "3 µM", "source": "builtin"}
+{"raw": "3 millimol", "normalized": "3 mmol", "source": "builtin"}
+{"raw": "3 molarity M", "normalized": "3 M", "source": "builtin"}
+{"raw": "3 moles por litro", "normalized": "3 mol/L", "source": "builtin"}
+{"raw": "3 pH val", "normalized": "3 pH", "source": "builtin"}
+{"raw": "30 CO2 gas", "normalized": "30 CO2", "source": "builtin"}
+{"raw": "30 H2O liq", "normalized": "30 H2O", "source": "builtin"}
+{"raw": "30 H2SO4 aq", "normalized": "30 H2SO4", "source": "builtin"}
+{"raw": "30 NaCl aq", "normalized": "30 NaCl", "source": "builtin"}
+{"raw": "30 micromol", "normalized": "30 µM", "source": "builtin"}
+{"raw": "30 millimol", "normalized": "30 mmol", "source": "builtin"}
+{"raw": "30 molarity M", "normalized": "30 M", "source": "builtin"}
+{"raw": "30 pH val", "normalized": "30 pH", "source": "builtin"}
+{"raw": "31 CO2 gas", "normalized": "31 CO2", "source": "builtin"}
+{"raw": "31 H2O liq", "normalized": "31 H2O", "source": "builtin"}
+{"raw": "31 H2SO4 aq", "normalized": "31 H2SO4", "source": "builtin"}
+{"raw": "31 NaCl aq", "normalized": "31 NaCl", "source": "builtin"}
+{"raw": "31 micromol", "normalized": "31 µM", "source": "builtin"}
+{"raw": "31 millimol", "normalized": "31 mmol", "source": "builtin"}
+{"raw": "31 molarity M", "normalized": "31 M", "source": "builtin"}
+{"raw": "31 pH val", "normalized": "31 pH", "source": "builtin"}
+{"raw": "32 CO2 gas", "normalized": "32 CO2", "source": "builtin"}
+{"raw": "32 H2O liq", "normalized": "32 H2O", "source": "builtin"}
+{"raw": "32 H2SO4 aq", "normalized": "32 H2SO4", "source": "builtin"}
+{"raw": "32 NaCl aq", "normalized": "32 NaCl", "source": "builtin"}
+{"raw": "32 micromol", "normalized": "32 µM", "source": "builtin"}
+{"raw": "32 millimol", "normalized": "32 mmol", "source": "builtin"}
+{"raw": "32 molarity M", "normalized": "32 M", "source": "builtin"}
+{"raw": "32 pH val", "normalized": "32 pH", "source": "builtin"}
+{"raw": "33 CO2 gas", "normalized": "33 CO2", "source": "builtin"}
+{"raw": "33 H2O liq", "normalized": "33 H2O", "source": "builtin"}
+{"raw": "33 H2SO4 aq", "normalized": "33 H2SO4", "source": "builtin"}
+{"raw": "33 NaCl aq", "normalized": "33 NaCl", "source": "builtin"}
+{"raw": "33 micromol", "normalized": "33 µM", "source": "builtin"}
+{"raw": "33 millimol", "normalized": "33 mmol", "source": "builtin"}
+{"raw": "33 molarity M", "normalized": "33 M", "source": "builtin"}
+{"raw": "33 pH val", "normalized": "33 pH", "source": "builtin"}
+{"raw": "34 CO2 gas", "normalized": "34 CO2", "source": "builtin"}
+{"raw": "34 H2O liq", "normalized": "34 H2O", "source": "builtin"}
+{"raw": "34 H2SO4 aq", "normalized": "34 H2SO4", "source": "builtin"}
+{"raw": "34 NaCl aq", "normalized": "34 NaCl", "source": "builtin"}
+{"raw": "34 micromol", "normalized": "34 µM", "source": "builtin"}
+{"raw": "34 millimol", "normalized": "34 mmol", "source": "builtin"}
+{"raw": "34 molarity M", "normalized": "34 M", "source": "builtin"}
+{"raw": "34 pH val", "normalized": "34 pH", "source": "builtin"}
+{"raw": "35 CO2 gas", "normalized": "35 CO2", "source": "builtin"}
+{"raw": "35 H2O liq", "normalized": "35 H2O", "source": "builtin"}
+{"raw": "35 H2SO4 aq", "normalized": "35 H2SO4", "source": "builtin"}
+{"raw": "35 NaCl aq", "normalized": "35 NaCl", "source": "builtin"}
+{"raw": "35 micromol", "normalized": "35 µM", "source": "builtin"}
+{"raw": "35 millimol", "normalized": "35 mmol", "source": "builtin"}
+{"raw": "35 molarity M", "normalized": "35 M", "source": "builtin"}
+{"raw": "35 pH val", "normalized": "35 pH", "source": "builtin"}
+{"raw": "36 CO2 gas", "normalized": "36 CO2", "source": "builtin"}
+{"raw": "36 H2O liq", "normalized": "36 H2O", "source": "builtin"}
+{"raw": "36 H2SO4 aq", "normalized": "36 H2SO4", "source": "builtin"}
+{"raw": "36 NaCl aq", "normalized": "36 NaCl", "source": "builtin"}
+{"raw": "36 micromol", "normalized": "36 µM", "source": "builtin"}
+{"raw": "36 millimol", "normalized": "36 mmol", "source": "builtin"}
+{"raw": "36 molarity M", "normalized": "36 M", "source": "builtin"}
+{"raw": "36 pH val", "normalized": "36 pH", "source": "builtin"}
+{"raw": "37 CO2 gas", "normalized": "37 CO2", "source": "builtin"}
+{"raw": "37 H2O liq", "normalized": "37 H2O", "source": "builtin"}
+{"raw": "37 H2SO4 aq", "normalized": "37 H2SO4", "source": "builtin"}
+{"raw": "37 NaCl aq", "normalized": "37 NaCl", "source": "builtin"}
+{"raw": "37 micromol", "normalized": "37 µM", "source": "builtin"}
+{"raw": "37 millimol", "normalized": "37 mmol", "source": "builtin"}
+{"raw": "37 molarity M", "normalized": "37 M", "source": "builtin"}
+{"raw": "37 pH val", "normalized": "37 pH", "source": "builtin"}
+{"raw": "38 CO2 gas", "normalized": "38 CO2", "source": "builtin"}
+{"raw": "38 H2O liq", "normalized": "38 H2O", "source": "builtin"}
+{"raw": "38 H2SO4 aq", "normalized": "38 H2SO4", "source": "builtin"}
+{"raw": "38 NaCl aq", "normalized": "38 NaCl", "source": "builtin"}
+{"raw": "38 micromol", "normalized": "38 µM", "source": "builtin"}
+{"raw": "38 millimol", "normalized": "38 mmol", "source": "builtin"}
+{"raw": "38 molarity M", "normalized": "38 M", "source": "builtin"}
+{"raw": "38 pH val", "normalized": "38 pH", "source": "builtin"}
+{"raw": "39 CO2 gas", "normalized": "39 CO2", "source": "builtin"}
+{"raw": "39 H2O liq", "normalized": "39 H2O", "source": "builtin"}
+{"raw": "39 H2SO4 aq", "normalized": "39 H2SO4", "source": "builtin"}
+{"raw": "39 NaCl aq", "normalized": "39 NaCl", "source": "builtin"}
+{"raw": "39 micromol", "normalized": "39 µM", "source": "builtin"}
+{"raw": "39 millimol", "normalized": "39 mmol", "source": "builtin"}
+{"raw": "39 molarity M", "normalized": "39 M", "source": "builtin"}
+{"raw": "39 pH val", "normalized": "39 pH", "source": "builtin"}
+{"raw": "4 CO2 gas", "normalized": "4 CO2", "source": "builtin"}
+{"raw": "4 H2O liq", "normalized": "4 H2O", "source": "builtin"}
+{"raw": "4 H2SO4 aq", "normalized": "4 H2SO4", "source": "builtin"}
+{"raw": "4 NaCl aq", "normalized": "4 NaCl", "source": "builtin"}
+{"raw": "4 micromol", "normalized": "4 µM", "source": "builtin"}
+{"raw": "4 millimol", "normalized": "4 mmol", "source": "builtin"}
+{"raw": "4 molarity M", "normalized": "4 M", "source": "builtin"}
+{"raw": "4 pH val", "normalized": "4 pH", "source": "builtin"}
+{"raw": "40 CO2 gas", "normalized": "40 CO2", "source": "builtin"}
+{"raw": "40 H2O liq", "normalized": "40 H2O", "source": "builtin"}
+{"raw": "40 H2SO4 aq", "normalized": "40 H2SO4", "source": "builtin"}
+{"raw": "40 NaCl aq", "normalized": "40 NaCl", "source": "builtin"}
+{"raw": "40 micromol", "normalized": "40 µM", "source": "builtin"}
+{"raw": "40 millimol", "normalized": "40 mmol", "source": "builtin"}
+{"raw": "40 molarity M", "normalized": "40 M", "source": "builtin"}
+{"raw": "40 pH val", "normalized": "40 pH", "source": "builtin"}
+{"raw": "41 CO2 gas", "normalized": "41 CO2", "source": "builtin"}
+{"raw": "41 H2O liq", "normalized": "41 H2O", "source": "builtin"}
+{"raw": "41 H2SO4 aq", "normalized": "41 H2SO4", "source": "builtin"}
+{"raw": "41 NaCl aq", "normalized": "41 NaCl", "source": "builtin"}
+{"raw": "41 micromol", "normalized": "41 µM", "source": "builtin"}
+{"raw": "41 millimol", "normalized": "41 mmol", "source": "builtin"}
+{"raw": "41 molarity M", "normalized": "41 M", "source": "builtin"}
+{"raw": "41 pH val", "normalized": "41 pH", "source": "builtin"}
+{"raw": "42 CO2 gas", "normalized": "42 CO2", "source": "builtin"}
+{"raw": "42 H2O liq", "normalized": "42 H2O", "source": "builtin"}
+{"raw": "42 H2SO4 aq", "normalized": "42 H2SO4", "source": "builtin"}
+{"raw": "42 NaCl aq", "normalized": "42 NaCl", "source": "builtin"}
+{"raw": "42 micromol", "normalized": "42 µM", "source": "builtin"}
+{"raw": "42 millimol", "normalized": "42 mmol", "source": "builtin"}
+{"raw": "42 molarity M", "normalized": "42 M", "source": "builtin"}
+{"raw": "42 pH val", "normalized": "42 pH", "source": "builtin"}
+{"raw": "43 CO2 gas", "normalized": "43 CO2", "source": "builtin"}
+{"raw": "43 H2O liq", "normalized": "43 H2O", "source": "builtin"}
+{"raw": "43 H2SO4 aq", "normalized": "43 H2SO4", "source": "builtin"}
+{"raw": "43 NaCl aq", "normalized": "43 NaCl", "source": "builtin"}
+{"raw": "43 micromol", "normalized": "43 µM", "source": "builtin"}
+{"raw": "43 millimol", "normalized": "43 mmol", "source": "builtin"}
+{"raw": "43 molarity M", "normalized": "43 M", "source": "builtin"}
+{"raw": "43 pH val", "normalized": "43 pH", "source": "builtin"}
+{"raw": "44 CO2 gas", "normalized": "44 CO2", "source": "builtin"}
+{"raw": "44 H2O liq", "normalized": "44 H2O", "source": "builtin"}
+{"raw": "44 H2SO4 aq", "normalized": "44 H2SO4", "source": "builtin"}
+{"raw": "44 NaCl aq", "normalized": "44 NaCl", "source": "builtin"}
+{"raw": "44 micromol", "normalized": "44 µM", "source": "builtin"}
+{"raw": "44 millimol", "normalized": "44 mmol", "source": "builtin"}
+{"raw": "44 molarity M", "normalized": "44 M", "source": "builtin"}
+{"raw": "44 pH val", "normalized": "44 pH", "source": "builtin"}
+{"raw": "45 CO2 gas", "normalized": "45 CO2", "source": "builtin"}
+{"raw": "45 H2O liq", "normalized": "45 H2O", "source": "builtin"}
+{"raw": "45 H2SO4 aq", "normalized": "45 H2SO4", "source": "builtin"}
+{"raw": "45 NaCl aq", "normalized": "45 NaCl", "source": "builtin"}
+{"raw": "45 micromol", "normalized": "45 µM", "source": "builtin"}
+{"raw": "45 millimol", "normalized": "45 mmol", "source": "builtin"}
+{"raw": "45 molarity M", "normalized": "45 M", "source": "builtin"}
+{"raw": "45 pH val", "normalized": "45 pH", "source": "builtin"}
+{"raw": "46 CO2 gas", "normalized": "46 CO2", "source": "builtin"}
+{"raw": "46 H2O liq", "normalized": "46 H2O", "source": "builtin"}
+{"raw": "46 H2SO4 aq", "normalized": "46 H2SO4", "source": "builtin"}
+{"raw": "46 NaCl aq", "normalized": "46 NaCl", "source": "builtin"}
+{"raw": "46 micromol", "normalized": "46 µM", "source": "builtin"}
+{"raw": "46 millimol", "normalized": "46 mmol", "source": "builtin"}
+{"raw": "46 molarity M", "normalized": "46 M", "source": "builtin"}
+{"raw": "46 pH val", "normalized": "46 pH", "source": "builtin"}
+{"raw": "47 CO2 gas", "normalized": "47 CO2", "source": "builtin"}
+{"raw": "47 H2O liq", "normalized": "47 H2O", "source": "builtin"}
+{"raw": "47 H2SO4 aq", "normalized": "47 H2SO4", "source": "builtin"}
+{"raw": "47 NaCl aq", "normalized": "47 NaCl", "source": "builtin"}
+{"raw": "47 micromol", "normalized": "47 µM", "source": "builtin"}
+{"raw": "47 millimol", "normalized": "47 mmol", "source": "builtin"}
+{"raw": "47 molarity M", "normalized": "47 M", "source": "builtin"}
+{"raw": "47 pH val", "normalized": "47 pH", "source": "builtin"}
+{"raw": "48 CO2 gas", "normalized": "48 CO2", "source": "builtin"}
+{"raw": "48 H2O liq", "normalized": "48 H2O", "source": "builtin"}
+{"raw": "48 H2SO4 aq", "normalized": "48 H2SO4", "source": "builtin"}
+{"raw": "48 NaCl aq", "normalized": "48 NaCl", "source": "builtin"}
+{"raw": "48 micromol", "normalized": "48 µM", "source": "builtin"}
+{"raw": "48 millimol", "normalized": "48 mmol", "source": "builtin"}
+{"raw": "48 molarity M", "normalized": "48 M", "source": "builtin"}
+{"raw": "48 pH val", "normalized": "48 pH", "source": "builtin"}
+{"raw": "49 CO2 gas", "normalized": "49 CO2", "source": "builtin"}
+{"raw": "49 H2O liq", "normalized": "49 H2O", "source": "builtin"}
+{"raw": "49 H2SO4 aq", "normalized": "49 H2SO4", "source": "builtin"}
+{"raw": "49 NaCl aq", "normalized": "49 NaCl", "source": "builtin"}
+{"raw": "49 micromol", "normalized": "49 µM", "source": "builtin"}
+{"raw": "49 millimol", "normalized": "49 mmol", "source": "builtin"}
+{"raw": "49 molarity M", "normalized": "49 M", "source": "builtin"}
+{"raw": "49 pH val", "normalized": "49 pH", "source": "builtin"}
+{"raw": "5 CO2 gas", "normalized": "5 CO2", "source": "builtin"}
+{"raw": "5 H2O liq", "normalized": "5 H2O", "source": "builtin"}
+{"raw": "5 H2SO4 aq", "normalized": "5 H2SO4", "source": "builtin"}
+{"raw": "5 NaCl aq", "normalized": "5 NaCl", "source": "builtin"}
+{"raw": "5 micromol", "normalized": "5 µM", "source": "builtin"}
+{"raw": "5 milimol", "normalized": "5 mmol", "source": "builtin"}
+{"raw": "5 millimol", "normalized": "5 mmol", "source": "builtin"}
+{"raw": "5 molarity M", "normalized": "5 M", "source": "builtin"}
+{"raw": "5 pH val", "normalized": "5 pH", "source": "builtin"}
+{"raw": "50 CO2 gas", "normalized": "50 CO2", "source": "builtin"}
+{"raw": "50 H2O liq", "normalized": "50 H2O", "source": "builtin"}
+{"raw": "50 H2SO4 aq", "normalized": "50 H2SO4", "source": "builtin"}
+{"raw": "50 NaCl aq", "normalized": "50 NaCl", "source": "builtin"}
+{"raw": "50 micromol", "normalized": "50 µM", "source": "builtin"}
+{"raw": "50 millimol", "normalized": "50 mmol", "source": "builtin"}
+{"raw": "50 molarity M", "normalized": "50 M", "source": "builtin"}
+{"raw": "50 pH val", "normalized": "50 pH", "source": "builtin"}
+{"raw": "51 CO2 gas", "normalized": "51 CO2", "source": "builtin"}
+{"raw": "51 H2O liq", "normalized": "51 H2O", "source": "builtin"}
+{"raw": "51 H2SO4 aq", "normalized": "51 H2SO4", "source": "builtin"}
+{"raw": "51 NaCl aq", "normalized": "51 NaCl", "source": "builtin"}
+{"raw": "51 micromol", "normalized": "51 µM", "source": "builtin"}
+{"raw": "51 millimol", "normalized": "51 mmol", "source": "builtin"}
+{"raw": "51 molarity M", "normalized": "51 M", "source": "builtin"}
+{"raw": "51 pH val", "normalized": "51 pH", "source": "builtin"}
+{"raw": "52 CO2 gas", "normalized": "52 CO2", "source": "builtin"}
+{"raw": "52 H2O liq", "normalized": "52 H2O", "source": "builtin"}
+{"raw": "52 H2SO4 aq", "normalized": "52 H2SO4", "source": "builtin"}
+{"raw": "52 NaCl aq", "normalized": "52 NaCl", "source": "builtin"}
+{"raw": "52 micromol", "normalized": "52 µM", "source": "builtin"}
+{"raw": "52 millimol", "normalized": "52 mmol", "source": "builtin"}
+{"raw": "52 molarity M", "normalized": "52 M", "source": "builtin"}
+{"raw": "52 pH val", "normalized": "52 pH", "source": "builtin"}
+{"raw": "53 CO2 gas", "normalized": "53 CO2", "source": "builtin"}
+{"raw": "53 H2O liq", "normalized": "53 H2O", "source": "builtin"}
+{"raw": "53 H2SO4 aq", "normalized": "53 H2SO4", "source": "builtin"}
+{"raw": "53 NaCl aq", "normalized": "53 NaCl", "source": "builtin"}
+{"raw": "53 micromol", "normalized": "53 µM", "source": "builtin"}
+{"raw": "53 millimol", "normalized": "53 mmol", "source": "builtin"}
+{"raw": "53 molarity M", "normalized": "53 M", "source": "builtin"}
+{"raw": "53 pH val", "normalized": "53 pH", "source": "builtin"}
+{"raw": "54 CO2 gas", "normalized": "54 CO2", "source": "builtin"}
+{"raw": "54 H2O liq", "normalized": "54 H2O", "source": "builtin"}
+{"raw": "54 H2SO4 aq", "normalized": "54 H2SO4", "source": "builtin"}
+{"raw": "54 NaCl aq", "normalized": "54 NaCl", "source": "builtin"}
+{"raw": "54 micromol", "normalized": "54 µM", "source": "builtin"}
+{"raw": "54 millimol", "normalized": "54 mmol", "source": "builtin"}
+{"raw": "54 molarity M", "normalized": "54 M", "source": "builtin"}
+{"raw": "54 pH val", "normalized": "54 pH", "source": "builtin"}
+{"raw": "55 CO2 gas", "normalized": "55 CO2", "source": "builtin"}
+{"raw": "55 H2O liq", "normalized": "55 H2O", "source": "builtin"}
+{"raw": "55 H2SO4 aq", "normalized": "55 H2SO4", "source": "builtin"}
+{"raw": "6 CO2 gas", "normalized": "6 CO2", "source": "builtin"}
+{"raw": "6 H2O liq", "normalized": "6 H2O", "source": "builtin"}
+{"raw": "6 H2SO4 aq", "normalized": "6 H2SO4", "source": "builtin"}
+{"raw": "6 NaCl aq", "normalized": "6 NaCl", "source": "builtin"}
+{"raw": "6 micromol", "normalized": "6 µM", "source": "builtin"}
+{"raw": "6 millimol", "normalized": "6 mmol", "source": "builtin"}
+{"raw": "6 molar", "normalized": "6 M", "source": "builtin"}
+{"raw": "6 molarity M", "normalized": "6 M", "source": "builtin"}
+{"raw": "6 pH val", "normalized": "6 pH", "source": "builtin"}
+{"raw": "7 CO2 gas", "normalized": "7 CO2", "source": "builtin"}
+{"raw": "7 H2O liq", "normalized": "7 H2O", "source": "builtin"}
+{"raw": "7 H2SO4 aq", "normalized": "7 H2SO4", "source": "builtin"}
+{"raw": "7 NaCl aq", "normalized": "7 NaCl", "source": "builtin"}
+{"raw": "7 micromol", "normalized": "7 µM", "source": "builtin"}
+{"raw": "7 milimolar", "normalized": "7 mM", "source": "builtin"}
+{"raw": "7 millimol", "normalized": "7 mmol", "source": "builtin"}
+{"raw": "7 molarity M", "normalized": "7 M", "source": "builtin"}
+{"raw": "7 pH val", "normalized": "7 pH", "source": "builtin"}
+{"raw": "8 CO2 gas", "normalized": "8 CO2", "source": "builtin"}
+{"raw": "8 H2O liq", "normalized": "8 H2O", "source": "builtin"}
+{"raw": "8 H2SO4 aq", "normalized": "8 H2SO4", "source": "builtin"}
+{"raw": "8 NaCl aq", "normalized": "8 NaCl", "source": "builtin"}
+{"raw": "8 micromol", "normalized": "8 µM", "source": "builtin"}
+{"raw": "8 micromolar", "normalized": "8 µM", "source": "builtin"}
+{"raw": "8 millimol", "normalized": "8 mmol", "source": "builtin"}
+{"raw": "8 molarity M", "normalized": "8 M", "source": "builtin"}
+{"raw": "8 pH val", "normalized": "8 pH", "source": "builtin"}
+{"raw": "9 CO2 gas", "normalized": "9 CO2", "source": "builtin"}
+{"raw": "9 H2O liq", "normalized": "9 H2O", "source": "builtin"}
+{"raw": "9 H2SO4 aq", "normalized": "9 H2SO4", "source": "builtin"}
+{"raw": "9 NaCl aq", "normalized": "9 NaCl", "source": "builtin"}
+{"raw": "9 micromol", "normalized": "9 µM", "source": "builtin"}
+{"raw": "9 millimol", "normalized": "9 mmol", "source": "builtin"}
+{"raw": "9 molarity M", "normalized": "9 M", "source": "builtin"}
+{"raw": "9 moles por litro", "normalized": "9 mol/L", "source": "builtin"}
+{"raw": "9 pH val", "normalized": "9 pH", "source": "builtin"}
+{"raw": "Al 3 plus", "normalized": "Al3+", "source": "builtin"}
+{"raw": "Br minus", "normalized": "Br-", "source": "builtin"}
+{"raw": "C H 4", "normalized": "CH4", "source": "builtin"}
+{"raw": "C O 2", "normalized": "CO2", "source": "builtin"}
+{"raw": "C a C O 3", "normalized": "CaCO3", "source": "builtin"}
+{"raw": "Ca 2 plus", "normalized": "Ca2+", "source": "builtin"}
+{"raw": "Cl minus", "normalized": "Cl-", "source": "builtin"}
+{"raw": "Cu 2 plus", "normalized": "Cu2+", "source": "builtin"}
+{"raw": "F minus", "normalized": "F-", "source": "builtin"}
+{"raw": "Fe 3 plus", "normalized": "Fe3+", "source": "builtin"}
+{"raw": "H 2", "normalized": "H2", "source": "builtin"}
+{"raw": "H 2 O", "normalized": "H2O", "source": "builtin"}
+{"raw": "H 2 O 2", "normalized": "H2O2", "source": "builtin"}
+{"raw": "H 2 S O 4", "normalized": "H2SO4", "source": "builtin"}
+{"raw": "H C l", "normalized": "HCl", "source": "builtin"}
+{"raw": "Mg 2 plus", "normalized": "Mg2+", "source": "builtin"}
+{"raw": "N 2", "normalized": "N2", "source": "builtin"}
+{"raw": "N H 3", "normalized": "NH3", "source": "builtin"}
+{"raw": "N a C l", "normalized": "NaCl", "source": "builtin"}
+{"raw": "Na plus", "normalized": "Na+", "source": "builtin"}
+{"raw": "O 2", "normalized": "O2", "source": "builtin"}
+{"raw": "Zn 2 plus", "normalized": "Zn2+", "source": "builtin"}
+{"raw": "carbonato de calcio", "normalized": "CaCO3", "source": "builtin"}
+{"raw": "dióxido de carbono", "normalized": "CO2", "source": "builtin"}
+{"raw": "monóxido de carbono", "normalized": "CO", "source": "builtin"}
+{"raw": "peróxido de hidrógeno", "normalized": "H2O2", "source": "builtin"}
+{"raw": "ácido cl", "normalized": "HCl", "source": "builtin"}
+{"raw": "ácido nítrico", "normalized": "HNO3", "source": "builtin"}
+{"raw": "ácido sulfúrico", "normalized": "H2SO4", "source": "builtin"}

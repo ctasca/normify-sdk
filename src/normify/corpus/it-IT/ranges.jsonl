@@ -1,0 +1,180 @@
+{"raw": "09:00 a 17:00", "normalized": "09:00-17:00", "source": "builtin"}
+{"raw": "10 a 20", "normalized": "10-20", "source": "builtin"}
+{"raw": "10 a 20 kg", "normalized": "10-20 kg", "source": "builtin"}
+{"raw": "10 a 20ish", "normalized": "10-20", "source": "builtin"}
+{"raw": "10 e 20%", "normalized": "10-20%", "source": "builtin"}
+{"raw": "10 fino a 20", "normalized": "10-20", "source": "builtin"}
+{"raw": "10 fino a 20ish", "normalized": "10-20", "source": "builtin"}
+{"raw": "100 a 110ish", "normalized": "100-110", "source": "builtin"}
+{"raw": "100 fino a 110ish", "normalized": "100-110", "source": "builtin"}
+{"raw": "105 a 115ish", "normalized": "105-115", "source": "builtin"}
+{"raw": "105 fino a 115ish", "normalized": "105-115", "source": "builtin"}
+{"raw": "110 a 120ish", "normalized": "110-120", "source": "builtin"}
+{"raw": "110 fino a 120ish", "normalized": "110-120", "source": "builtin"}
+{"raw": "115 a 125ish", "normalized": "115-125", "source": "builtin"}
+{"raw": "115 fino a 125ish", "normalized": "115-125", "source": "builtin"}
+{"raw": "120 a 130ish", "normalized": "120-130", "source": "builtin"}
+{"raw": "120 fino a 130ish", "normalized": "120-130", "source": "builtin"}
+{"raw": "125 a 135ish", "normalized": "125-135", "source": "builtin"}
+{"raw": "125 fino a 135ish", "normalized": "125-135", "source": "builtin"}
+{"raw": "130 a 140ish", "normalized": "130-140", "source": "builtin"}
+{"raw": "130 fino a 140ish", "normalized": "130-140", "source": "builtin"}
+{"raw": "135 a 145ish", "normalized": "135-145", "source": "builtin"}
+{"raw": "135 fino a 145ish", "normalized": "135-145", "source": "builtin"}
+{"raw": "140 a 150ish", "normalized": "140-150", "source": "builtin"}
+{"raw": "140 fino a 150ish", "normalized": "140-150", "source": "builtin"}
+{"raw": "145 a 155ish", "normalized": "145-155", "source": "builtin"}
+{"raw": "145 fino a 155ish", "normalized": "145-155", "source": "builtin"}
+{"raw": "15 a 25ish", "normalized": "15-25", "source": "builtin"}
+{"raw": "15 fino a 25ish", "normalized": "15-25", "source": "builtin"}
+{"raw": "150 a 160ish", "normalized": "150-160", "source": "builtin"}
+{"raw": "150 fino a 160ish", "normalized": "150-160", "source": "builtin"}
+{"raw": "155 a 165ish", "normalized": "155-165", "source": "builtin"}
+{"raw": "155 fino a 165ish", "normalized": "155-165", "source": "builtin"}
+{"raw": "160 a 170ish", "normalized": "160-170", "source": "builtin"}
+{"raw": "160 fino a 170ish", "normalized": "160-170", "source": "builtin"}
+{"raw": "165 a 175ish", "normalized": "165-175", "source": "builtin"}
+{"raw": "165 fino a 175ish", "normalized": "165-175", "source": "builtin"}
+{"raw": "170 a 180ish", "normalized": "170-180", "source": "builtin"}
+{"raw": "170 fino a 180ish", "normalized": "170-180", "source": "builtin"}
+{"raw": "175 fino a 185ish", "normalized": "175-185", "source": "builtin"}
+{"raw": "20 a 30ish", "normalized": "20-30", "source": "builtin"}
+{"raw": "20 fino a 30ish", "normalized": "20-30", "source": "builtin"}
+{"raw": "25 a 35ish", "normalized": "25-35", "source": "builtin"}
+{"raw": "25 fino a 35ish", "normalized": "25-35", "source": "builtin"}
+{"raw": "30 a 40ish", "normalized": "30-40", "source": "builtin"}
+{"raw": "30 fino a 40ish", "normalized": "30-40", "source": "builtin"}
+{"raw": "35 a 45ish", "normalized": "35-45", "source": "builtin"}
+{"raw": "35 fino a 45ish", "normalized": "35-45", "source": "builtin"}
+{"raw": "37 a 39°C", "normalized": "37-39°C", "source": "builtin"}
+{"raw": "40 a 50ish", "normalized": "40-50", "source": "builtin"}
+{"raw": "40 fino a 50ish", "normalized": "40-50", "source": "builtin"}
+{"raw": "45 a 55ish", "normalized": "45-55", "source": "builtin"}
+{"raw": "45 fino a 55ish", "normalized": "45-55", "source": "builtin"}
+{"raw": "5 a 15ish", "normalized": "5-15", "source": "builtin"}
+{"raw": "5 e 10", "normalized": "5-10", "source": "builtin"}
+{"raw": "5 fino a 15ish", "normalized": "5-15", "source": "builtin"}
+{"raw": "50 a 60ish", "normalized": "50-60", "source": "builtin"}
+{"raw": "50 fino a 60ish", "normalized": "50-60", "source": "builtin"}
+{"raw": "55 a 65ish", "normalized": "55-65", "source": "builtin"}
+{"raw": "55 fino a 65ish", "normalized": "55-65", "source": "builtin"}
+{"raw": "60 a 70ish", "normalized": "60-70", "source": "builtin"}
+{"raw": "60 fino a 70ish", "normalized": "60-70", "source": "builtin"}
+{"raw": "65 a 75ish", "normalized": "65-75", "source": "builtin"}
+{"raw": "65 fino a 75ish", "normalized": "65-75", "source": "builtin"}
+{"raw": "70 a 80ish", "normalized": "70-80", "source": "builtin"}
+{"raw": "70 fino a 80ish", "normalized": "70-80", "source": "builtin"}
+{"raw": "75 a 85ish", "normalized": "75-85", "source": "builtin"}
+{"raw": "75 fino a 85ish", "normalized": "75-85", "source": "builtin"}
+{"raw": "80 a 90ish", "normalized": "80-90", "source": "builtin"}
+{"raw": "80 fino a 90ish", "normalized": "80-90", "source": "builtin"}
+{"raw": "85 a 95ish", "normalized": "85-95", "source": "builtin"}
+{"raw": "85 fino a 95ish", "normalized": "85-95", "source": "builtin"}
+{"raw": "90 a 100ish", "normalized": "90-100", "source": "builtin"}
+{"raw": "90 fino a 100ish", "normalized": "90-100", "source": "builtin"}
+{"raw": "95 a 105ish", "normalized": "95-105", "source": "builtin"}
+{"raw": "95 fino a 105ish", "normalized": "95-105", "source": "builtin"}
+{"raw": "da 10 a €20", "normalized": "€10-€20", "source": "builtin"}
+{"raw": "da lunedì a ven", "normalized": "Lun-Ven", "source": "builtin"}
+{"raw": "più o meno 10 a 20", "normalized": "più o meno 10-20", "source": "builtin"}
+{"raw": "più o meno 100 a 110", "normalized": "più o meno 100-110", "source": "builtin"}
+{"raw": "più o meno 105 a 115", "normalized": "più o meno 105-115", "source": "builtin"}
+{"raw": "più o meno 110 a 120", "normalized": "più o meno 110-120", "source": "builtin"}
+{"raw": "più o meno 115 a 125", "normalized": "più o meno 115-125", "source": "builtin"}
+{"raw": "più o meno 120 a 130", "normalized": "più o meno 120-130", "source": "builtin"}
+{"raw": "più o meno 125 a 135", "normalized": "più o meno 125-135", "source": "builtin"}
+{"raw": "più o meno 130 a 140", "normalized": "più o meno 130-140", "source": "builtin"}
+{"raw": "più o meno 135 a 145", "normalized": "più o meno 135-145", "source": "builtin"}
+{"raw": "più o meno 140 a 150", "normalized": "più o meno 140-150", "source": "builtin"}
+{"raw": "più o meno 145 a 155", "normalized": "più o meno 145-155", "source": "builtin"}
+{"raw": "più o meno 15 a 25", "normalized": "più o meno 15-25", "source": "builtin"}
+{"raw": "più o meno 150 a 160", "normalized": "più o meno 150-160", "source": "builtin"}
+{"raw": "più o meno 155 a 165", "normalized": "più o meno 155-165", "source": "builtin"}
+{"raw": "più o meno 160 a 170", "normalized": "più o meno 160-170", "source": "builtin"}
+{"raw": "più o meno 165 a 175", "normalized": "più o meno 165-175", "source": "builtin"}
+{"raw": "più o meno 170 a 180", "normalized": "più o meno 170-180", "source": "builtin"}
+{"raw": "più o meno 20 a 30", "normalized": "più o meno 20-30", "source": "builtin"}
+{"raw": "più o meno 25 a 35", "normalized": "più o meno 25-35", "source": "builtin"}
+{"raw": "più o meno 30 a 40", "normalized": "più o meno 30-40", "source": "builtin"}
+{"raw": "più o meno 35 a 45", "normalized": "più o meno 35-45", "source": "builtin"}
+{"raw": "più o meno 40 a 50", "normalized": "più o meno 40-50", "source": "builtin"}
+{"raw": "più o meno 45 a 55", "normalized": "più o meno 45-55", "source": "builtin"}
+{"raw": "più o meno 5 a 15", "normalized": "più o meno 5-15", "source": "builtin"}
+{"raw": "più o meno 50 a 60", "normalized": "più o meno 50-60", "source": "builtin"}
+{"raw": "più o meno 55 a 65", "normalized": "più o meno 55-65", "source": "builtin"}
+{"raw": "più o meno 60 a 70", "normalized": "più o meno 60-70", "source": "builtin"}
+{"raw": "più o meno 65 a 75", "normalized": "più o meno 65-75", "source": "builtin"}
+{"raw": "più o meno 70 a 80", "normalized": "più o meno 70-80", "source": "builtin"}
+{"raw": "più o meno 75 a 85", "normalized": "più o meno 75-85", "source": "builtin"}
+{"raw": "più o meno 80 a 90", "normalized": "più o meno 80-90", "source": "builtin"}
+{"raw": "più o meno 85 a 95", "normalized": "più o meno 85-95", "source": "builtin"}
+{"raw": "più o meno 90 a 100", "normalized": "più o meno 90-100", "source": "builtin"}
+{"raw": "più o meno 95 a 105", "normalized": "più o meno 95-105", "source": "builtin"}
+{"raw": "rng 10..20", "normalized": "10-20", "source": "builtin"}
+{"raw": "rng 100..110", "normalized": "100-110", "source": "builtin"}
+{"raw": "rng 105..115", "normalized": "105-115", "source": "builtin"}
+{"raw": "rng 110..120", "normalized": "110-120", "source": "builtin"}
+{"raw": "rng 115..125", "normalized": "115-125", "source": "builtin"}
+{"raw": "rng 120..130", "normalized": "120-130", "source": "builtin"}
+{"raw": "rng 125..135", "normalized": "125-135", "source": "builtin"}
+{"raw": "rng 130..140", "normalized": "130-140", "source": "builtin"}
+{"raw": "rng 135..145", "normalized": "135-145", "source": "builtin"}
+{"raw": "rng 140..150", "normalized": "140-150", "source": "builtin"}
+{"raw": "rng 145..155", "normalized": "145-155", "source": "builtin"}
+{"raw": "rng 15..25", "normalized": "15-25", "source": "builtin"}
+{"raw": "rng 150..160", "normalized": "150-160", "source": "builtin"}
+{"raw": "rng 155..165", "normalized": "155-165", "source": "builtin"}
+{"raw": "rng 160..170", "normalized": "160-170", "source": "builtin"}
+{"raw": "rng 165..175", "normalized": "165-175", "source": "builtin"}
+{"raw": "rng 170..180", "normalized": "170-180", "source": "builtin"}
+{"raw": "rng 20..30", "normalized": "20-30", "source": "builtin"}
+{"raw": "rng 25..35", "normalized": "25-35", "source": "builtin"}
+{"raw": "rng 30..40", "normalized": "30-40", "source": "builtin"}
+{"raw": "rng 35..45", "normalized": "35-45", "source": "builtin"}
+{"raw": "rng 40..50", "normalized": "40-50", "source": "builtin"}
+{"raw": "rng 45..55", "normalized": "45-55", "source": "builtin"}
+{"raw": "rng 5..15", "normalized": "5-15", "source": "builtin"}
+{"raw": "rng 50..60", "normalized": "50-60", "source": "builtin"}
+{"raw": "rng 55..65", "normalized": "55-65", "source": "builtin"}
+{"raw": "rng 60..70", "normalized": "60-70", "source": "builtin"}
+{"raw": "rng 65..75", "normalized": "65-75", "source": "builtin"}
+{"raw": "rng 70..80", "normalized": "70-80", "source": "builtin"}
+{"raw": "rng 75..85", "normalized": "75-85", "source": "builtin"}
+{"raw": "rng 80..90", "normalized": "80-90", "source": "builtin"}
+{"raw": "rng 85..95", "normalized": "85-95", "source": "builtin"}
+{"raw": "rng 90..100", "normalized": "90-100", "source": "builtin"}
+{"raw": "rng 95..105", "normalized": "95-105", "source": "builtin"}
+{"raw": "sui 10 a 20", "normalized": "sui 10-20", "source": "builtin"}
+{"raw": "sui 100 a 110", "normalized": "sui 100-110", "source": "builtin"}
+{"raw": "sui 105 a 115", "normalized": "sui 105-115", "source": "builtin"}
+{"raw": "sui 110 a 120", "normalized": "sui 110-120", "source": "builtin"}
+{"raw": "sui 115 a 125", "normalized": "sui 115-125", "source": "builtin"}
+{"raw": "sui 120 a 130", "normalized": "sui 120-130", "source": "builtin"}
+{"raw": "sui 125 a 135", "normalized": "sui 125-135", "source": "builtin"}
+{"raw": "sui 130 a 140", "normalized": "sui 130-140", "source": "builtin"}
+{"raw": "sui 135 a 145", "normalized": "sui 135-145", "source": "builtin"}
+{"raw": "sui 140 a 150", "normalized": "sui 140-150", "source": "builtin"}
+{"raw": "sui 145 a 155", "normalized": "sui 145-155", "source": "builtin"}
+{"raw": "sui 15 a 25", "normalized": "sui 15-25", "source": "builtin"}
+{"raw": "sui 150 a 160", "normalized": "sui 150-160", "source": "builtin"}
+{"raw": "sui 155 a 165", "normalized": "sui 155-165", "source": "builtin"}
+{"raw": "sui 160 a 170", "normalized": "sui 160-170", "source": "builtin"}
+{"raw": "sui 165 a 175", "normalized": "sui 165-175", "source": "builtin"}
+{"raw": "sui 170 a 180", "normalized": "sui 170-180", "source": "builtin"}
+{"raw": "sui 20 a 30", "normalized": "sui 20-30", "source": "builtin"}
+{"raw": "sui 25 a 35", "normalized": "sui 25-35", "source": "builtin"}
+{"raw": "sui 30 a 40", "normalized": "sui 30-40", "source": "builtin"}
+{"raw": "sui 35 a 45", "normalized": "sui 35-45", "source": "builtin"}
+{"raw": "sui 40 a 50", "normalized": "sui 40-50", "source": "builtin"}
+{"raw": "sui 45 a 55", "normalized": "sui 45-55", "source": "builtin"}
+{"raw": "sui 5 a 15", "normalized": "sui 5-15", "source": "builtin"}
+{"raw": "sui 50 a 60", "normalized": "sui 50-60", "source": "builtin"}
+{"raw": "sui 55 a 65", "normalized": "sui 55-65", "source": "builtin"}
+{"raw": "sui 60 a 70", "normalized": "sui 60-70", "source": "builtin"}
+{"raw": "sui 65 a 75", "normalized": "sui 65-75", "source": "builtin"}
+{"raw": "sui 70 a 80", "normalized": "sui 70-80", "source": "builtin"}
+{"raw": "sui 75 a 85", "normalized": "sui 75-85", "source": "builtin"}
+{"raw": "sui 80 a 90", "normalized": "sui 80-90", "source": "builtin"}
+{"raw": "sui 85 a 95", "normalized": "sui 85-95", "source": "builtin"}
+{"raw": "sui 90 a 100", "normalized": "sui 90-100", "source": "builtin"}
+{"raw": "sui 95 a 105", "normalized": "sui 95-105", "source": "builtin"}

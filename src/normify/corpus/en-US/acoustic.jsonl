@@ -1,0 +1,300 @@
+{"raw": "ate hundred", "normalized": "eight hundred", "source": "builtin"}
+{"raw": "for hundred", "normalized": "four hundred", "source": "builtin"}
+{"raw": "like like eighty item 17", "normalized": "eighty item 17", "source": "builtin"}
+{"raw": "like like eighty item 27", "normalized": "eighty item 27", "source": "builtin"}
+{"raw": "like like eighty item 37", "normalized": "eighty item 37", "source": "builtin"}
+{"raw": "like like eighty item 47", "normalized": "eighty item 47", "source": "builtin"}
+{"raw": "like like eighty item 57", "normalized": "eighty item 57", "source": "builtin"}
+{"raw": "like like eighty item 67", "normalized": "eighty item 67", "source": "builtin"}
+{"raw": "like like eighty item 7", "normalized": "eighty item 7", "source": "builtin"}
+{"raw": "like like fifty item 14", "normalized": "fifty item 14", "source": "builtin"}
+{"raw": "like like fifty item 24", "normalized": "fifty item 24", "source": "builtin"}
+{"raw": "like like fifty item 34", "normalized": "fifty item 34", "source": "builtin"}
+{"raw": "like like fifty item 4", "normalized": "fifty item 4", "source": "builtin"}
+{"raw": "like like fifty item 44", "normalized": "fifty item 44", "source": "builtin"}
+{"raw": "like like fifty item 54", "normalized": "fifty item 54", "source": "builtin"}
+{"raw": "like like fifty item 64", "normalized": "fifty item 64", "source": "builtin"}
+{"raw": "like like forty item 13", "normalized": "forty item 13", "source": "builtin"}
+{"raw": "like like forty item 23", "normalized": "forty item 23", "source": "builtin"}
+{"raw": "like like forty item 3", "normalized": "forty item 3", "source": "builtin"}
+{"raw": "like like forty item 33", "normalized": "forty item 33", "source": "builtin"}
+{"raw": "like like forty item 43", "normalized": "forty item 43", "source": "builtin"}
+{"raw": "like like forty item 53", "normalized": "forty item 53", "source": "builtin"}
+{"raw": "like like forty item 63", "normalized": "forty item 63", "source": "builtin"}
+{"raw": "like like hunnid item 19", "normalized": "hunnid item 19", "source": "builtin"}
+{"raw": "like like hunnid item 29", "normalized": "hunnid item 29", "source": "builtin"}
+{"raw": "like like hunnid item 39", "normalized": "hunnid item 39", "source": "builtin"}
+{"raw": "like like hunnid item 49", "normalized": "hunnid item 49", "source": "builtin"}
+{"raw": "like like hunnid item 59", "normalized": "hunnid item 59", "source": "builtin"}
+{"raw": "like like hunnid item 69", "normalized": "hunnid item 69", "source": "builtin"}
+{"raw": "like like hunnid item 9", "normalized": "hunnid item 9", "source": "builtin"}
+{"raw": "like like ninety item 18", "normalized": "ninety item 18", "source": "builtin"}
+{"raw": "like like ninety item 28", "normalized": "ninety item 28", "source": "builtin"}
+{"raw": "like like ninety item 38", "normalized": "ninety item 38", "source": "builtin"}
+{"raw": "like like ninety item 48", "normalized": "ninety item 48", "source": "builtin"}
+{"raw": "like like ninety item 58", "normalized": "ninety item 58", "source": "builtin"}
+{"raw": "like like ninety item 68", "normalized": "ninety item 68", "source": "builtin"}
+{"raw": "like like ninety item 8", "normalized": "ninety item 8", "source": "builtin"}
+{"raw": "like like seventy item 16", "normalized": "seventy item 16", "source": "builtin"}
+{"raw": "like like seventy item 26", "normalized": "seventy item 26", "source": "builtin"}
+{"raw": "like like seventy item 36", "normalized": "seventy item 36", "source": "builtin"}
+{"raw": "like like seventy item 46", "normalized": "seventy item 46", "source": "builtin"}
+{"raw": "like like seventy item 56", "normalized": "seventy item 56", "source": "builtin"}
+{"raw": "like like seventy item 6", "normalized": "seventy item 6", "source": "builtin"}
+{"raw": "like like seventy item 66", "normalized": "seventy item 66", "source": "builtin"}
+{"raw": "like like sixty item 15", "normalized": "sixty item 15", "source": "builtin"}
+{"raw": "like like sixty item 25", "normalized": "sixty item 25", "source": "builtin"}
+{"raw": "like like sixty item 35", "normalized": "sixty item 35", "source": "builtin"}
+{"raw": "like like sixty item 45", "normalized": "sixty item 45", "source": "builtin"}
+{"raw": "like like sixty item 5", "normalized": "sixty item 5", "source": "builtin"}
+{"raw": "like like sixty item 55", "normalized": "sixty item 55", "source": "builtin"}
+{"raw": "like like sixty item 65", "normalized": "sixty item 65", "source": "builtin"}
+{"raw": "like like ten item 10", "normalized": "ten item 10", "source": "builtin"}
+{"raw": "like like ten item 20", "normalized": "ten item 20", "source": "builtin"}
+{"raw": "like like ten item 30", "normalized": "ten item 30", "source": "builtin"}
+{"raw": "like like ten item 40", "normalized": "ten item 40", "source": "builtin"}
+{"raw": "like like ten item 50", "normalized": "ten item 50", "source": "builtin"}
+{"raw": "like like ten item 60", "normalized": "ten item 60", "source": "builtin"}
+{"raw": "like like thirty item 12", "normalized": "thirty item 12", "source": "builtin"}
+{"raw": "like like thirty item 2", "normalized": "thirty item 2", "source": "builtin"}
+{"raw": "like like thirty item 22", "normalized": "thirty item 22", "source": "builtin"}
+{"raw": "like like thirty item 32", "normalized": "thirty item 32", "source": "builtin"}
+{"raw": "like like thirty item 42", "normalized": "thirty item 42", "source": "builtin"}
+{"raw": "like like thirty item 52", "normalized": "thirty item 52", "source": "builtin"}
+{"raw": "like like thirty item 62", "normalized": "thirty item 62", "source": "builtin"}
+{"raw": "like like twenny item 1", "normalized": "twenny item 1", "source": "builtin"}
+{"raw": "like like twenny item 11", "normalized": "twenny item 11", "source": "builtin"}
+{"raw": "like like twenny item 21", "normalized": "twenny item 21", "source": "builtin"}
+{"raw": "like like twenny item 31", "normalized": "twenny item 31", "source": "builtin"}
+{"raw": "like like twenny item 41", "normalized": "twenny item 41", "source": "builtin"}
+{"raw": "like like twenny item 51", "normalized": "twenny item 51", "source": "builtin"}
+{"raw": "like like twenny item 61", "normalized": "twenny item 61", "source": "builtin"}
+{"raw": "say basically eighty eighty now 17", "normalized": "say eighty now 17", "source": "builtin"}
+{"raw": "say basically eighty eighty now 27", "normalized": "say eighty now 27", "source": "builtin"}
+{"raw": "say basically eighty eighty now 37", "normalized": "say eighty now 37", "source": "builtin"}
+{"raw": "say basically eighty eighty now 47", "normalized": "say eighty now 47", "source": "builtin"}
+{"raw": "say basically eighty eighty now 57", "normalized": "say eighty now 57", "source": "builtin"}
+{"raw": "say basically eighty eighty now 7", "normalized": "say eighty now 7", "source": "builtin"}
+{"raw": "say basically fifty fifty now 14", "normalized": "say fifty now 14", "source": "builtin"}
+{"raw": "say basically fifty fifty now 24", "normalized": "say fifty now 24", "source": "builtin"}
+{"raw": "say basically fifty fifty now 34", "normalized": "say fifty now 34", "source": "builtin"}
+{"raw": "say basically fifty fifty now 4", "normalized": "say fifty now 4", "source": "builtin"}
+{"raw": "say basically fifty fifty now 44", "normalized": "say fifty now 44", "source": "builtin"}
+{"raw": "say basically fifty fifty now 54", "normalized": "say fifty now 54", "source": "builtin"}
+{"raw": "say basically forty forty now 13", "normalized": "say forty now 13", "source": "builtin"}
+{"raw": "say basically forty forty now 23", "normalized": "say forty now 23", "source": "builtin"}
+{"raw": "say basically forty forty now 3", "normalized": "say forty now 3", "source": "builtin"}
+{"raw": "say basically forty forty now 33", "normalized": "say forty now 33", "source": "builtin"}
+{"raw": "say basically forty forty now 43", "normalized": "say forty now 43", "source": "builtin"}
+{"raw": "say basically forty forty now 53", "normalized": "say forty now 53", "source": "builtin"}
+{"raw": "say basically ninety ninety now 18", "normalized": "say ninety now 18", "source": "builtin"}
+{"raw": "say basically ninety ninety now 28", "normalized": "say ninety now 28", "source": "builtin"}
+{"raw": "say basically ninety ninety now 38", "normalized": "say ninety now 38", "source": "builtin"}
+{"raw": "say basically ninety ninety now 48", "normalized": "say ninety now 48", "source": "builtin"}
+{"raw": "say basically ninety ninety now 58", "normalized": "say ninety now 58", "source": "builtin"}
+{"raw": "say basically ninety ninety now 8", "normalized": "say ninety now 8", "source": "builtin"}
+{"raw": "say basically seventy seventy now 16", "normalized": "say seventy now 16", "source": "builtin"}
+{"raw": "say basically seventy seventy now 26", "normalized": "say seventy now 26", "source": "builtin"}
+{"raw": "say basically seventy seventy now 36", "normalized": "say seventy now 36", "source": "builtin"}
+{"raw": "say basically seventy seventy now 46", "normalized": "say seventy now 46", "source": "builtin"}
+{"raw": "say basically seventy seventy now 56", "normalized": "say seventy now 56", "source": "builtin"}
+{"raw": "say basically seventy seventy now 6", "normalized": "say seventy now 6", "source": "builtin"}
+{"raw": "say basically sixty sixty now 15", "normalized": "say sixty now 15", "source": "builtin"}
+{"raw": "say basically sixty sixty now 25", "normalized": "say sixty now 25", "source": "builtin"}
+{"raw": "say basically sixty sixty now 35", "normalized": "say sixty now 35", "source": "builtin"}
+{"raw": "say basically sixty sixty now 45", "normalized": "say sixty now 45", "source": "builtin"}
+{"raw": "say basically sixty sixty now 5", "normalized": "say sixty now 5", "source": "builtin"}
+{"raw": "say basically sixty sixty now 55", "normalized": "say sixty now 55", "source": "builtin"}
+{"raw": "say basically ten ten now 10", "normalized": "say ten now 10", "source": "builtin"}
+{"raw": "say basically ten ten now 20", "normalized": "say ten now 20", "source": "builtin"}
+{"raw": "say basically ten ten now 30", "normalized": "say ten now 30", "source": "builtin"}
+{"raw": "say basically ten ten now 40", "normalized": "say ten now 40", "source": "builtin"}
+{"raw": "say basically ten ten now 50", "normalized": "say ten now 50", "source": "builtin"}
+{"raw": "say basically ten ten now 60", "normalized": "say ten now 60", "source": "builtin"}
+{"raw": "say basically thirty thirty now 12", "normalized": "say thirty now 12", "source": "builtin"}
+{"raw": "say basically thirty thirty now 2", "normalized": "say thirty now 2", "source": "builtin"}
+{"raw": "say basically thirty thirty now 22", "normalized": "say thirty now 22", "source": "builtin"}
+{"raw": "say basically thirty thirty now 32", "normalized": "say thirty now 32", "source": "builtin"}
+{"raw": "say basically thirty thirty now 42", "normalized": "say thirty now 42", "source": "builtin"}
+{"raw": "say basically thirty thirty now 52", "normalized": "say thirty now 52", "source": "builtin"}
+{"raw": "say basically thirty thirty now 62", "normalized": "say thirty now 62", "source": "builtin"}
+{"raw": "say like eighty eighty now 17", "normalized": "say eighty now 17", "source": "builtin"}
+{"raw": "say like eighty eighty now 27", "normalized": "say eighty now 27", "source": "builtin"}
+{"raw": "say like eighty eighty now 37", "normalized": "say eighty now 37", "source": "builtin"}
+{"raw": "say like eighty eighty now 47", "normalized": "say eighty now 47", "source": "builtin"}
+{"raw": "say like eighty eighty now 57", "normalized": "say eighty now 57", "source": "builtin"}
+{"raw": "say like eighty eighty now 67", "normalized": "say eighty now 67", "source": "builtin"}
+{"raw": "say like eighty eighty now 7", "normalized": "say eighty now 7", "source": "builtin"}
+{"raw": "say like fifty fifty now 14", "normalized": "say fifty now 14", "source": "builtin"}
+{"raw": "say like fifty fifty now 24", "normalized": "say fifty now 24", "source": "builtin"}
+{"raw": "say like fifty fifty now 34", "normalized": "say fifty now 34", "source": "builtin"}
+{"raw": "say like fifty fifty now 4", "normalized": "say fifty now 4", "source": "builtin"}
+{"raw": "say like fifty fifty now 44", "normalized": "say fifty now 44", "source": "builtin"}
+{"raw": "say like fifty fifty now 54", "normalized": "say fifty now 54", "source": "builtin"}
+{"raw": "say like fifty fifty now 64", "normalized": "say fifty now 64", "source": "builtin"}
+{"raw": "say like forty forty now 13", "normalized": "say forty now 13", "source": "builtin"}
+{"raw": "say like forty forty now 23", "normalized": "say forty now 23", "source": "builtin"}
+{"raw": "say like forty forty now 3", "normalized": "say forty now 3", "source": "builtin"}
+{"raw": "say like forty forty now 33", "normalized": "say forty now 33", "source": "builtin"}
+{"raw": "say like forty forty now 43", "normalized": "say forty now 43", "source": "builtin"}
+{"raw": "say like forty forty now 53", "normalized": "say forty now 53", "source": "builtin"}
+{"raw": "say like forty forty now 63", "normalized": "say forty now 63", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 19", "normalized": "say hunnid now 19", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 29", "normalized": "say hunnid now 29", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 39", "normalized": "say hunnid now 39", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 49", "normalized": "say hunnid now 49", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 59", "normalized": "say hunnid now 59", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 69", "normalized": "say hunnid now 69", "source": "builtin"}
+{"raw": "say like hunnid hunnid now 9", "normalized": "say hunnid now 9", "source": "builtin"}
+{"raw": "say like ninety ninety now 18", "normalized": "say ninety now 18", "source": "builtin"}
+{"raw": "say like ninety ninety now 28", "normalized": "say ninety now 28", "source": "builtin"}
+{"raw": "say like ninety ninety now 38", "normalized": "say ninety now 38", "source": "builtin"}
+{"raw": "say like ninety ninety now 48", "normalized": "say ninety now 48", "source": "builtin"}
+{"raw": "say like ninety ninety now 58", "normalized": "say ninety now 58", "source": "builtin"}
+{"raw": "say like ninety ninety now 68", "normalized": "say ninety now 68", "source": "builtin"}
+{"raw": "say like ninety ninety now 8", "normalized": "say ninety now 8", "source": "builtin"}
+{"raw": "say like seventy seventy now 16", "normalized": "say seventy now 16", "source": "builtin"}
+{"raw": "say like seventy seventy now 26", "normalized": "say seventy now 26", "source": "builtin"}
+{"raw": "say like seventy seventy now 36", "normalized": "say seventy now 36", "source": "builtin"}
+{"raw": "say like seventy seventy now 46", "normalized": "say seventy now 46", "source": "builtin"}
+{"raw": "say like seventy seventy now 56", "normalized": "say seventy now 56", "source": "builtin"}
+{"raw": "say like seventy seventy now 6", "normalized": "say seventy now 6", "source": "builtin"}
+{"raw": "say like seventy seventy now 66", "normalized": "say seventy now 66", "source": "builtin"}
+{"raw": "say like sixty sixty now 15", "normalized": "say sixty now 15", "source": "builtin"}
+{"raw": "say like sixty sixty now 25", "normalized": "say sixty now 25", "source": "builtin"}
+{"raw": "say like sixty sixty now 35", "normalized": "say sixty now 35", "source": "builtin"}
+{"raw": "say like sixty sixty now 45", "normalized": "say sixty now 45", "source": "builtin"}
+{"raw": "say like sixty sixty now 5", "normalized": "say sixty now 5", "source": "builtin"}
+{"raw": "say like sixty sixty now 55", "normalized": "say sixty now 55", "source": "builtin"}
+{"raw": "say like sixty sixty now 65", "normalized": "say sixty now 65", "source": "builtin"}
+{"raw": "say like ten ten now 10", "normalized": "say ten now 10", "source": "builtin"}
+{"raw": "say like ten ten now 20", "normalized": "say ten now 20", "source": "builtin"}
+{"raw": "say like ten ten now 30", "normalized": "say ten now 30", "source": "builtin"}
+{"raw": "say like ten ten now 40", "normalized": "say ten now 40", "source": "builtin"}
+{"raw": "say like ten ten now 50", "normalized": "say ten now 50", "source": "builtin"}
+{"raw": "say like ten ten now 60", "normalized": "say ten now 60", "source": "builtin"}
+{"raw": "say like thirty thirty now 12", "normalized": "say thirty now 12", "source": "builtin"}
+{"raw": "say like thirty thirty now 2", "normalized": "say thirty now 2", "source": "builtin"}
+{"raw": "say like thirty thirty now 22", "normalized": "say thirty now 22", "source": "builtin"}
+{"raw": "say like thirty thirty now 32", "normalized": "say thirty now 32", "source": "builtin"}
+{"raw": "say like thirty thirty now 42", "normalized": "say thirty now 42", "source": "builtin"}
+{"raw": "say like thirty thirty now 52", "normalized": "say thirty now 52", "source": "builtin"}
+{"raw": "say like thirty thirty now 62", "normalized": "say thirty now 62", "source": "builtin"}
+{"raw": "say like twenny twenny now 1", "normalized": "say twenny now 1", "source": "builtin"}
+{"raw": "say like twenny twenny now 11", "normalized": "say twenny now 11", "source": "builtin"}
+{"raw": "say like twenny twenny now 21", "normalized": "say twenny now 21", "source": "builtin"}
+{"raw": "say like twenny twenny now 31", "normalized": "say twenny now 31", "source": "builtin"}
+{"raw": "say like twenny twenny now 41", "normalized": "say twenny now 41", "source": "builtin"}
+{"raw": "say like twenny twenny now 51", "normalized": "say twenny now 51", "source": "builtin"}
+{"raw": "say like twenny twenny now 61", "normalized": "say twenny now 61", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 17", "normalized": "say eighty now 17", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 27", "normalized": "say eighty now 27", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 37", "normalized": "say eighty now 37", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 47", "normalized": "say eighty now 47", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 57", "normalized": "say eighty now 57", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 67", "normalized": "say eighty now 67", "source": "builtin"}
+{"raw": "say uhm eighty eighty now 7", "normalized": "say eighty now 7", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 14", "normalized": "say fifty now 14", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 24", "normalized": "say fifty now 24", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 34", "normalized": "say fifty now 34", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 4", "normalized": "say fifty now 4", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 44", "normalized": "say fifty now 44", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 54", "normalized": "say fifty now 54", "source": "builtin"}
+{"raw": "say uhm fifty fifty now 64", "normalized": "say fifty now 64", "source": "builtin"}
+{"raw": "say uhm forty forty now 13", "normalized": "say forty now 13", "source": "builtin"}
+{"raw": "say uhm forty forty now 23", "normalized": "say forty now 23", "source": "builtin"}
+{"raw": "say uhm forty forty now 3", "normalized": "say forty now 3", "source": "builtin"}
+{"raw": "say uhm forty forty now 33", "normalized": "say forty now 33", "source": "builtin"}
+{"raw": "say uhm forty forty now 43", "normalized": "say forty now 43", "source": "builtin"}
+{"raw": "say uhm forty forty now 53", "normalized": "say forty now 53", "source": "builtin"}
+{"raw": "say uhm forty forty now 63", "normalized": "say forty now 63", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 18", "normalized": "say ninety now 18", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 28", "normalized": "say ninety now 28", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 38", "normalized": "say ninety now 38", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 48", "normalized": "say ninety now 48", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 58", "normalized": "say ninety now 58", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 68", "normalized": "say ninety now 68", "source": "builtin"}
+{"raw": "say uhm ninety ninety now 8", "normalized": "say ninety now 8", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 16", "normalized": "say seventy now 16", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 26", "normalized": "say seventy now 26", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 36", "normalized": "say seventy now 36", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 46", "normalized": "say seventy now 46", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 56", "normalized": "say seventy now 56", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 6", "normalized": "say seventy now 6", "source": "builtin"}
+{"raw": "say uhm seventy seventy now 66", "normalized": "say seventy now 66", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 15", "normalized": "say sixty now 15", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 25", "normalized": "say sixty now 25", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 35", "normalized": "say sixty now 35", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 45", "normalized": "say sixty now 45", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 5", "normalized": "say sixty now 5", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 55", "normalized": "say sixty now 55", "source": "builtin"}
+{"raw": "say uhm sixty sixty now 65", "normalized": "say sixty now 65", "source": "builtin"}
+{"raw": "say uhm ten ten now 10", "normalized": "say ten now 10", "source": "builtin"}
+{"raw": "say uhm ten ten now 20", "normalized": "say ten now 20", "source": "builtin"}
+{"raw": "say uhm ten ten now 30", "normalized": "say ten now 30", "source": "builtin"}
+{"raw": "say uhm ten ten now 40", "normalized": "say ten now 40", "source": "builtin"}
+{"raw": "say uhm ten ten now 50", "normalized": "say ten now 50", "source": "builtin"}
+{"raw": "say uhm ten ten now 60", "normalized": "say ten now 60", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 12", "normalized": "say thirty now 12", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 2", "normalized": "say thirty now 2", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 22", "normalized": "say thirty now 22", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 32", "normalized": "say thirty now 32", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 42", "normalized": "say thirty now 42", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 52", "normalized": "say thirty now 52", "source": "builtin"}
+{"raw": "say uhm thirty thirty now 62", "normalized": "say thirty now 62", "source": "builtin"}
+{"raw": "say you know eighty eighty now 17", "normalized": "say eighty now 17", "source": "builtin"}
+{"raw": "say you know eighty eighty now 27", "normalized": "say eighty now 27", "source": "builtin"}
+{"raw": "say you know eighty eighty now 37", "normalized": "say eighty now 37", "source": "builtin"}
+{"raw": "say you know eighty eighty now 47", "normalized": "say eighty now 47", "source": "builtin"}
+{"raw": "say you know eighty eighty now 57", "normalized": "say eighty now 57", "source": "builtin"}
+{"raw": "say you know eighty eighty now 67", "normalized": "say eighty now 67", "source": "builtin"}
+{"raw": "say you know eighty eighty now 7", "normalized": "say eighty now 7", "source": "builtin"}
+{"raw": "say you know fifty fifty now 14", "normalized": "say fifty now 14", "source": "builtin"}
+{"raw": "say you know fifty fifty now 24", "normalized": "say fifty now 24", "source": "builtin"}
+{"raw": "say you know fifty fifty now 34", "normalized": "say fifty now 34", "source": "builtin"}
+{"raw": "say you know fifty fifty now 4", "normalized": "say fifty now 4", "source": "builtin"}
+{"raw": "say you know fifty fifty now 44", "normalized": "say fifty now 44", "source": "builtin"}
+{"raw": "say you know fifty fifty now 54", "normalized": "say fifty now 54", "source": "builtin"}
+{"raw": "say you know fifty fifty now 64", "normalized": "say fifty now 64", "source": "builtin"}
+{"raw": "say you know forty forty now 13", "normalized": "say forty now 13", "source": "builtin"}
+{"raw": "say you know forty forty now 23", "normalized": "say forty now 23", "source": "builtin"}
+{"raw": "say you know forty forty now 3", "normalized": "say forty now 3", "source": "builtin"}
+{"raw": "say you know forty forty now 33", "normalized": "say forty now 33", "source": "builtin"}
+{"raw": "say you know forty forty now 43", "normalized": "say forty now 43", "source": "builtin"}
+{"raw": "say you know forty forty now 53", "normalized": "say forty now 53", "source": "builtin"}
+{"raw": "say you know forty forty now 63", "normalized": "say forty now 63", "source": "builtin"}
+{"raw": "say you know ninety ninety now 18", "normalized": "say ninety now 18", "source": "builtin"}
+{"raw": "say you know ninety ninety now 28", "normalized": "say ninety now 28", "source": "builtin"}
+{"raw": "say you know ninety ninety now 38", "normalized": "say ninety now 38", "source": "builtin"}
+{"raw": "say you know ninety ninety now 48", "normalized": "say ninety now 48", "source": "builtin"}
+{"raw": "say you know ninety ninety now 58", "normalized": "say ninety now 58", "source": "builtin"}
+{"raw": "say you know ninety ninety now 68", "normalized": "say ninety now 68", "source": "builtin"}
+{"raw": "say you know ninety ninety now 8", "normalized": "say ninety now 8", "source": "builtin"}
+{"raw": "say you know seventy seventy now 16", "normalized": "say seventy now 16", "source": "builtin"}
+{"raw": "say you know seventy seventy now 26", "normalized": "say seventy now 26", "source": "builtin"}
+{"raw": "say you know seventy seventy now 36", "normalized": "say seventy now 36", "source": "builtin"}
+{"raw": "say you know seventy seventy now 46", "normalized": "say seventy now 46", "source": "builtin"}
+{"raw": "say you know seventy seventy now 56", "normalized": "say seventy now 56", "source": "builtin"}
+{"raw": "say you know seventy seventy now 6", "normalized": "say seventy now 6", "source": "builtin"}
+{"raw": "say you know seventy seventy now 66", "normalized": "say seventy now 66", "source": "builtin"}
+{"raw": "say you know sixty sixty now 15", "normalized": "say sixty now 15", "source": "builtin"}
+{"raw": "say you know sixty sixty now 25", "normalized": "say sixty now 25", "source": "builtin"}
+{"raw": "say you know sixty sixty now 35", "normalized": "say sixty now 35", "source": "builtin"}
+{"raw": "say you know sixty sixty now 45", "normalized": "say sixty now 45", "source": "builtin"}
+{"raw": "say you know sixty sixty now 5", "normalized": "say sixty now 5", "source": "builtin"}
+{"raw": "say you know sixty sixty now 55", "normalized": "say sixty now 55", "source": "builtin"}
+{"raw": "say you know sixty sixty now 65", "normalized": "say sixty now 65", "source": "builtin"}
+{"raw": "say you know ten ten now 10", "normalized": "say ten now 10", "source": "builtin"}
+{"raw": "say you know ten ten now 20", "normalized": "say ten now 20", "source": "builtin"}
+{"raw": "say you know ten ten now 30", "normalized": "say ten now 30", "source": "builtin"}
+{"raw": "say you know ten ten now 40", "normalized": "say ten now 40", "source": "builtin"}
+{"raw": "say you know ten ten now 50", "normalized": "say ten now 50", "source": "builtin"}
+{"raw": "say you know ten ten now 60", "normalized": "say ten now 60", "source": "builtin"}
+{"raw": "say you know thirty thirty now 12", "normalized": "say thirty now 12", "source": "builtin"}
+{"raw": "say you know thirty thirty now 2", "normalized": "say thirty now 2", "source": "builtin"}
+{"raw": "say you know thirty thirty now 22", "normalized": "say thirty now 22", "source": "builtin"}
+{"raw": "say you know thirty thirty now 32", "normalized": "say thirty now 32", "source": "builtin"}
+{"raw": "say you know thirty thirty now 42", "normalized": "say thirty now 42", "source": "builtin"}
+{"raw": "say you know thirty thirty now 52", "normalized": "say thirty now 52", "source": "builtin"}
+{"raw": "say you know thirty thirty now 62", "normalized": "say thirty now 62", "source": "builtin"}
+{"raw": "to thousand", "normalized": "two thousand", "source": "builtin"}

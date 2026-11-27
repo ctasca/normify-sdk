@@ -1,0 +1,27 @@
+{"raw_template":"alpha charlie {num_0}","normalized_template":"AC{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"bravo delta {num_0}","normalized_template":"BD{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"charlie delta {num_0}","normalized_template":"CD{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"echo foxtrot {num_0}","normalized_template":"EF{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"golf hotel {num_0}","normalized_template":"GH{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"india juliet {num_0}","normalized_template":"IJ{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"kilo lima {num_0}","normalized_template":"KL{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"mike november {num_0}","normalized_template":"MN{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"oscar papa {num_0}","normalized_template":"OP{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"quebec romeo {num_0}","normalized_template":"QR{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"sierra tango {num_0}","normalized_template":"ST{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"whiskey xray {num_0}","normalized_template":"WX{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"yankee zulu {num_0}","normalized_template":"YZ{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"g r p c rev {num_0}","normalized_template":"GRPC-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"j w t rev {num_0}","normalized_template":"JWT-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"o a u t h rev {num_0}","normalized_template":"OAUTH-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"s q l i t e rev {num_0}","normalized_template":"SQLITE-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"k {num_0} s rev {num_1}","normalized_template":"K{num_0}S-{num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"n p m rev {num_0}","normalized_template":"NPM-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"y a r n rev {num_0}","normalized_template":"YARN-{num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"o a u t h rev {slot_0}","normalized_template":"OAUTH-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"j w t rev {slot_0}","normalized_template":"JWT-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"k 8 s rev {slot_0}","normalized_template":"K8S-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"n p m rev {slot_0}","normalized_template":"NPM-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"g r p c rev {slot_0}","normalized_template":"GRPC-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"y a r n rev {slot_0}","normalized_template":"YARN-{slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"s q l i t e rev {slot_0}","normalized_template":"SQLITE-{slot_0}","slots":["slot_0"],"source":"induced"}

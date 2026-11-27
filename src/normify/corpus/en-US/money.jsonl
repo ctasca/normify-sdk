@@ -1,0 +1,180 @@
+{"raw": "10 clams", "normalized": "$10", "source": "builtin"}
+{"raw": "10 greenbacks", "normalized": "$10", "source": "builtin"}
+{"raw": "10 simoleons", "normalized": "$10", "source": "builtin"}
+{"raw": "100 clams", "normalized": "$100", "source": "builtin"}
+{"raw": "100 greenbacks", "normalized": "$100", "source": "builtin"}
+{"raw": "100 simoleons", "normalized": "$100", "source": "builtin"}
+{"raw": "105 clams", "normalized": "$105", "source": "builtin"}
+{"raw": "105 greenbacks", "normalized": "$105", "source": "builtin"}
+{"raw": "105 simoleons", "normalized": "$105", "source": "builtin"}
+{"raw": "110 clams", "normalized": "$110", "source": "builtin"}
+{"raw": "110 greenbacks", "normalized": "$110", "source": "builtin"}
+{"raw": "110 simoleons", "normalized": "$110", "source": "builtin"}
+{"raw": "115 clams", "normalized": "$115", "source": "builtin"}
+{"raw": "115 greenbacks", "normalized": "$115", "source": "builtin"}
+{"raw": "115 simoleons", "normalized": "$115", "source": "builtin"}
+{"raw": "120 clams", "normalized": "$120", "source": "builtin"}
+{"raw": "120 greenbacks", "normalized": "$120", "source": "builtin"}
+{"raw": "120 simoleons", "normalized": "$120", "source": "builtin"}
+{"raw": "125 clams", "normalized": "$125", "source": "builtin"}
+{"raw": "125 greenbacks", "normalized": "$125", "source": "builtin"}
+{"raw": "125 simoleons", "normalized": "$125", "source": "builtin"}
+{"raw": "130 clams", "normalized": "$130", "source": "builtin"}
+{"raw": "130 greenbacks", "normalized": "$130", "source": "builtin"}
+{"raw": "130 simoleons", "normalized": "$130", "source": "builtin"}
+{"raw": "135 clams", "normalized": "$135", "source": "builtin"}
+{"raw": "135 greenbacks", "normalized": "$135", "source": "builtin"}
+{"raw": "135 simoleons", "normalized": "$135", "source": "builtin"}
+{"raw": "140 clams", "normalized": "$140", "source": "builtin"}
+{"raw": "140 greenbacks", "normalized": "$140", "source": "builtin"}
+{"raw": "140 simoleons", "normalized": "$140", "source": "builtin"}
+{"raw": "145 clams", "normalized": "$145", "source": "builtin"}
+{"raw": "145 greenbacks", "normalized": "$145", "source": "builtin"}
+{"raw": "145 simoleons", "normalized": "$145", "source": "builtin"}
+{"raw": "15 clams", "normalized": "$15", "source": "builtin"}
+{"raw": "15 greenbacks", "normalized": "$15", "source": "builtin"}
+{"raw": "15 simoleons", "normalized": "$15", "source": "builtin"}
+{"raw": "150 clams", "normalized": "$150", "source": "builtin"}
+{"raw": "150 greenbacks", "normalized": "$150", "source": "builtin"}
+{"raw": "150 simoleons", "normalized": "$150", "source": "builtin"}
+{"raw": "155 clams", "normalized": "$155", "source": "builtin"}
+{"raw": "155 greenbacks", "normalized": "$155", "source": "builtin"}
+{"raw": "155 simoleons", "normalized": "$155", "source": "builtin"}
+{"raw": "160 clams", "normalized": "$160", "source": "builtin"}
+{"raw": "160 greenbacks", "normalized": "$160", "source": "builtin"}
+{"raw": "160 simoleons", "normalized": "$160", "source": "builtin"}
+{"raw": "165 clams", "normalized": "$165", "source": "builtin"}
+{"raw": "165 simoleons", "normalized": "$165", "source": "builtin"}
+{"raw": "170 clams", "normalized": "$170", "source": "builtin"}
+{"raw": "170 simoleons", "normalized": "$170", "source": "builtin"}
+{"raw": "20 clams", "normalized": "$20", "source": "builtin"}
+{"raw": "20 greenbacks", "normalized": "$20", "source": "builtin"}
+{"raw": "20 simoleons", "normalized": "$20", "source": "builtin"}
+{"raw": "25 clams", "normalized": "$25", "source": "builtin"}
+{"raw": "25 greenbacks", "normalized": "$25", "source": "builtin"}
+{"raw": "25 simoleons", "normalized": "$25", "source": "builtin"}
+{"raw": "30 clams", "normalized": "$30", "source": "builtin"}
+{"raw": "30 greenbacks", "normalized": "$30", "source": "builtin"}
+{"raw": "30 simoleons", "normalized": "$30", "source": "builtin"}
+{"raw": "35 clams", "normalized": "$35", "source": "builtin"}
+{"raw": "35 greenbacks", "normalized": "$35", "source": "builtin"}
+{"raw": "35 simoleons", "normalized": "$35", "source": "builtin"}
+{"raw": "40 clams", "normalized": "$40", "source": "builtin"}
+{"raw": "40 greenbacks", "normalized": "$40", "source": "builtin"}
+{"raw": "40 simoleons", "normalized": "$40", "source": "builtin"}
+{"raw": "45 clams", "normalized": "$45", "source": "builtin"}
+{"raw": "45 greenbacks", "normalized": "$45", "source": "builtin"}
+{"raw": "45 simoleons", "normalized": "$45", "source": "builtin"}
+{"raw": "5 clams", "normalized": "$5", "source": "builtin"}
+{"raw": "5 greenbacks", "normalized": "$5", "source": "builtin"}
+{"raw": "5 simoleons", "normalized": "$5", "source": "builtin"}
+{"raw": "50 clams", "normalized": "$50", "source": "builtin"}
+{"raw": "50 greenbacks", "normalized": "$50", "source": "builtin"}
+{"raw": "50 simoleons", "normalized": "$50", "source": "builtin"}
+{"raw": "55 clams", "normalized": "$55", "source": "builtin"}
+{"raw": "55 greenbacks", "normalized": "$55", "source": "builtin"}
+{"raw": "55 simoleons", "normalized": "$55", "source": "builtin"}
+{"raw": "60 clams", "normalized": "$60", "source": "builtin"}
+{"raw": "60 greenbacks", "normalized": "$60", "source": "builtin"}
+{"raw": "60 simoleons", "normalized": "$60", "source": "builtin"}
+{"raw": "65 clams", "normalized": "$65", "source": "builtin"}
+{"raw": "65 greenbacks", "normalized": "$65", "source": "builtin"}
+{"raw": "65 simoleons", "normalized": "$65", "source": "builtin"}
+{"raw": "70 clams", "normalized": "$70", "source": "builtin"}
+{"raw": "70 greenbacks", "normalized": "$70", "source": "builtin"}
+{"raw": "70 simoleons", "normalized": "$70", "source": "builtin"}
+{"raw": "75 clams", "normalized": "$75", "source": "builtin"}
+{"raw": "75 greenbacks", "normalized": "$75", "source": "builtin"}
+{"raw": "75 simoleons", "normalized": "$75", "source": "builtin"}
+{"raw": "80 clams", "normalized": "$80", "source": "builtin"}
+{"raw": "80 greenbacks", "normalized": "$80", "source": "builtin"}
+{"raw": "80 simoleons", "normalized": "$80", "source": "builtin"}
+{"raw": "85 clams", "normalized": "$85", "source": "builtin"}
+{"raw": "85 greenbacks", "normalized": "$85", "source": "builtin"}
+{"raw": "85 simoleons", "normalized": "$85", "source": "builtin"}
+{"raw": "90 clams", "normalized": "$90", "source": "builtin"}
+{"raw": "90 greenbacks", "normalized": "$90", "source": "builtin"}
+{"raw": "90 simoleons", "normalized": "$90", "source": "builtin"}
+{"raw": "95 clams", "normalized": "$95", "source": "builtin"}
+{"raw": "95 greenbacks", "normalized": "$95", "source": "builtin"}
+{"raw": "95 simoleons", "normalized": "$95", "source": "builtin"}
+{"raw": "about eighty bucks", "normalized": "about $80", "source": "builtin"}
+{"raw": "about eighty clams", "normalized": "about $80", "source": "builtin"}
+{"raw": "about eighty greenbacks", "normalized": "about $80", "source": "builtin"}
+{"raw": "about eighty simoleons", "normalized": "about $80", "source": "builtin"}
+{"raw": "about fifty bucks", "normalized": "about $50", "source": "builtin"}
+{"raw": "about fifty clams", "normalized": "about $50", "source": "builtin"}
+{"raw": "about fifty greenbacks", "normalized": "about $50", "source": "builtin"}
+{"raw": "about fifty simoleons", "normalized": "about $50", "source": "builtin"}
+{"raw": "about forty bucks", "normalized": "about $40", "source": "builtin"}
+{"raw": "about forty clams", "normalized": "about $40", "source": "builtin"}
+{"raw": "about forty greenbacks", "normalized": "about $40", "source": "builtin"}
+{"raw": "about forty simoleons", "normalized": "about $40", "source": "builtin"}
+{"raw": "about hunnid bucks", "normalized": "about $100", "source": "builtin"}
+{"raw": "about hunnid clams", "normalized": "about $100", "source": "builtin"}
+{"raw": "about hunnid greenbacks", "normalized": "about $100", "source": "builtin"}
+{"raw": "about hunnid simoleons", "normalized": "about $100", "source": "builtin"}
+{"raw": "about ninety bucks", "normalized": "about $90", "source": "builtin"}
+{"raw": "about ninety clams", "normalized": "about $90", "source": "builtin"}
+{"raw": "about ninety greenbacks", "normalized": "about $90", "source": "builtin"}
+{"raw": "about ninety simoleons", "normalized": "about $90", "source": "builtin"}
+{"raw": "about seventy bucks", "normalized": "about $70", "source": "builtin"}
+{"raw": "about seventy clams", "normalized": "about $70", "source": "builtin"}
+{"raw": "about seventy greenbacks", "normalized": "about $70", "source": "builtin"}
+{"raw": "about seventy simoleons", "normalized": "about $70", "source": "builtin"}
+{"raw": "about sixty bucks", "normalized": "about $60", "source": "builtin"}
+{"raw": "about sixty clams", "normalized": "about $60", "source": "builtin"}
+{"raw": "about sixty greenbacks", "normalized": "about $60", "source": "builtin"}
+{"raw": "about sixty simoleons", "normalized": "about $60", "source": "builtin"}
+{"raw": "about ten bucks", "normalized": "about $10", "source": "builtin"}
+{"raw": "about ten clams", "normalized": "about $10", "source": "builtin"}
+{"raw": "about ten greenbacks", "normalized": "about $10", "source": "builtin"}
+{"raw": "about ten simoleons", "normalized": "about $10", "source": "builtin"}
+{"raw": "about thirty bucks", "normalized": "about $30", "source": "builtin"}
+{"raw": "about thirty clams", "normalized": "about $30", "source": "builtin"}
+{"raw": "about thirty greenbacks", "normalized": "about $30", "source": "builtin"}
+{"raw": "about thirty simoleons", "normalized": "about $30", "source": "builtin"}
+{"raw": "about twenny bucks", "normalized": "about $20", "source": "builtin"}
+{"raw": "about twenny clams", "normalized": "about $20", "source": "builtin"}
+{"raw": "about twenny greenbacks", "normalized": "about $20", "source": "builtin"}
+{"raw": "about twenny simoleons", "normalized": "about $20", "source": "builtin"}
+{"raw": "eighty bucks", "normalized": "$80", "source": "builtin"}
+{"raw": "eighty clams", "normalized": "$80", "source": "builtin"}
+{"raw": "eighty greenbacks", "normalized": "$80", "source": "builtin"}
+{"raw": "eighty simoleons", "normalized": "$80", "source": "builtin"}
+{"raw": "fifty bucks", "normalized": "$50", "source": "builtin"}
+{"raw": "fifty clams", "normalized": "$50", "source": "builtin"}
+{"raw": "fifty greenbacks", "normalized": "$50", "source": "builtin"}
+{"raw": "fifty simoleons", "normalized": "$50", "source": "builtin"}
+{"raw": "forty bucks", "normalized": "$40", "source": "builtin"}
+{"raw": "forty clams", "normalized": "$40", "source": "builtin"}
+{"raw": "forty greenbacks", "normalized": "$40", "source": "builtin"}
+{"raw": "forty simoleons", "normalized": "$40", "source": "builtin"}
+{"raw": "hunnid bucks", "normalized": "$100", "source": "builtin"}
+{"raw": "hunnid clams", "normalized": "$100", "source": "builtin"}
+{"raw": "hunnid greenbacks", "normalized": "$100", "source": "builtin"}
+{"raw": "hunnid simoleons", "normalized": "$100", "source": "builtin"}
+{"raw": "ninety bucks", "normalized": "$90", "source": "builtin"}
+{"raw": "ninety clams", "normalized": "$90", "source": "builtin"}
+{"raw": "ninety greenbacks", "normalized": "$90", "source": "builtin"}
+{"raw": "ninety simoleons", "normalized": "$90", "source": "builtin"}
+{"raw": "seventy bucks", "normalized": "$70", "source": "builtin"}
+{"raw": "seventy clams", "normalized": "$70", "source": "builtin"}
+{"raw": "seventy greenbacks", "normalized": "$70", "source": "builtin"}
+{"raw": "seventy simoleons", "normalized": "$70", "source": "builtin"}
+{"raw": "sixty bucks", "normalized": "$60", "source": "builtin"}
+{"raw": "sixty clams", "normalized": "$60", "source": "builtin"}
+{"raw": "sixty greenbacks", "normalized": "$60", "source": "builtin"}
+{"raw": "sixty simoleons", "normalized": "$60", "source": "builtin"}
+{"raw": "ten bucks", "normalized": "$10", "source": "builtin"}
+{"raw": "ten clams", "normalized": "$10", "source": "builtin"}
+{"raw": "ten greenbacks", "normalized": "$10", "source": "builtin"}
+{"raw": "ten simoleons", "normalized": "$10", "source": "builtin"}
+{"raw": "thirty bucks", "normalized": "$30", "source": "builtin"}
+{"raw": "thirty clams", "normalized": "$30", "source": "builtin"}
+{"raw": "thirty greenbacks", "normalized": "$30", "source": "builtin"}
+{"raw": "thirty simoleons", "normalized": "$30", "source": "builtin"}
+{"raw": "twenny bucks", "normalized": "$20", "source": "builtin"}
+{"raw": "twenny clams", "normalized": "$20", "source": "builtin"}
+{"raw": "twenny greenbacks", "normalized": "$20", "source": "builtin"}
+{"raw": "twenny simoleons", "normalized": "$20", "source": "builtin"}

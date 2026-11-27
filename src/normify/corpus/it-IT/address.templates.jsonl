@@ -1,0 +1,36 @@
+{"raw_template":"corso milano {num_0} interno {num_1}","normalized_template":"C.so Milano {num_0} Int. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"corso milano {num_0}","normalized_template":"C.so Milano {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"edificio {num_0}","normalized_template":"Ed. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"interno {num_0}","normalized_template":"Int. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"largo venezia {num_0} interno {num_1}","normalized_template":"L.go Venezia {num_0} Int. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"largo venezia {num_0}","normalized_template":"L.go Venezia {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"piano {num_0}","normalized_template":"P. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"piazza garibaldi {num_0}","normalized_template":"P.za Garibaldi {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"piazza garibaldi {num_0} interno {num_1}","normalized_template":"P.za Garibaldi {num_0} Int. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"scala {num_0}","normalized_template":"Sc. {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"via roma {num_0} interno {num_1}","normalized_template":"Via Roma {num_0} Int. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"via roma {num_0}","normalized_template":"Via Roma {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"viale torino {num_0}","normalized_template":"V.le Torino {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"viale torino {num_0} interno {num_1}","normalized_template":"V.le Torino {num_0} Int. {num_1}","slots":["num_0","num_1"],"source":"induced"}
+{"raw_template":"{num_0} Oak strt","normalized_template":"{num_0} Oak St","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak avnue","normalized_template":"{num_0} Oak Ave","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak blvd rd","normalized_template":"{num_0} Oak Blvd","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak pza","normalized_template":"{num_0} Oak P.za","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak vle","normalized_template":"{num_0} Oak V.le","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} Oak crso","normalized_template":"{num_0} Oak C.so","slots":["num_0"],"source":"induced"}
+{"raw_template":"corso milano {slot_0} interno {slot_1}","normalized_template":"C.so Milano {slot_0} Int. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"largo venezia {slot_0} interno {slot_1}","normalized_template":"L.go Venezia {slot_0} Int. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"piazza garibaldi {slot_0} interno {slot_1}","normalized_template":"P.za Garibaldi {slot_0} Int. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"via roma {slot_0} interno {slot_1}","normalized_template":"Via Roma {slot_0} Int. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"viale torino {slot_0} interno {slot_1}","normalized_template":"V.le Torino {slot_0} Int. {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"corso milano {slot_0}","normalized_template":"C.so Milano {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"largo venezia {slot_0}","normalized_template":"L.go Venezia {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"piazza garibaldi {slot_0}","normalized_template":"P.za Garibaldi {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"via roma {slot_0}","normalized_template":"Via Roma {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"viale torino {slot_0}","normalized_template":"V.le Torino {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak strt","normalized_template":"{slot_0} Oak St","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak avnue","normalized_template":"{slot_0} Oak Ave","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak pza","normalized_template":"{slot_0} Oak P.za","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak vle","normalized_template":"{slot_0} Oak V.le","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak crso","normalized_template":"{slot_0} Oak C.so","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} Oak blvd rd","normalized_template":"{slot_0} Oak Blvd","slots":["slot_0"],"source":"induced"}

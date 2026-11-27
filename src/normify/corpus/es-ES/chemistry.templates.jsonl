@@ -1,0 +1,86 @@
+{"raw_template":"{num_0} milimolar","normalized_template":"{num_0} mM","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} milimol","normalized_template":"{num_0} mmol","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} molar","normalized_template":"{num_0} M","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} micromolar","normalized_template":"{num_0} µM","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} moles por litro","normalized_template":"{num_0} mol/L","slots":["num_0"],"source":"induced"}
+{"raw_template":"Ca {num_0} plus","normalized_template":"Ca{num_0}+","slots":["num_0"],"source":"induced"}
+{"raw_template":"Cu {num_0} plus","normalized_template":"Cu{num_0}+","slots":["num_0"],"source":"induced"}
+{"raw_template":"Fe {num_0} plus","normalized_template":"Fe{num_0}+","slots":["num_0"],"source":"induced"}
+{"raw_template":"Mg {num_0} plus","normalized_template":"Mg{num_0}+","slots":["num_0"],"source":"induced"}
+{"raw_template":"Zn {num_0} plus","normalized_template":"Zn{num_0}+","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} H2O liq","normalized_template":"{num_0} H2O","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} CO2 gas","normalized_template":"{num_0} CO2","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} H2SO4 aq","normalized_template":"{num_0} H2SO4","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} NaCl aq","normalized_template":"{num_0} NaCl","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} molarity M","normalized_template":"{num_0} M","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} millimol","normalized_template":"{num_0} mmol","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} micromol","normalized_template":"{num_0} µM","slots":["num_0"],"source":"induced"}
+{"raw_template":"{num_0} pH val","normalized_template":"{num_0} pH","slots":["num_0"],"source":"induced"}
+{"raw_template":"{slot_0} milimolar","normalized_template":"{slot_0} mM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} milimol","normalized_template":"{slot_0} mmol","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} molar","normalized_template":"{slot_0} M","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} micromolar","normalized_template":"{slot_0} µM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} millimol","normalized_template":"{slot_0} mmol","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} micromol","normalized_template":"{slot_0} µM","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} moles por litro","normalized_template":"{slot_0} mol/L","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} H2O liq","normalized_template":"{slot_0} H2O","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} CO2 gas","normalized_template":"{slot_0} CO2","slots":["slot_0"],"source":"induced"}
+{"raw_template":"1 {slot_0} aq","normalized_template":"1 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} {slot_1} aq","normalized_template":"{slot_0} {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"{slot_0} H2SO4 aq","normalized_template":"{slot_0} H2SO4","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} NaCl aq","normalized_template":"{slot_0} NaCl","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} molarity M","normalized_template":"{slot_0} M","slots":["slot_0"],"source":"induced"}
+{"raw_template":"{slot_0} pH val","normalized_template":"{slot_0} pH","slots":["slot_0"],"source":"induced"}
+{"raw_template":"2 {slot_0} aq","normalized_template":"2 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"3 {slot_0} aq","normalized_template":"3 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"4 {slot_0} aq","normalized_template":"4 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"5 {slot_0} aq","normalized_template":"5 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"6 {slot_0} aq","normalized_template":"6 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"7 {slot_0} aq","normalized_template":"7 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"8 {slot_0} aq","normalized_template":"8 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"9 {slot_0} aq","normalized_template":"9 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"10 {slot_0} aq","normalized_template":"10 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"11 {slot_0} aq","normalized_template":"11 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"12 {slot_0} aq","normalized_template":"12 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"13 {slot_0} aq","normalized_template":"13 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"14 {slot_0} aq","normalized_template":"14 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"15 {slot_0} aq","normalized_template":"15 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"16 {slot_0} aq","normalized_template":"16 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"17 {slot_0} aq","normalized_template":"17 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"18 {slot_0} aq","normalized_template":"18 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"19 {slot_0} aq","normalized_template":"19 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"20 {slot_0} aq","normalized_template":"20 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"21 {slot_0} aq","normalized_template":"21 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"22 {slot_0} aq","normalized_template":"22 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"23 {slot_0} aq","normalized_template":"23 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"24 {slot_0} aq","normalized_template":"24 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"25 {slot_0} aq","normalized_template":"25 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"26 {slot_0} aq","normalized_template":"26 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"27 {slot_0} aq","normalized_template":"27 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"28 {slot_0} aq","normalized_template":"28 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"29 {slot_0} aq","normalized_template":"29 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"30 {slot_0} aq","normalized_template":"30 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"31 {slot_0} aq","normalized_template":"31 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"32 {slot_0} aq","normalized_template":"32 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"33 {slot_0} aq","normalized_template":"33 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"34 {slot_0} aq","normalized_template":"34 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"35 {slot_0} aq","normalized_template":"35 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"36 {slot_0} aq","normalized_template":"36 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"37 {slot_0} aq","normalized_template":"37 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"38 {slot_0} aq","normalized_template":"38 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"39 {slot_0} aq","normalized_template":"39 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"40 {slot_0} aq","normalized_template":"40 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"41 {slot_0} aq","normalized_template":"41 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"42 {slot_0} aq","normalized_template":"42 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"43 {slot_0} aq","normalized_template":"43 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"44 {slot_0} aq","normalized_template":"44 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"45 {slot_0} aq","normalized_template":"45 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"46 {slot_0} aq","normalized_template":"46 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"47 {slot_0} aq","normalized_template":"47 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"48 {slot_0} aq","normalized_template":"48 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"49 {slot_0} aq","normalized_template":"49 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"50 {slot_0} aq","normalized_template":"50 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"51 {slot_0} aq","normalized_template":"51 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"52 {slot_0} aq","normalized_template":"52 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"53 {slot_0} aq","normalized_template":"53 {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"54 {slot_0} aq","normalized_template":"54 {slot_0}","slots":["slot_0"],"source":"induced"}

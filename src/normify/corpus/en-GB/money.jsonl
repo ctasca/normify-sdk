@@ -1,0 +1,180 @@
+{"raw": "10 bob", "normalized": "£10", "source": "builtin"}
+{"raw": "10 nicker", "normalized": "£10", "source": "builtin"}
+{"raw": "10 notes", "normalized": "£10", "source": "builtin"}
+{"raw": "100 bob", "normalized": "£100", "source": "builtin"}
+{"raw": "100 nicker", "normalized": "£100", "source": "builtin"}
+{"raw": "100 notes", "normalized": "£100", "source": "builtin"}
+{"raw": "105 bob", "normalized": "£105", "source": "builtin"}
+{"raw": "105 nicker", "normalized": "£105", "source": "builtin"}
+{"raw": "105 notes", "normalized": "£105", "source": "builtin"}
+{"raw": "110 bob", "normalized": "£110", "source": "builtin"}
+{"raw": "110 nicker", "normalized": "£110", "source": "builtin"}
+{"raw": "110 notes", "normalized": "£110", "source": "builtin"}
+{"raw": "115 bob", "normalized": "£115", "source": "builtin"}
+{"raw": "115 nicker", "normalized": "£115", "source": "builtin"}
+{"raw": "115 notes", "normalized": "£115", "source": "builtin"}
+{"raw": "120 bob", "normalized": "£120", "source": "builtin"}
+{"raw": "120 nicker", "normalized": "£120", "source": "builtin"}
+{"raw": "120 notes", "normalized": "£120", "source": "builtin"}
+{"raw": "125 bob", "normalized": "£125", "source": "builtin"}
+{"raw": "125 nicker", "normalized": "£125", "source": "builtin"}
+{"raw": "125 notes", "normalized": "£125", "source": "builtin"}
+{"raw": "130 bob", "normalized": "£130", "source": "builtin"}
+{"raw": "130 nicker", "normalized": "£130", "source": "builtin"}
+{"raw": "130 notes", "normalized": "£130", "source": "builtin"}
+{"raw": "135 bob", "normalized": "£135", "source": "builtin"}
+{"raw": "135 nicker", "normalized": "£135", "source": "builtin"}
+{"raw": "135 notes", "normalized": "£135", "source": "builtin"}
+{"raw": "140 bob", "normalized": "£140", "source": "builtin"}
+{"raw": "140 nicker", "normalized": "£140", "source": "builtin"}
+{"raw": "140 notes", "normalized": "£140", "source": "builtin"}
+{"raw": "145 bob", "normalized": "£145", "source": "builtin"}
+{"raw": "145 nicker", "normalized": "£145", "source": "builtin"}
+{"raw": "145 notes", "normalized": "£145", "source": "builtin"}
+{"raw": "15 bob", "normalized": "£15", "source": "builtin"}
+{"raw": "15 nicker", "normalized": "£15", "source": "builtin"}
+{"raw": "15 notes", "normalized": "£15", "source": "builtin"}
+{"raw": "150 bob", "normalized": "£150", "source": "builtin"}
+{"raw": "150 nicker", "normalized": "£150", "source": "builtin"}
+{"raw": "150 notes", "normalized": "£150", "source": "builtin"}
+{"raw": "155 bob", "normalized": "£155", "source": "builtin"}
+{"raw": "155 nicker", "normalized": "£155", "source": "builtin"}
+{"raw": "155 notes", "normalized": "£155", "source": "builtin"}
+{"raw": "160 bob", "normalized": "£160", "source": "builtin"}
+{"raw": "160 nicker", "normalized": "£160", "source": "builtin"}
+{"raw": "160 notes", "normalized": "£160", "source": "builtin"}
+{"raw": "165 bob", "normalized": "£165", "source": "builtin"}
+{"raw": "165 nicker", "normalized": "£165", "source": "builtin"}
+{"raw": "165 notes", "normalized": "£165", "source": "builtin"}
+{"raw": "170 bob", "normalized": "£170", "source": "builtin"}
+{"raw": "170 nicker", "normalized": "£170", "source": "builtin"}
+{"raw": "170 notes", "normalized": "£170", "source": "builtin"}
+{"raw": "20 bob", "normalized": "£20", "source": "builtin"}
+{"raw": "20 nicker", "normalized": "£20", "source": "builtin"}
+{"raw": "20 notes", "normalized": "£20", "source": "builtin"}
+{"raw": "25 bob", "normalized": "£25", "source": "builtin"}
+{"raw": "25 nicker", "normalized": "£25", "source": "builtin"}
+{"raw": "25 notes", "normalized": "£25", "source": "builtin"}
+{"raw": "30 bob", "normalized": "£30", "source": "builtin"}
+{"raw": "30 nicker", "normalized": "£30", "source": "builtin"}
+{"raw": "30 notes", "normalized": "£30", "source": "builtin"}
+{"raw": "35 bob", "normalized": "£35", "source": "builtin"}
+{"raw": "35 nicker", "normalized": "£35", "source": "builtin"}
+{"raw": "35 notes", "normalized": "£35", "source": "builtin"}
+{"raw": "40 bob", "normalized": "£40", "source": "builtin"}
+{"raw": "40 nicker", "normalized": "£40", "source": "builtin"}
+{"raw": "40 notes", "normalized": "£40", "source": "builtin"}
+{"raw": "45 bob", "normalized": "£45", "source": "builtin"}
+{"raw": "45 nicker", "normalized": "£45", "source": "builtin"}
+{"raw": "45 notes", "normalized": "£45", "source": "builtin"}
+{"raw": "5 bob", "normalized": "£5", "source": "builtin"}
+{"raw": "5 nicker", "normalized": "£5", "source": "builtin"}
+{"raw": "5 notes", "normalized": "£5", "source": "builtin"}
+{"raw": "50 bob", "normalized": "£50", "source": "builtin"}
+{"raw": "50 nicker", "normalized": "£50", "source": "builtin"}
+{"raw": "50 notes", "normalized": "£50", "source": "builtin"}
+{"raw": "55 bob", "normalized": "£55", "source": "builtin"}
+{"raw": "55 nicker", "normalized": "£55", "source": "builtin"}
+{"raw": "55 notes", "normalized": "£55", "source": "builtin"}
+{"raw": "60 bob", "normalized": "£60", "source": "builtin"}
+{"raw": "60 nicker", "normalized": "£60", "source": "builtin"}
+{"raw": "60 notes", "normalized": "£60", "source": "builtin"}
+{"raw": "65 bob", "normalized": "£65", "source": "builtin"}
+{"raw": "65 nicker", "normalized": "£65", "source": "builtin"}
+{"raw": "65 notes", "normalized": "£65", "source": "builtin"}
+{"raw": "70 bob", "normalized": "£70", "source": "builtin"}
+{"raw": "70 nicker", "normalized": "£70", "source": "builtin"}
+{"raw": "70 notes", "normalized": "£70", "source": "builtin"}
+{"raw": "75 bob", "normalized": "£75", "source": "builtin"}
+{"raw": "75 nicker", "normalized": "£75", "source": "builtin"}
+{"raw": "75 notes", "normalized": "£75", "source": "builtin"}
+{"raw": "80 bob", "normalized": "£80", "source": "builtin"}
+{"raw": "80 nicker", "normalized": "£80", "source": "builtin"}
+{"raw": "80 notes", "normalized": "£80", "source": "builtin"}
+{"raw": "85 bob", "normalized": "£85", "source": "builtin"}
+{"raw": "85 nicker", "normalized": "£85", "source": "builtin"}
+{"raw": "85 notes", "normalized": "£85", "source": "builtin"}
+{"raw": "90 bob", "normalized": "£90", "source": "builtin"}
+{"raw": "90 nicker", "normalized": "£90", "source": "builtin"}
+{"raw": "90 notes", "normalized": "£90", "source": "builtin"}
+{"raw": "95 bob", "normalized": "£95", "source": "builtin"}
+{"raw": "95 nicker", "normalized": "£95", "source": "builtin"}
+{"raw": "95 notes", "normalized": "£95", "source": "builtin"}
+{"raw": "about eighty bob", "normalized": "about £80", "source": "builtin"}
+{"raw": "about eighty nicker", "normalized": "about £80", "source": "builtin"}
+{"raw": "about eighty notes", "normalized": "about £80", "source": "builtin"}
+{"raw": "about fifty bob", "normalized": "about £50", "source": "builtin"}
+{"raw": "about fifty nicker", "normalized": "about £50", "source": "builtin"}
+{"raw": "about fifty notes", "normalized": "about £50", "source": "builtin"}
+{"raw": "about forty bob", "normalized": "about £40", "source": "builtin"}
+{"raw": "about forty nicker", "normalized": "about £40", "source": "builtin"}
+{"raw": "about forty notes", "normalized": "about £40", "source": "builtin"}
+{"raw": "about hunnid bob", "normalized": "about £100", "source": "builtin"}
+{"raw": "about hunnid nicker", "normalized": "about £100", "source": "builtin"}
+{"raw": "about hunnid notes", "normalized": "about £100", "source": "builtin"}
+{"raw": "about hunnid quid", "normalized": "about £100", "source": "builtin"}
+{"raw": "about ninety bob", "normalized": "about £90", "source": "builtin"}
+{"raw": "about ninety nicker", "normalized": "about £90", "source": "builtin"}
+{"raw": "about ninety notes", "normalized": "about £90", "source": "builtin"}
+{"raw": "about seventy bob", "normalized": "about £70", "source": "builtin"}
+{"raw": "about seventy nicker", "normalized": "about £70", "source": "builtin"}
+{"raw": "about seventy notes", "normalized": "about £70", "source": "builtin"}
+{"raw": "about sixty bob", "normalized": "about £60", "source": "builtin"}
+{"raw": "about sixty nicker", "normalized": "about £60", "source": "builtin"}
+{"raw": "about sixty notes", "normalized": "about £60", "source": "builtin"}
+{"raw": "about ten bob", "normalized": "about £10", "source": "builtin"}
+{"raw": "about ten nicker", "normalized": "about £10", "source": "builtin"}
+{"raw": "about ten notes", "normalized": "about £10", "source": "builtin"}
+{"raw": "about ten sterling", "normalized": "about £10", "source": "builtin"}
+{"raw": "about thirty bob", "normalized": "about £30", "source": "builtin"}
+{"raw": "about thirty nicker", "normalized": "about £30", "source": "builtin"}
+{"raw": "about thirty notes", "normalized": "about £30", "source": "builtin"}
+{"raw": "about thirty sterling", "normalized": "about £30", "source": "builtin"}
+{"raw": "about twenny bob", "normalized": "about £20", "source": "builtin"}
+{"raw": "about twenny nicker", "normalized": "about £20", "source": "builtin"}
+{"raw": "about twenny notes", "normalized": "about £20", "source": "builtin"}
+{"raw": "about twenny quid", "normalized": "about £20", "source": "builtin"}
+{"raw": "about twenny sterling", "normalized": "about £20", "source": "builtin"}
+{"raw": "eighty bob", "normalized": "£80", "source": "builtin"}
+{"raw": "eighty five pence", "normalized": "£0.85", "source": "builtin"}
+{"raw": "eighty nicker", "normalized": "£80", "source": "builtin"}
+{"raw": "eighty notes", "normalized": "£80", "source": "builtin"}
+{"raw": "fifty bob", "normalized": "£50", "source": "builtin"}
+{"raw": "fifty nicker", "normalized": "£50", "source": "builtin"}
+{"raw": "fifty notes", "normalized": "£50", "source": "builtin"}
+{"raw": "forty bob", "normalized": "£40", "source": "builtin"}
+{"raw": "forty five quid", "normalized": "£45", "source": "builtin"}
+{"raw": "forty nicker", "normalized": "£40", "source": "builtin"}
+{"raw": "forty notes", "normalized": "£40", "source": "builtin"}
+{"raw": "hunnid bob", "normalized": "£100", "source": "builtin"}
+{"raw": "hunnid nicker", "normalized": "£100", "source": "builtin"}
+{"raw": "hunnid notes", "normalized": "£100", "source": "builtin"}
+{"raw": "hunnid quid", "normalized": "£100", "source": "builtin"}
+{"raw": "ninety bob", "normalized": "£90", "source": "builtin"}
+{"raw": "ninety nicker", "normalized": "£90", "source": "builtin"}
+{"raw": "ninety notes", "normalized": "£90", "source": "builtin"}
+{"raw": "one hundred pounds sterling", "normalized": "£100", "source": "builtin"}
+{"raw": "seventy bob", "normalized": "£70", "source": "builtin"}
+{"raw": "seventy nicker", "normalized": "£70", "source": "builtin"}
+{"raw": "seventy notes", "normalized": "£70", "source": "builtin"}
+{"raw": "sixty bob", "normalized": "£60", "source": "builtin"}
+{"raw": "sixty nicker", "normalized": "£60", "source": "builtin"}
+{"raw": "sixty notes", "normalized": "£60", "source": "builtin"}
+{"raw": "ten bob", "normalized": "£10", "source": "builtin"}
+{"raw": "ten nicker", "normalized": "£10", "source": "builtin"}
+{"raw": "ten notes", "normalized": "£10", "source": "builtin"}
+{"raw": "ten sterling", "normalized": "£10", "source": "builtin"}
+{"raw": "thirty bob", "normalized": "£30", "source": "builtin"}
+{"raw": "thirty nicker", "normalized": "£30", "source": "builtin"}
+{"raw": "thirty notes", "normalized": "£30", "source": "builtin"}
+{"raw": "thirty sterling", "normalized": "£30", "source": "builtin"}
+{"raw": "three hundred quid", "normalized": "£300", "source": "builtin"}
+{"raw": "three pounds twenty pence", "normalized": "£3.20", "source": "builtin"}
+{"raw": "twelve pounds and fifty pence", "normalized": "£12.50", "source": "builtin"}
+{"raw": "twenny bob", "normalized": "£20", "source": "builtin"}
+{"raw": "twenny nicker", "normalized": "£20", "source": "builtin"}
+{"raw": "twenny notes", "normalized": "£20", "source": "builtin"}
+{"raw": "twenny quid", "normalized": "£20", "source": "builtin"}
+{"raw": "twenny sterling", "normalized": "£20", "source": "builtin"}
+{"raw": "twenty quid", "normalized": "£20", "source": "builtin"}
+{"raw": "two thousand pounds", "normalized": "£2000", "source": "builtin"}

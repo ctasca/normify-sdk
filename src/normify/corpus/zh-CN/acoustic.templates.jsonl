@@ -1,0 +1,52 @@
+{"raw_template":"然后 然后 {num_0} item 10","normalized_template":"十 item {num_0}","slots":["num_0"],"source":"induced"}
+{"raw_template":"say 嗯 一百 一百 now {slot_0}","normalized_template":"say 一百 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 七十 七十 now {slot_0}","normalized_template":"say 七十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 三十 三十 now {slot_0}","normalized_template":"say 三十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 九十 九十 now {slot_0}","normalized_template":"say 九十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 二十 二十 now {slot_0}","normalized_template":"say 二十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 五十 五十 now {slot_0}","normalized_template":"say 五十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 八十 八十 now {slot_0}","normalized_template":"say 八十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 六十 六十 now {slot_0}","normalized_template":"say 六十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 十 十 now {slot_0}","normalized_template":"say 十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 嗯 四十 四十 now {slot_0}","normalized_template":"say 四十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 一百 一百 now {slot_0}","normalized_template":"say 一百 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 七十 七十 now {slot_0}","normalized_template":"say 七十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 三十 三十 now {slot_0}","normalized_template":"say 三十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 九十 九十 now {slot_0}","normalized_template":"say 九十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 二十 二十 now {slot_0}","normalized_template":"say 二十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 五十 五十 now {slot_0}","normalized_template":"say 五十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 八十 八十 now {slot_0}","normalized_template":"say 八十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 六十 六十 now {slot_0}","normalized_template":"say 六十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 十 十 now {slot_0}","normalized_template":"say 十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 就是 四十 四十 now {slot_0}","normalized_template":"say 四十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 一百 一百 now {slot_0}","normalized_template":"say 一百 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 七十 七十 now {slot_0}","normalized_template":"say 七十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 三十 三十 now {slot_0}","normalized_template":"say 三十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 九十 九十 now {slot_0}","normalized_template":"say 九十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 二十 二十 now {slot_0}","normalized_template":"say 二十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 五十 五十 now {slot_0}","normalized_template":"say 五十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 八十 八十 now {slot_0}","normalized_template":"say 八十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 六十 六十 now {slot_0}","normalized_template":"say 六十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 十 十 now {slot_0}","normalized_template":"say 十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 然后 四十 四十 now {slot_0}","normalized_template":"say 四十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 一百 一百 now {slot_0}","normalized_template":"say 一百 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 七十 七十 now {slot_0}","normalized_template":"say 七十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 三十 三十 now {slot_0}","normalized_template":"say 三十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 九十 九十 now {slot_0}","normalized_template":"say 九十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 二十 二十 now {slot_0}","normalized_template":"say 二十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 五十 五十 now {slot_0}","normalized_template":"say 五十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 八十 八十 now {slot_0}","normalized_template":"say 八十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 六十 六十 now {slot_0}","normalized_template":"say 六十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 十 十 now {slot_0}","normalized_template":"say 十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"say 那个 四十 四十 now {slot_0}","normalized_template":"say 四十 now {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 一百 item {slot_0}","normalized_template":"一百 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 {slot_0} item {slot_1}","normalized_template":"{slot_0} item {slot_1}","slots":["slot_0","slot_1"],"source":"induced"}
+{"raw_template":"然后 然后 七十 item {slot_0}","normalized_template":"七十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 三十 item {slot_0}","normalized_template":"三十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 九十 item {slot_0}","normalized_template":"九十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 二十 item {slot_0}","normalized_template":"二十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 五十 item {slot_0}","normalized_template":"五十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 八十 item {slot_0}","normalized_template":"八十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 六十 item {slot_0}","normalized_template":"六十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 十 item {slot_0}","normalized_template":"十 item {slot_0}","slots":["slot_0"],"source":"induced"}
+{"raw_template":"然后 然后 四十 item {slot_0}","normalized_template":"四十 item {slot_0}","slots":["slot_0"],"source":"induced"}
