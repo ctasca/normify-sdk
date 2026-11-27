@@ -1,6 +1,6 @@
 [project]
 name = "normify"
-version = "0.69.0"
+version = "0.69.1"
 description = "Deterministic normalization engine for text, speech transcripts, and streams"
 readme = "README.md"
 license = "LicenseRef-Normify-Evaluation"

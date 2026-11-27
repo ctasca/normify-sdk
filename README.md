@@ -8,8 +8,8 @@
 # Deterministic Normalization Engine for Text, Speech Transcripts, and Streams
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
-![Version](https://img.shields.io/badge/version-0.69.0-6366f1)
-![Tests](https://img.shields.io/badge/tests-12516%20passed-22c55e)
+![Version](https://img.shields.io/badge/version-0.69.1-6366f1)
+![Tests](https://img.shields.io/badge/tests-14741%20passed-22c55e)
 [![Code style: ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Type checked: mypy](https://img.shields.io/badge/type--checked-mypy-blue?style=flat-square&logo=python)](https://mypy-lang.org/)   
 
